@@ -1,31 +1,63 @@
 [
   {
     "id": "mod-c-programming-exam-1",
-    "slug": "final-exam",
-    "title": "C 语言程序设计 核心期末综合自测",
-    "summary": "全面检验您对 C 语言程序设计 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "C 语言程序设计 基础入门测验",
+    "summary": "覆盖基本语法、指针入门、字符串与流程控制等入门考点，适合初学者摸底。",
     "difficulty": "easy",
     "questionIds": [
       "mod-c-programming-q-1",
       "mod-c-programming-q-2",
       "mod-c-programming-q-3",
-      "mod-c-programming-q-4",
       "mod-c-programming-q-5",
-      "mod-c-programming-q-6"
+      "mod-c-programming-q-8",
+      "mod-c-programming-q-10",
+      "mod-c-programming-q-14",
+      "mod-c-programming-q-19",
+      "mod-c-programming-q-20"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-c-programming-exam-2",
-    "slug": "basic-exam",
-    "title": "C 语言程序设计 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "C 语言程序设计 进阶强化测验",
+    "summary": "聚焦动态内存、结构体对齐、宏陷阱、存储类别与内存分区等进阶主题。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-c-programming-q-1",
-      "mod-c-programming-q-2",
-      "mod-c-programming-q-3"
+      "mod-c-programming-q-4",
+      "mod-c-programming-q-6",
+      "mod-c-programming-q-7",
+      "mod-c-programming-q-9",
+      "mod-c-programming-q-11",
+      "mod-c-programming-q-12",
+      "mod-c-programming-q-13",
+      "mod-c-programming-q-16",
+      "mod-c-programming-q-17",
+      "mod-c-programming-q-22"
+    ],
+    "timeLimitMinutes": 25,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-c-programming-exam-3",
+    "slug": "final-exam",
+    "title": "C 语言程序设计 综合模拟考试",
+    "summary": "综合未定义行为、缓冲区安全、内存泄漏排查等高阶考点，模拟期末与面试难度。",
+    "difficulty": "hard",
+    "questionIds": [
+      "mod-c-programming-q-4",
+      "mod-c-programming-q-7",
+      "mod-c-programming-q-11",
+      "mod-c-programming-q-13",
+      "mod-c-programming-q-15",
+      "mod-c-programming-q-16",
+      "mod-c-programming-q-18",
+      "mod-c-programming-q-21",
+      "mod-c-programming-q-22",
+      "mod-c-programming-q-23",
+      "mod-c-programming-q-24"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60

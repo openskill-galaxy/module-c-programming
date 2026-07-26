@@ -1,218 +1,428 @@
 [
   {
     "id": "mod-c-programming-q-1",
-    "slug": "question-course-1-2",
+    "slug": "question-1",
     "type": "single",
-    "stem": "在学习 [C 语言程序设计] 的过程里，关于“C 语言程序设计 环境依赖搭建与运行机制”的核心考点，以下表述最为准确的是？",
+    "stem": "在 C 语言中，int a[5]; 定义后，表达式 a 在大多数上下文中会发生什么转换（数组名退化）？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      { "key": "A", "text": "转换为指向首元素的指针，类型为 int*" },
+      { "key": "B", "text": "转换为指向整个数组的指针，类型为 int(*)[5]" },
+      { "key": "C", "text": "转换为数组第一个元素的值 a[0]" },
+      { "key": "D", "text": "不发生任何转换，a 始终是 5 个 int 的整体" }
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“C 语言程序设计 环境依赖搭建与运行机制”的正确答案为 A。解析：在 C 语言程序设计 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "C 语言程序设计",
-      "基础考点"
-    ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "answer": ["A"],
+    "explanation": "数组名在表达式中通常“退化”为指向首元素的指针（类型 int*）。例外有三个：作 sizeof 的操作数、作取地址 & 的操作数（此时 &a 才是 int(*)[5]）、以及作为字符串字面量初始化数组。这也是 sizeof(a) 为 20（假设 int 为 4 字节）而 sizeof(p) 为指针大小的原因。",
+    "tags": ["数组", "指针"],
+    "difficulty": "easy",
+    "chapter": "mod-c-programming-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-c-programming-q-2",
-    "slug": "question-course-1-3",
+    "slug": "question-2",
     "type": "single",
-    "stem": "在学习 [C 语言程序设计] 的过程里，关于“C 语言程序设计 配置文件覆盖与属性解析”的核心考点，以下表述最为准确的是？",
+    "stem": "以下代码的输出是什么？\nint x = 5;\nint *p = &x;\n*p = 10;\nprintf(\"%d\", x);",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      { "key": "A", "text": "5" },
+      { "key": "B", "text": "10" },
+      { "key": "C", "text": "输出 p 的地址值" },
+      { "key": "D", "text": "未定义行为" }
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“C 语言程序设计 配置文件覆盖与属性解析”的正确答案为 A。解析：在 C 语言程序设计 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "C 语言程序设计",
-      "基础考点"
-    ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "answer": ["B"],
+    "explanation": "p 保存 x 的地址，*p = 10 通过指针间接修改了 x 本身，因此输出 10。这是指针最基本的语义：解引用得到所指对象的左值。p 指向合法对象，不存在未定义行为。",
+    "tags": ["指针", "基础语法"],
+    "difficulty": "easy",
+    "chapter": "mod-c-programming-c-2",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-c-programming-q-3",
-    "slug": "question-course-2-4",
+    "slug": "question-3",
     "type": "single",
-    "stem": "在学习 [C 语言程序设计] 的过程里，关于“C 语言程序设计 API 接口规范与数据通信”的核心考点，以下表述最为准确的是？",
+    "stem": "C 函数参数传递采用哪种方式？下面的 swap 为什么不能交换实参？\nvoid swap(int a, int b) { int t = a; a = b; b = t; }",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      { "key": "A", "text": "按引用传递；swap 不生效是编译器优化所致" },
+      { "key": "B", "text": "按值传递；形参是实参的副本，修改副本不影响实参，需传指针才能交换" },
+      { "key": "C", "text": "按名传递；需要用宏才能交换" },
+      { "key": "D", "text": "按值传递；但基本类型例外，swap 实际可以生效" }
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“C 语言程序设计 API 接口规范与数据通信”的正确答案为 A。解析：在 C 语言程序设计 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "C 语言程序设计",
-      "基础考点"
-    ],
-    "difficulty": "medium",
-    "chapter": "course-2",
+    "answer": ["B"],
+    "explanation": "C 只有按值传递：调用时把实参的值拷贝给形参，函数内交换的只是两个副本。要修改调用者的变量必须传地址：void swap(int *a, int *b)，函数内用 *a、*b 操作。C 没有 C++ 那样的引用参数，基本类型也不例外。",
+    "tags": ["函数", "参数传递"],
+    "difficulty": "easy",
+    "chapter": "mod-c-programming-c-3",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-c-programming-q-4",
-    "slug": "question-course-2-5",
+    "slug": "question-4",
     "type": "single",
-    "stem": "在学习 [C 语言程序设计] 的过程里，关于“C 语言程序设计 核心控制器与数据校验机制”的核心考点，以下表述最为准确的是？",
+    "stem": "int *p = malloc(10 * sizeof(int)); 使用后应调用 free(p)。若 free 之后又执行 *p = 1，会发生什么？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      { "key": "A", "text": "总是段错误，程序必定崩溃" },
+      { "key": "B", "text": "这是使用已释放内存（use-after-free），属于未定义行为，可能崩溃、可能悄悄破坏数据" },
+      { "key": "C", "text": "只要不再次 free 就是安全的" },
+      { "key": "D", "text": "free 只是标记内存可回收，在下次 malloc 前访问都是合法的" }
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“C 语言程序设计 核心控制器与数据校验机制”的正确答案为 A。解析：在 C 语言程序设计 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "C 语言程序设计",
-      "基础考点"
-    ],
+    "answer": ["B"],
+    "explanation": "free 之后指针成为悬垂指针，再解引用是未定义行为：可能立刻崩溃，也可能因该内存块被分配器复用而静默破坏其他数据，是最难排查的内存错误之一。良好习惯是 free(p) 后立即 p = NULL。“下次 malloc 前合法”没有任何标准依据。",
+    "tags": ["动态内存", "悬垂指针"],
     "difficulty": "medium",
-    "chapter": "course-2",
+    "chapter": "mod-c-programming-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-c-programming-q-5",
-    "slug": "question-course-3-6",
+    "slug": "question-5",
     "type": "single",
-    "stem": "在学习 [C 语言程序设计] 的过程里，关于“C 语言程序设计 缓存优化与垃圾回收调优”的核心考点，以下表述最为准确的是？",
+    "stem": "关于字符串 char s[] = \"hello\"; 下列说法正确的是？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      { "key": "A", "text": "sizeof(s) 等于 5" },
+      { "key": "B", "text": "sizeof(s) 等于 6，因为末尾自动附加 '\\0' 结束符" },
+      { "key": "C", "text": "strlen(s) 等于 6" },
+      { "key": "D", "text": "s 是不可修改的字符串常量" }
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“C 语言程序设计 缓存优化与垃圾回收调优”的正确答案为 A。解析：在 C 语言程序设计 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "C 语言程序设计",
-      "基础考点"
-    ],
-    "difficulty": "medium",
-    "chapter": "course-3",
+    "answer": ["B"],
+    "explanation": "用字符串字面量初始化字符数组时会连同结束符 '\\0' 一起拷贝，数组大小为 6；strlen 只数到 '\\0' 之前，为 5。s 是栈上数组、内容可修改；不可修改的是 char *s = \"hello\"; 这种指向字符串字面量的情况（修改字面量是未定义行为）。",
+    "tags": ["字符串", "数组"],
+    "difficulty": "easy",
+    "chapter": "mod-c-programming-c-2",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-c-programming-q-6",
-    "slug": "question-course-3-7",
+    "slug": "question-6",
     "type": "single",
-    "stem": "在学习 [C 语言程序设计] 的过程里，关于“C 语言程序设计 可观测性日志与分布式链路监控”的核心考点，以下表述最为准确的是？",
+    "stem": "int a[3][4]; 中元素 a[i][j] 的地址等价于下列哪个表达式（按行优先存储）？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      { "key": "A", "text": "&a[0][0] + i + j" },
+      { "key": "B", "text": "&a[0][0] + i * 4 + j" },
+      { "key": "C", "text": "&a[0][0] + i * 3 + j" },
+      { "key": "D", "text": "&a[0][0] + j * 4 + i" }
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“C 语言程序设计 可观测性日志与分布式链路监控”的正确答案为 A。解析：在 C 语言程序设计 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "C 语言程序设计",
-      "基础考点"
-    ],
+    "answer": ["B"],
+    "explanation": "C 的二维数组按行优先连续存放，每行 4 个元素，a[i][j] 相对首元素的偏移是 i * 4 + j（指针算术自动乘以 sizeof(int)）。行数 3 不参与偏移计算，列数 4 才是每行跨度，C、D 都是常见混淆。",
+    "tags": ["数组", "内存布局"],
     "difficulty": "medium",
-    "chapter": "course-3",
+    "chapter": "mod-c-programming-c-3",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-c-programming-q-7",
+    "slug": "question-7",
+    "type": "single",
+    "stem": "以下结构体在常见的 64 位平台（int 为 4 字节、默认对齐）下，sizeof(struct S) 通常是多少？\nstruct S {\n    char c;\n    int i;\n    char d;\n};",
+    "options": [
+      { "key": "A", "text": "6 字节" },
+      { "key": "B", "text": "9 字节" },
+      { "key": "C", "text": "12 字节" },
+      { "key": "D", "text": "16 字节" }
+    ],
+    "answer": ["C"],
+    "explanation": "为满足 int 的 4 字节对齐：c 后填充 3 字节，i 占 4 字节，d 占 1 字节后再补 3 字节使结构体总大小为最大对齐（4）的倍数，共 1+3+4+1+3 = 12。把成员按大小降序排列（int, char, char）可减小到 8 字节，这是结构体布局优化的常用手法。",
+    "tags": ["结构体", "内存对齐"],
+    "difficulty": "medium",
+    "chapter": "mod-c-programming-c-1",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-c-programming-q-8",
+    "slug": "question-8",
+    "type": "single",
+    "stem": "以文本方式打开文件用于追加写入（文件不存在则创建，写入的数据总是加到末尾），fopen 的 mode 参数应是？",
+    "options": [
+      { "key": "A", "text": "\"r\"" },
+      { "key": "B", "text": "\"w\"" },
+      { "key": "C", "text": "\"a\"" },
+      { "key": "D", "text": "\"w+\"" }
+    ],
+    "answer": ["C"],
+    "explanation": "\"a\"（append）：写入总是定位到文件末尾，文件不存在则创建，已有内容保留。\"r\" 只读且要求文件存在；\"w\" 会把已有文件截断清空；\"w+\" 读写但同样截断原内容。误用 \"w\" 清掉日志文件是常见事故。",
+    "tags": ["文件操作", "标准库"],
+    "difficulty": "easy",
+    "chapter": "mod-c-programming-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-c-programming-q-9",
+    "slug": "question-9",
+    "type": "single",
+    "stem": "以下循环执行后 sum 的值是多少？\nint sum = 0;\nfor (int i = 1; i <= 10; i++) {\n    if (i % 2 == 0) continue;\n    if (i > 7) break;\n    sum += i;\n}",
+    "options": [
+      { "key": "A", "text": "16" },
+      { "key": "B", "text": "25" },
+      { "key": "C", "text": "9" },
+      { "key": "D", "text": "12" }
+    ],
+    "answer": ["A"],
+    "explanation": "逐次跟踪：i=1 累加（sum=1）；i=2 偶数 continue；i=3 累加（4）；i=4 continue；i=5 累加（9）；i=6 continue；i=7 累加（16）；i=8 是偶数先 continue（注意 continue 判断在 break 之前）；i=9 时 i>7 触发 break。最终 sum = 1+3+5+7 = 16。本题考查 continue 与 break 的先后逻辑。",
+    "tags": ["流程控制", "代码阅读"],
+    "difficulty": "medium",
+    "chapter": "mod-c-programming-c-3",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-c-programming-q-10",
+    "slug": "question-10",
+    "type": "single",
+    "stem": "关于 malloc 与 calloc 的区别，下列说法正确的是？",
+    "options": [
+      { "key": "A", "text": "malloc 分配并清零内存，calloc 不清零" },
+      { "key": "B", "text": "calloc 按元素个数与单个元素大小分配并将内存清零，malloc 不初始化内存" },
+      { "key": "C", "text": "两者完全等价，只是参数个数不同" },
+      { "key": "D", "text": "malloc 分配的内存不需要 free，calloc 的需要" }
+    ],
+    "answer": ["B"],
+    "explanation": "calloc(n, size) 分配 n*size 字节并全部置零（且会检查乘法溢出）；malloc(size) 返回的内存内容未初始化，读取未初始化内存是未定义行为。两者分配的内存都必须用 free 释放。A 恰好说反。",
+    "tags": ["动态内存", "标准库"],
+    "difficulty": "easy",
+    "chapter": "mod-c-programming-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-c-programming-q-11",
+    "slug": "question-11",
+    "type": "single",
+    "stem": "函数返回局部变量的地址：\nint* get(void) {\n    int x = 42;\n    return &x;\n}\n调用后解引用返回值，结果如何？",
+    "options": [
+      { "key": "A", "text": "总能读到 42，因为返回值已把地址带出来了" },
+      { "key": "B", "text": "x 的栈空间在函数返回后已失效，解引用悬垂指针是未定义行为" },
+      { "key": "C", "text": "编译直接报错，禁止返回局部变量地址" },
+      { "key": "D", "text": "x 会自动提升为静态变量，因此安全" }
+    ],
+    "answer": ["B"],
+    "explanation": "局部自动变量存放在栈帧中，函数返回后栈帧回收，其地址成为悬垂指针，解引用是未定义行为（可能暂时读到 42，随后被其他调用覆盖）。编译器通常只给警告不报错。正确做法：返回值本身、用 static 变量、由调用者传入缓冲区，或 malloc 堆内存。",
+    "tags": ["指针", "作用域与生命周期"],
+    "difficulty": "medium",
+    "chapter": "mod-c-programming-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-c-programming-q-12",
+    "slug": "question-12",
+    "type": "single",
+    "stem": "关于 static 关键字修饰函数内局部变量的作用，下列说法正确的是？",
+    "options": [
+      { "key": "A", "text": "变量存放在静态存储区，只初始化一次，函数多次调用间保持其值" },
+      { "key": "B", "text": "变量仍在栈上，只是禁止其他函数访问" },
+      { "key": "C", "text": "变量可以被其他源文件通过 extern 直接访问" },
+      { "key": "D", "text": "每次调用函数都会重新初始化该变量为 0" }
+    ],
+    "answer": ["A"],
+    "explanation": "static 局部变量存储期为整个程序运行期（静态存储区），首次到达声明处初始化一次，之后跨调用保值；作用域仍限于该函数内部。它不在栈上，B 错；作用域不出函数，extern 无法访问，C 错；不会每次重置，D 错（未显式初始化时静态变量默认零初始化，但只发生一次）。",
+    "tags": ["static", "存储类别"],
+    "difficulty": "medium",
+    "chapter": "mod-c-programming-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-c-programming-q-13",
+    "slug": "question-13",
+    "type": "single",
+    "stem": "宏定义 #define SQR(x) x * x，则表达式 SQR(a + 1) 展开后的结果是？",
+    "options": [
+      { "key": "A", "text": "(a + 1) * (a + 1)" },
+      { "key": "B", "text": "a + 1 * a + 1，即 a + a + 1" },
+      { "key": "C", "text": "a * a + 1" },
+      { "key": "D", "text": "编译错误" }
+    ],
+    "answer": ["B"],
+    "explanation": "宏是纯文本替换：SQR(a + 1) 展开为 a + 1 * a + 1，按运算符优先级等于 a + (1*a) + 1 = 2a + 1，而不是期望的平方。正确写法是给参数和整体都加括号：#define SQR(x) ((x) * (x))。此外带副作用的实参（如 SQR(i++)）即使加了括号也会被求值两次，需警惕。",
+    "tags": ["宏", "预处理器"],
+    "difficulty": "medium",
+    "chapter": "mod-c-programming-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-c-programming-q-14",
+    "slug": "question-14",
+    "type": "single",
+    "stem": "用 scanf 读取一个整数到变量 int n，正确的调用是？",
+    "options": [
+      { "key": "A", "text": "scanf(\"%d\", n);" },
+      { "key": "B", "text": "scanf(\"%d\", &n);" },
+      { "key": "C", "text": "scanf(\"%f\", &n);" },
+      { "key": "D", "text": "scanf(\"%s\", &n);" }
+    ],
+    "answer": ["B"],
+    "explanation": "scanf 需要写入变量，必须传变量地址 &n，格式符 %d 对应 int。A 传的是 n 的值，会被当作地址写入，属于未定义行为（新手最常见的崩溃原因之一）；%f 对应 float、%s 对应字符串，格式符与实参类型不匹配同样是未定义行为。健壮代码还应检查 scanf 的返回值。",
+    "tags": ["输入输出", "基础语法"],
+    "difficulty": "easy",
+    "chapter": "mod-c-programming-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-c-programming-q-15",
+    "slug": "question-15",
+    "type": "multiple",
+    "stem": "下列哪些操作属于未定义行为（Undefined Behavior）？（多选）",
+    "options": [
+      { "key": "A", "text": "访问数组越界元素，如 int a[5]; a[5] = 1;" },
+      { "key": "B", "text": "有符号整数运算溢出，如 INT_MAX + 1" },
+      { "key": "C", "text": "对同一块 malloc 内存 free 两次" },
+      { "key": "D", "text": "无符号整数运算回绕，如 (unsigned)0 - 1" }
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "数组越界写、有符号溢出、double free 都是标准明文的未定义行为，可能导致崩溃、数据损坏或安全漏洞。D 不是：无符号运算按模 2^n 回绕是标准定义良好的行为，(unsigned)0 - 1 得到 UINT_MAX。区分有符号溢出（UB）与无符号回绕（定义良好）是重要考点。",
+    "tags": ["未定义行为", "内存安全"],
+    "difficulty": "hard",
+    "chapter": "mod-c-programming-c-3",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-c-programming-q-16",
+    "slug": "question-16",
+    "type": "multiple",
+    "stem": "关于指针与数组的关系，下列说法正确的有？（多选）",
+    "options": [
+      { "key": "A", "text": "a[i] 与 *(a + i) 完全等价" },
+      { "key": "B", "text": "指针加 1 移动的字节数等于其所指类型的大小 sizeof(T)" },
+      { "key": "C", "text": "对函数形参而言，int a[] 与 int *a 等价，函数内 sizeof(a) 得到的是指针大小" },
+      { "key": "D", "text": "两个指向不同数组的指针相减可以得到有意义的元素距离" }
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "A：下标就是指针算术的语法糖，甚至 i[a] 也合法；B：指针算术以元素为单位；C：数组形参退化为指针，函数内无法用 sizeof 得到原数组长度，需另传长度参数。D 错误：指针相减只在两指针指向同一数组（或末尾后一位置）时才有定义，跨数组相减是未定义行为。",
+    "tags": ["指针", "数组"],
+    "difficulty": "medium",
+    "chapter": "mod-c-programming-c-1",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-c-programming-q-17",
+    "slug": "question-17",
+    "type": "multiple",
+    "stem": "关于 C 程序的内存分区，下列说法正确的有？（多选）",
+    "options": [
+      { "key": "A", "text": "局部自动变量分配在栈上，随函数调用和返回自动创建与销毁" },
+      { "key": "B", "text": "malloc 分配的内存位于堆区，生命周期由程序员通过 free 控制" },
+      { "key": "C", "text": "全局变量和 static 变量位于静态存储区（数据段/BSS 段）" },
+      { "key": "D", "text": "字符串字面量存放在栈上，函数返回后失效" }
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "A、B、C 是标准的内存布局描述：栈（自动变量）、堆（动态分配）、数据段/BSS（全局与静态，未初始化的归 BSS 并清零）。D 错误：字符串字面量具有静态存储期，通常放在只读数据段（.rodata），整个程序运行期间都有效，但尝试修改它是未定义行为。",
+    "tags": ["内存布局", "存储类别"],
+    "difficulty": "medium",
+    "chapter": "mod-c-programming-c-2",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-c-programming-q-18",
+    "slug": "question-18",
+    "type": "multiple",
+    "stem": "使用 fgets 而非 gets 读取一行输入被认为是安全的做法。关于二者，下列说法正确的有？（多选）",
+    "options": [
+      { "key": "A", "text": "gets 无法限制读入长度，极易造成缓冲区溢出，已从 C11 标准中移除" },
+      { "key": "B", "text": "fgets 可指定缓冲区大小，最多读入 size-1 个字符并补 '\\0'" },
+      { "key": "C", "text": "fgets 读到的行中可能包含换行符 '\\n'，常需手动去除" },
+      { "key": "D", "text": "fgets 在任何情况下都不可能返回 NULL" }
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "gets 因无长度限制成为缓冲区溢出攻击的经典入口，C11 已将其删除（A 对）。fgets(buf, size, fp) 最多写入 size-1 个字符并保证以 '\\0' 结尾（B 对），若缓冲区足够会保留行尾 '\\n'（C 对）。D 错误：读到文件末尾或发生读错误时 fgets 返回 NULL，调用后应当检查。",
+    "tags": ["文件操作", "缓冲区安全"],
+    "difficulty": "medium",
+    "chapter": "mod-c-programming-c-3",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-c-programming-q-19",
+    "slug": "question-19",
+    "type": "judge",
+    "stem": "判断：表达式 5 / 2 在 C 中的结果是 2，而 5.0 / 2 的结果是 2.5，因为两个整数相除执行整数除法（截断小数部分）。",
+    "options": [],
+    "answer": ["T"],
+    "explanation": "正确。两个 int 相除执行整数除法，商向零截断，5 / 2 == 2；只要有一个操作数是浮点类型，另一个会被隐式转换，5.0 / 2 按浮点除法得 2.5。想得到浮点结果可写 (double)a / b。整数除法截断是初学者计算平均值时的高频坑。",
+    "tags": ["运算符", "类型转换"],
+    "difficulty": "easy",
+    "chapter": "mod-c-programming-c-1",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-c-programming-q-20",
+    "slug": "question-20",
+    "type": "judge",
+    "stem": "判断：switch 语句中，某个 case 分支若不写 break，程序会继续执行（贯穿）到下一个 case 的语句。",
+    "options": [],
+    "answer": ["T"],
+    "explanation": "正确。case 标签只是跳转入口，匹配后从该处顺序执行直到遇到 break 或 switch 结束，这称为 fall-through（贯穿）。它偶尔被有意用于多值合并处理，但更多时候是漏写 break 造成的 bug，现代编译器可用 -Wimplicit-fallthrough 检查。",
+    "tags": ["流程控制", "switch"],
+    "difficulty": "easy",
+    "chapter": "mod-c-programming-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-c-programming-q-21",
+    "slug": "question-21",
+    "type": "judge",
+    "stem": "判断：strcpy(dest, src) 会自动检查 dest 缓冲区的大小，若空间不足会安全截断，不会发生溢出。",
+    "options": [],
+    "answer": ["F"],
+    "explanation": "错误。strcpy 只是一路复制直到遇到 src 的 '\\0'，完全不知道 dest 有多大，空间不足就直接越界写，是缓冲区溢出漏洞的经典来源。更安全的替代：strncpy（注意可能不补 '\\0'）、snprintf(dest, size, \"%s\", src)，或 C11 附录 K 的 strcpy_s。",
+    "tags": ["字符串", "缓冲区安全"],
+    "difficulty": "easy",
+    "chapter": "mod-c-programming-c-3",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-c-programming-q-22",
+    "slug": "question-22",
+    "type": "judge",
+    "stem": "判断：结构体变量之间可以用 = 直接整体赋值（成员逐一拷贝），但用 == 直接比较两个结构体是否相等是不允许的。",
+    "options": [],
+    "answer": ["T"],
+    "explanation": "正确。C 支持同类型结构体整体赋值，效果是逐字节/逐成员拷贝（含数组成员；指针成员只拷贝指针值，属浅拷贝）。但标准没有为结构体定义 ==/!= 运算符，直接比较会编译错误；比较需逐成员进行，用 memcmp 也不可靠，因为填充字节的内容不确定。",
+    "tags": ["结构体", "基础语法"],
+    "difficulty": "medium",
+    "chapter": "mod-c-programming-c-1",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-c-programming-q-23",
+    "slug": "question-23",
+    "type": "short",
+    "stem": "程序反复 malloc 分配内存却始终不 free，导致进程占用内存不断增长。这种缺陷的专业名称是什么？",
+    "options": [],
+    "answer": ["内存泄漏|memory leak|内存泄露"],
+    "explanation": "内存泄漏（memory leak）：动态分配的内存失去所有引用或从未释放，无法归还给分配器，长期运行的服务会因此耗尽内存。定位工具包括 Valgrind（memcheck）、AddressSanitizer/LeakSanitizer 等；预防手段是明确所有权约定、每条分配路径都有对应的 free。",
+    "tags": ["动态内存", "调试"],
+    "difficulty": "easy",
+    "chapter": "mod-c-programming-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-c-programming-q-24",
+    "slug": "question-24",
+    "type": "short",
+    "stem": "写出计算 C 语言中某类型或变量所占字节数的运算符名称（编译期求值，如求 int 的大小）。",
+    "options": [],
+    "answer": ["sizeof|sizeof运算符|sizeof 运算符"],
+    "explanation": "sizeof 是编译期单目运算符（对变长数组 VLA 除外，其 sizeof 在运行期求值），返回类型为 size_t 的字节数。常见用法：malloc(n * sizeof *p) 比 sizeof(int) 更抗类型变更；sizeof(a)/sizeof(a[0]) 求数组元素个数——但仅对真数组有效，对退化成指针的形参无效。",
+    "tags": ["运算符", "基础语法"],
+    "difficulty": "hard",
+    "chapter": "mod-c-programming-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
   }
 ]
