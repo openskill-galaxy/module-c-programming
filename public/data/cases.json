@@ -5,11 +5,7 @@
     "description": "通过HelloWorld程序掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-002898",
-      "c-q-001275",
-      "c-q-001449"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloWorld程序"
     ],
@@ -29,11 +25,7 @@
     "description": "通过温度转换掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000968",
-      "c-q-000186",
-      "c-q-002528"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "温度转换"
     ],
@@ -53,11 +45,7 @@
     "description": "通过判断奇偶数掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000202",
-      "c-q-002579",
-      "c-q-002781"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断奇偶数"
     ],
@@ -77,11 +65,7 @@
     "description": "通过求最大值最小值掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000514",
-      "c-q-000062",
-      "c-q-001111"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大值最小值"
     ],
@@ -101,11 +85,7 @@
     "description": "通过成绩等级判断掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-003599",
-      "c-q-000902",
-      "c-q-003607"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -125,11 +105,7 @@
     "description": "通过九九乘法表掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001570",
-      "c-q-001478",
-      "c-q-000813"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -149,11 +125,7 @@
     "description": "通过求阶乘掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001502",
-      "c-q-003579",
-      "c-q-002540"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求阶乘"
     ],
@@ -173,11 +145,7 @@
     "description": "通过判断素数掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-002452",
-      "c-q-003481",
-      "c-q-003450"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断素数"
     ],
@@ -197,11 +165,7 @@
     "description": "通过求最大公约数掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000412",
-      "c-q-002766",
-      "c-q-002583"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大公约数"
     ],
@@ -221,11 +185,7 @@
     "description": "通过斐波那契数列掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000921",
-      "c-q-002107",
-      "c-q-002150"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "斐波那契数列"
     ],
@@ -245,11 +205,7 @@
     "description": "通过数组求和掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-002112",
-      "c-q-002126",
-      "c-q-000376"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -269,11 +225,7 @@
     "description": "通过数组排序掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-002313",
-      "c-q-001933",
-      "c-q-001815"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -293,11 +245,7 @@
     "description": "通过二分查找掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000512",
-      "c-q-003141",
-      "c-q-002059"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "二分查找"
     ],
@@ -317,11 +265,7 @@
     "description": "通过字符串长度统计掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000415",
-      "c-q-000246",
-      "c-q-000117"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串长度统计"
     ],
@@ -341,11 +285,7 @@
     "description": "通过字符串复制掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001341",
-      "c-q-001001",
-      "c-q-000739"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串复制"
     ],
@@ -365,11 +305,7 @@
     "description": "通过字符串比较掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-002385",
-      "c-q-001181",
-      "c-q-001271"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串比较"
     ],
@@ -389,11 +325,7 @@
     "description": "通过字符串反转掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001551",
-      "c-q-000546",
-      "c-q-001493"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串反转"
     ],
@@ -413,11 +345,7 @@
     "description": "通过函数封装案例掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-002795",
-      "c-q-002675",
-      "c-q-000822"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "函数封装案例"
     ],
@@ -437,11 +365,7 @@
     "description": "通过递归案例掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001989",
-      "c-q-000903",
-      "c-q-001495"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归案例"
     ],
@@ -461,11 +385,7 @@
     "description": "通过指针交换两个数掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000824",
-      "c-q-002783",
-      "c-q-002156"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "指针交换两个数"
     ],
@@ -485,11 +405,7 @@
     "description": "通过指针遍历数组掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000541",
-      "c-q-002709",
-      "c-q-003662"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "指针遍历数组"
     ],
@@ -509,11 +425,7 @@
     "description": "通过结构体保存学生信息掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001403",
-      "c-q-001659",
-      "c-q-000879"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "结构体保存学生信息"
     ],
@@ -533,11 +445,7 @@
     "description": "通过结构体数组排序掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000332",
-      "c-q-000346",
-      "c-q-002682"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "结构体数组排序"
     ],
@@ -557,11 +465,7 @@
     "description": "通过文件保存成绩掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-002829",
-      "c-q-000615",
-      "c-q-002450"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "文件保存成绩"
     ],
@@ -581,11 +485,7 @@
     "description": "通过通讯录系统掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-003009",
-      "c-q-000334",
-      "c-q-001166"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "通讯录系统"
     ],
@@ -605,11 +505,7 @@
     "description": "通过学生成绩管理系统掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000792",
-      "c-q-001380",
-      "c-q-003602"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生成绩管理系统"
     ],
@@ -629,11 +525,7 @@
     "description": "通过简易图书管理系统掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-002312",
-      "c-q-003650",
-      "c-q-003395"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "简易图书管理系统"
     ],
@@ -653,11 +545,7 @@
     "description": "通过程序调试案例掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001976",
-      "c-q-001434",
-      "c-q-002583"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "程序调试案例"
     ],
@@ -677,11 +565,7 @@
     "description": "通过常见编译错误案例掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001051",
-      "c-q-000390",
-      "c-q-002040"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "常见编译错误案例"
     ],
@@ -701,11 +585,7 @@
     "description": "通过课程设计报告案例掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000147",
-      "c-q-001312",
-      "c-q-003342"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告案例"
     ],
@@ -725,11 +605,7 @@
     "description": "通过HelloWorld程序掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001208",
-      "c-q-001075",
-      "c-q-000896"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloWorld程序"
     ],
@@ -749,11 +625,7 @@
     "description": "通过温度转换掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001800",
-      "c-q-002871",
-      "c-q-002725"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "温度转换"
     ],
@@ -773,11 +645,7 @@
     "description": "通过判断奇偶数掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000316",
-      "c-q-001894",
-      "c-q-002295"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断奇偶数"
     ],
@@ -797,11 +665,7 @@
     "description": "通过求最大值最小值掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-002622",
-      "c-q-003485",
-      "c-q-001854"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大值最小值"
     ],
@@ -821,11 +685,7 @@
     "description": "通过成绩等级判断掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001842",
-      "c-q-002779",
-      "c-q-002315"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -845,11 +705,7 @@
     "description": "通过九九乘法表掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-003564",
-      "c-q-002433",
-      "c-q-001392"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -869,11 +725,7 @@
     "description": "通过求阶乘掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000317",
-      "c-q-001715",
-      "c-q-000181"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求阶乘"
     ],
@@ -893,11 +745,7 @@
     "description": "通过判断素数掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000894",
-      "c-q-002064",
-      "c-q-002361"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断素数"
     ],
@@ -917,11 +765,7 @@
     "description": "通过求最大公约数掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-003406",
-      "c-q-000075",
-      "c-q-003423"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大公约数"
     ],
@@ -941,11 +785,7 @@
     "description": "通过斐波那契数列掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001411",
-      "c-q-002212",
-      "c-q-000656"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "斐波那契数列"
     ],
@@ -965,11 +805,7 @@
     "description": "通过数组求和掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001124",
-      "c-q-000487",
-      "c-q-001869"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -989,11 +825,7 @@
     "description": "通过数组排序掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000044",
-      "c-q-000018",
-      "c-q-000811"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -1013,11 +845,7 @@
     "description": "通过二分查找掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000203",
-      "c-q-000655",
-      "c-q-002096"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "二分查找"
     ],
@@ -1037,11 +865,7 @@
     "description": "通过字符串长度统计掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001974",
-      "c-q-003104",
-      "c-q-000532"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串长度统计"
     ],
@@ -1061,11 +885,7 @@
     "description": "通过字符串复制掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-003474",
-      "c-q-001739",
-      "c-q-001220"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串复制"
     ],
@@ -1085,11 +905,7 @@
     "description": "通过字符串比较掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000499",
-      "c-q-001235",
-      "c-q-001800"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串比较"
     ],
@@ -1109,11 +925,7 @@
     "description": "通过字符串反转掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000760",
-      "c-q-002898",
-      "c-q-000015"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串反转"
     ],
@@ -1133,11 +945,7 @@
     "description": "通过函数封装案例掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-002326",
-      "c-q-003195",
-      "c-q-003486"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "函数封装案例"
     ],
@@ -1157,11 +965,7 @@
     "description": "通过递归案例掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000160",
-      "c-q-002414",
-      "c-q-003032"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归案例"
     ],
@@ -1181,11 +985,7 @@
     "description": "通过指针交换两个数掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-003346",
-      "c-q-001290",
-      "c-q-002407"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "指针交换两个数"
     ],
@@ -1205,11 +1005,7 @@
     "description": "通过指针遍历数组掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001862",
-      "c-q-000941",
-      "c-q-000333"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "指针遍历数组"
     ],
@@ -1229,11 +1025,7 @@
     "description": "通过结构体保存学生信息掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-003068",
-      "c-q-002873",
-      "c-q-002233"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "结构体保存学生信息"
     ],
@@ -1253,11 +1045,7 @@
     "description": "通过结构体数组排序掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-002049",
-      "c-q-003377",
-      "c-q-001418"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "结构体数组排序"
     ],
@@ -1277,11 +1065,7 @@
     "description": "通过文件保存成绩掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-002841",
-      "c-q-000240",
-      "c-q-002454"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "文件保存成绩"
     ],
@@ -1301,11 +1085,7 @@
     "description": "通过通讯录系统掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001909",
-      "c-q-000857",
-      "c-q-000012"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "通讯录系统"
     ],
@@ -1325,11 +1105,7 @@
     "description": "通过学生成绩管理系统掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-003356",
-      "c-q-001439",
-      "c-q-000863"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生成绩管理系统"
     ],
@@ -1349,11 +1125,7 @@
     "description": "通过简易图书管理系统掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001954",
-      "c-q-001564",
-      "c-q-001133"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "简易图书管理系统"
     ],
@@ -1373,11 +1145,7 @@
     "description": "通过程序调试案例掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-002883",
-      "c-q-000053",
-      "c-q-001102"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "程序调试案例"
     ],
@@ -1397,11 +1165,7 @@
     "description": "通过常见编译错误案例掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-003190",
-      "c-q-002684",
-      "c-q-001516"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "常见编译错误案例"
     ],
@@ -1421,11 +1185,7 @@
     "description": "通过课程设计报告案例掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001539",
-      "c-q-000305",
-      "c-q-002972"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告案例"
     ],
@@ -1445,11 +1205,7 @@
     "description": "通过HelloWorld程序掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000497",
-      "c-q-001623",
-      "c-q-000659"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloWorld程序"
     ],
@@ -1469,11 +1225,7 @@
     "description": "通过温度转换掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000632",
-      "c-q-003521",
-      "c-q-001088"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "温度转换"
     ],
@@ -1493,11 +1245,7 @@
     "description": "通过判断奇偶数掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-002972",
-      "c-q-002880",
-      "c-q-000054"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断奇偶数"
     ],
@@ -1517,11 +1265,7 @@
     "description": "通过求最大值最小值掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-003694",
-      "c-q-002310",
-      "c-q-001333"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大值最小值"
     ],
@@ -1541,11 +1285,7 @@
     "description": "通过成绩等级判断掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001276",
-      "c-q-001694",
-      "c-q-002060"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -1565,11 +1305,7 @@
     "description": "通过九九乘法表掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001139",
-      "c-q-001017",
-      "c-q-000493"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -1589,11 +1325,7 @@
     "description": "通过求阶乘掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000100",
-      "c-q-000841",
-      "c-q-001006"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求阶乘"
     ],
@@ -1613,11 +1345,7 @@
     "description": "通过判断素数掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001778",
-      "c-q-002926",
-      "c-q-001190"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断素数"
     ],
@@ -1637,11 +1365,7 @@
     "description": "通过求最大公约数掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001296",
-      "c-q-001883",
-      "c-q-001161"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大公约数"
     ],
@@ -1661,11 +1385,7 @@
     "description": "通过斐波那契数列掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001217",
-      "c-q-001360",
-      "c-q-001119"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "斐波那契数列"
     ],
@@ -1685,11 +1405,7 @@
     "description": "通过数组求和掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000383",
-      "c-q-002582",
-      "c-q-000230"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -1709,11 +1425,7 @@
     "description": "通过数组排序掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001248",
-      "c-q-003032",
-      "c-q-002385"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -1733,11 +1445,7 @@
     "description": "通过二分查找掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001759",
-      "c-q-003086",
-      "c-q-003312"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "二分查找"
     ],
@@ -1757,11 +1465,7 @@
     "description": "通过字符串长度统计掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-003527",
-      "c-q-003616",
-      "c-q-000341"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串长度统计"
     ],
@@ -1781,11 +1485,7 @@
     "description": "通过字符串复制掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-003575",
-      "c-q-002909",
-      "c-q-001773"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串复制"
     ],
@@ -1805,11 +1505,7 @@
     "description": "通过字符串比较掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000211",
-      "c-q-000065",
-      "c-q-000975"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串比较"
     ],
@@ -1829,11 +1525,7 @@
     "description": "通过字符串反转掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-003068",
-      "c-q-000285",
-      "c-q-003682"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串反转"
     ],
@@ -1853,11 +1545,7 @@
     "description": "通过函数封装案例掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-002953",
-      "c-q-001777",
-      "c-q-001990"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "函数封装案例"
     ],
@@ -1877,11 +1565,7 @@
     "description": "通过递归案例掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-001356",
-      "c-q-000256",
-      "c-q-002741"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归案例"
     ],
@@ -1901,11 +1585,7 @@
     "description": "通过指针交换两个数掌握C语言编程方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "c-q-000444",
-      "c-q-003034",
-      "c-q-003577"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "指针交换两个数"
     ],
@@ -1925,11 +1605,7 @@
     "description": "通过指针遍历数组掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000096",
-      "c-q-002877",
-      "c-q-003356"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "指针遍历数组"
     ],
@@ -1949,11 +1625,7 @@
     "description": "通过结构体保存学生信息掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002716",
-      "c-q-002815",
-      "c-q-000454"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "结构体保存学生信息"
     ],
@@ -1973,11 +1645,7 @@
     "description": "通过结构体数组排序掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000023",
-      "c-q-000579",
-      "c-q-002825"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "结构体数组排序"
     ],
@@ -1997,11 +1665,7 @@
     "description": "通过文件保存成绩掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000188",
-      "c-q-002444",
-      "c-q-002970"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "文件保存成绩"
     ],
@@ -2021,11 +1685,7 @@
     "description": "通过通讯录系统掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-003263",
-      "c-q-003260",
-      "c-q-002161"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "通讯录系统"
     ],
@@ -2045,11 +1705,7 @@
     "description": "通过学生成绩管理系统掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000552",
-      "c-q-000912",
-      "c-q-003043"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生成绩管理系统"
     ],
@@ -2069,11 +1725,7 @@
     "description": "通过简易图书管理系统掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001578",
-      "c-q-003157",
-      "c-q-003603"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "简易图书管理系统"
     ],
@@ -2093,11 +1745,7 @@
     "description": "通过程序调试案例掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002458",
-      "c-q-003571",
-      "c-q-001874"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "程序调试案例"
     ],
@@ -2117,11 +1765,7 @@
     "description": "通过常见编译错误案例掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002875",
-      "c-q-002076",
-      "c-q-001735"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "常见编译错误案例"
     ],
@@ -2141,11 +1785,7 @@
     "description": "通过课程设计报告案例掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001929",
-      "c-q-003062",
-      "c-q-000474"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告案例"
     ],
@@ -2165,11 +1805,7 @@
     "description": "通过HelloWorld程序掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000709",
-      "c-q-000737",
-      "c-q-000300"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloWorld程序"
     ],
@@ -2189,11 +1825,7 @@
     "description": "通过温度转换掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-003507",
-      "c-q-003657",
-      "c-q-003556"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "温度转换"
     ],
@@ -2213,11 +1845,7 @@
     "description": "通过判断奇偶数掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001489",
-      "c-q-002064",
-      "c-q-000831"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断奇偶数"
     ],
@@ -2237,11 +1865,7 @@
     "description": "通过求最大值最小值掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-003417",
-      "c-q-000387",
-      "c-q-001967"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大值最小值"
     ],
@@ -2261,11 +1885,7 @@
     "description": "通过成绩等级判断掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002481",
-      "c-q-000260",
-      "c-q-002230"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -2285,11 +1905,7 @@
     "description": "通过九九乘法表掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-003617",
-      "c-q-001716",
-      "c-q-002775"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -2309,11 +1925,7 @@
     "description": "通过求阶乘掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000612",
-      "c-q-003206",
-      "c-q-000937"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求阶乘"
     ],
@@ -2333,11 +1945,7 @@
     "description": "通过判断素数掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002557",
-      "c-q-000601",
-      "c-q-000742"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断素数"
     ],
@@ -2357,11 +1965,7 @@
     "description": "通过求最大公约数掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001788",
-      "c-q-002760",
-      "c-q-003184"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大公约数"
     ],
@@ -2381,11 +1985,7 @@
     "description": "通过斐波那契数列掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001563",
-      "c-q-000307",
-      "c-q-001722"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "斐波那契数列"
     ],
@@ -2405,11 +2005,7 @@
     "description": "通过数组求和掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002325",
-      "c-q-000780",
-      "c-q-003167"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -2429,11 +2025,7 @@
     "description": "通过数组排序掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002410",
-      "c-q-000353",
-      "c-q-001080"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -2453,11 +2045,7 @@
     "description": "通过二分查找掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001141",
-      "c-q-001967",
-      "c-q-000461"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "二分查找"
     ],
@@ -2477,11 +2065,7 @@
     "description": "通过字符串长度统计掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000732",
-      "c-q-000540",
-      "c-q-000740"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串长度统计"
     ],
@@ -2501,11 +2085,7 @@
     "description": "通过字符串复制掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002915",
-      "c-q-000301",
-      "c-q-001863"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串复制"
     ],
@@ -2525,11 +2105,7 @@
     "description": "通过字符串比较掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000433",
-      "c-q-002137",
-      "c-q-003193"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串比较"
     ],
@@ -2549,11 +2125,7 @@
     "description": "通过字符串反转掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001884",
-      "c-q-000807",
-      "c-q-000999"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串反转"
     ],
@@ -2573,11 +2145,7 @@
     "description": "通过函数封装案例掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001665",
-      "c-q-001494",
-      "c-q-001690"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "函数封装案例"
     ],
@@ -2597,11 +2165,7 @@
     "description": "通过递归案例掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-003654",
-      "c-q-000136",
-      "c-q-001427"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归案例"
     ],
@@ -2621,11 +2185,7 @@
     "description": "通过指针交换两个数掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002816",
-      "c-q-001590",
-      "c-q-002471"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "指针交换两个数"
     ],
@@ -2645,11 +2205,7 @@
     "description": "通过指针遍历数组掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000006",
-      "c-q-001562",
-      "c-q-000364"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "指针遍历数组"
     ],
@@ -2669,11 +2225,7 @@
     "description": "通过结构体保存学生信息掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002163",
-      "c-q-003551",
-      "c-q-003107"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "结构体保存学生信息"
     ],
@@ -2693,11 +2245,7 @@
     "description": "通过结构体数组排序掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002316",
-      "c-q-003020",
-      "c-q-002971"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "结构体数组排序"
     ],
@@ -2717,11 +2265,7 @@
     "description": "通过文件保存成绩掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000434",
-      "c-q-002045",
-      "c-q-001916"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "文件保存成绩"
     ],
@@ -2741,11 +2285,7 @@
     "description": "通过通讯录系统掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001770",
-      "c-q-001553",
-      "c-q-000317"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "通讯录系统"
     ],
@@ -2765,11 +2305,7 @@
     "description": "通过学生成绩管理系统掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001951",
-      "c-q-001456",
-      "c-q-002612"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生成绩管理系统"
     ],
@@ -2789,11 +2325,7 @@
     "description": "通过简易图书管理系统掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001789",
-      "c-q-000656",
-      "c-q-002078"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "简易图书管理系统"
     ],
@@ -2813,11 +2345,7 @@
     "description": "通过程序调试案例掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-003050",
-      "c-q-002228",
-      "c-q-000988"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "程序调试案例"
     ],
@@ -2837,11 +2365,7 @@
     "description": "通过常见编译错误案例掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001541",
-      "c-q-000288",
-      "c-q-000346"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "常见编译错误案例"
     ],
@@ -2861,11 +2385,7 @@
     "description": "通过课程设计报告案例掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002743",
-      "c-q-002664",
-      "c-q-003076"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告案例"
     ],
@@ -2885,11 +2405,7 @@
     "description": "通过HelloWorld程序掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-003328",
-      "c-q-000193",
-      "c-q-001830"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloWorld程序"
     ],
@@ -2909,11 +2425,7 @@
     "description": "通过温度转换掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000735",
-      "c-q-002645",
-      "c-q-001393"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "温度转换"
     ],
@@ -2933,11 +2445,7 @@
     "description": "通过判断奇偶数掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000182",
-      "c-q-000588",
-      "c-q-000772"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断奇偶数"
     ],
@@ -2957,11 +2465,7 @@
     "description": "通过求最大值最小值掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002983",
-      "c-q-000767",
-      "c-q-001074"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大值最小值"
     ],
@@ -2981,11 +2485,7 @@
     "description": "通过成绩等级判断掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002996",
-      "c-q-002545",
-      "c-q-002486"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -3005,11 +2505,7 @@
     "description": "通过九九乘法表掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001544",
-      "c-q-001289",
-      "c-q-001038"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -3029,11 +2525,7 @@
     "description": "通过求阶乘掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002602",
-      "c-q-003097",
-      "c-q-000302"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求阶乘"
     ],
@@ -3053,11 +2545,7 @@
     "description": "通过判断素数掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001038",
-      "c-q-000362",
-      "c-q-001371"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断素数"
     ],
@@ -3077,11 +2565,7 @@
     "description": "通过求最大公约数掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000488",
-      "c-q-002062",
-      "c-q-001593"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大公约数"
     ],
@@ -3101,11 +2585,7 @@
     "description": "通过斐波那契数列掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000190",
-      "c-q-000543",
-      "c-q-001175"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "斐波那契数列"
     ],
@@ -3125,11 +2605,7 @@
     "description": "通过数组求和掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001638",
-      "c-q-000943",
-      "c-q-000715"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -3149,11 +2625,7 @@
     "description": "通过数组排序掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001091",
-      "c-q-001075",
-      "c-q-002162"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -3173,11 +2645,7 @@
     "description": "通过二分查找掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000689",
-      "c-q-001886",
-      "c-q-000157"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "二分查找"
     ],
@@ -3197,11 +2665,7 @@
     "description": "通过字符串长度统计掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000535",
-      "c-q-002744",
-      "c-q-003519"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串长度统计"
     ],
@@ -3221,11 +2685,7 @@
     "description": "通过字符串复制掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000004",
-      "c-q-000608",
-      "c-q-000625"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串复制"
     ],
@@ -3245,11 +2705,7 @@
     "description": "通过字符串比较掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000254",
-      "c-q-001271",
-      "c-q-001265"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串比较"
     ],
@@ -3269,11 +2725,7 @@
     "description": "通过字符串反转掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-003241",
-      "c-q-001256",
-      "c-q-002405"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串反转"
     ],
@@ -3293,11 +2745,7 @@
     "description": "通过函数封装案例掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001901",
-      "c-q-001314",
-      "c-q-001234"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "函数封装案例"
     ],
@@ -3317,11 +2765,7 @@
     "description": "通过递归案例掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002938",
-      "c-q-003034",
-      "c-q-002832"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归案例"
     ],
@@ -3341,11 +2785,7 @@
     "description": "通过指针交换两个数掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-003124",
-      "c-q-003030",
-      "c-q-001995"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "指针交换两个数"
     ],
@@ -3365,11 +2805,7 @@
     "description": "通过指针遍历数组掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000479",
-      "c-q-002552",
-      "c-q-003629"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "指针遍历数组"
     ],
@@ -3389,11 +2825,7 @@
     "description": "通过结构体保存学生信息掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001766",
-      "c-q-001907",
-      "c-q-003445"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "结构体保存学生信息"
     ],
@@ -3413,11 +2845,7 @@
     "description": "通过结构体数组排序掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000530",
-      "c-q-002253",
-      "c-q-001337"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "结构体数组排序"
     ],
@@ -3437,11 +2865,7 @@
     "description": "通过文件保存成绩掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002317",
-      "c-q-001346",
-      "c-q-000725"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "文件保存成绩"
     ],
@@ -3461,11 +2885,7 @@
     "description": "通过通讯录系统掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001259",
-      "c-q-000829",
-      "c-q-002671"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "通讯录系统"
     ],
@@ -3485,11 +2905,7 @@
     "description": "通过学生成绩管理系统掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002425",
-      "c-q-002637",
-      "c-q-003211"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生成绩管理系统"
     ],
@@ -3509,11 +2925,7 @@
     "description": "通过简易图书管理系统掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000238",
-      "c-q-003218",
-      "c-q-000767"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "简易图书管理系统"
     ],
@@ -3533,11 +2945,7 @@
     "description": "通过程序调试案例掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-003468",
-      "c-q-000834",
-      "c-q-000304"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "程序调试案例"
     ],
@@ -3557,11 +2965,7 @@
     "description": "通过常见编译错误案例掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001161",
-      "c-q-001359",
-      "c-q-002765"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "常见编译错误案例"
     ],
@@ -3581,11 +2985,7 @@
     "description": "通过课程设计报告案例掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000596",
-      "c-q-003373",
-      "c-q-001677"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告案例"
     ],
@@ -3605,11 +3005,7 @@
     "description": "通过HelloWorld程序掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-003417",
-      "c-q-000101",
-      "c-q-001879"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloWorld程序"
     ],
@@ -3629,11 +3025,7 @@
     "description": "通过温度转换掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000114",
-      "c-q-001198",
-      "c-q-001323"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "温度转换"
     ],
@@ -3653,11 +3045,7 @@
     "description": "通过判断奇偶数掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001034",
-      "c-q-000165",
-      "c-q-001431"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断奇偶数"
     ],
@@ -3677,11 +3065,7 @@
     "description": "通过求最大值最小值掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000302",
-      "c-q-003646",
-      "c-q-003235"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大值最小值"
     ],
@@ -3701,11 +3085,7 @@
     "description": "通过成绩等级判断掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-001045",
-      "c-q-002955",
-      "c-q-002311"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -3725,11 +3105,7 @@
     "description": "通过九九乘法表掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002650",
-      "c-q-000108",
-      "c-q-002669"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -3749,11 +3125,7 @@
     "description": "通过求阶乘掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000384",
-      "c-q-002769",
-      "c-q-001050"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求阶乘"
     ],
@@ -3773,11 +3145,7 @@
     "description": "通过判断素数掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-002266",
-      "c-q-002192",
-      "c-q-003332"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断素数"
     ],
@@ -3797,11 +3165,7 @@
     "description": "通过求最大公约数掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000473",
-      "c-q-001926",
-      "c-q-000155"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大公约数"
     ],
@@ -3821,11 +3185,7 @@
     "description": "通过斐波那契数列掌握C语言编程方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "c-q-000876",
-      "c-q-002527",
-      "c-q-000027"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "斐波那契数列"
     ],
@@ -3845,11 +3205,7 @@
     "description": "通过数组求和掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001330",
-      "c-q-000664",
-      "c-q-002623"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -3869,11 +3225,7 @@
     "description": "通过数组排序掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003523",
-      "c-q-003020",
-      "c-q-000819"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -3893,11 +3245,7 @@
     "description": "通过二分查找掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002768",
-      "c-q-001613",
-      "c-q-000003"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "二分查找"
     ],
@@ -3917,11 +3265,7 @@
     "description": "通过字符串长度统计掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002834",
-      "c-q-003543",
-      "c-q-000106"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串长度统计"
     ],
@@ -3941,11 +3285,7 @@
     "description": "通过字符串复制掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000303",
-      "c-q-000725",
-      "c-q-003166"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串复制"
     ],
@@ -3965,11 +3305,7 @@
     "description": "通过字符串比较掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000886",
-      "c-q-003222",
-      "c-q-000020"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串比较"
     ],
@@ -3989,11 +3325,7 @@
     "description": "通过字符串反转掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000492",
-      "c-q-001207",
-      "c-q-001107"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串反转"
     ],
@@ -4013,11 +3345,7 @@
     "description": "通过函数封装案例掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001475",
-      "c-q-001020",
-      "c-q-002659"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "函数封装案例"
     ],
@@ -4037,11 +3365,7 @@
     "description": "通过递归案例掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003045",
-      "c-q-001898",
-      "c-q-000272"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归案例"
     ],
@@ -4061,11 +3385,7 @@
     "description": "通过指针交换两个数掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002588",
-      "c-q-000154",
-      "c-q-000911"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "指针交换两个数"
     ],
@@ -4085,11 +3405,7 @@
     "description": "通过指针遍历数组掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001723",
-      "c-q-001213",
-      "c-q-003178"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "指针遍历数组"
     ],
@@ -4109,11 +3425,7 @@
     "description": "通过结构体保存学生信息掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001958",
-      "c-q-001656",
-      "c-q-002532"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "结构体保存学生信息"
     ],
@@ -4133,11 +3445,7 @@
     "description": "通过结构体数组排序掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000640",
-      "c-q-000681",
-      "c-q-001558"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "结构体数组排序"
     ],
@@ -4157,11 +3465,7 @@
     "description": "通过文件保存成绩掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002157",
-      "c-q-001815",
-      "c-q-002773"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "文件保存成绩"
     ],
@@ -4181,11 +3485,7 @@
     "description": "通过通讯录系统掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002006",
-      "c-q-001844",
-      "c-q-002077"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "通讯录系统"
     ],
@@ -4205,11 +3505,7 @@
     "description": "通过学生成绩管理系统掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000744",
-      "c-q-000056",
-      "c-q-003258"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生成绩管理系统"
     ],
@@ -4229,11 +3525,7 @@
     "description": "通过简易图书管理系统掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000333",
-      "c-q-001496",
-      "c-q-003625"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "简易图书管理系统"
     ],
@@ -4253,11 +3545,7 @@
     "description": "通过程序调试案例掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002718",
-      "c-q-002308",
-      "c-q-001704"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "程序调试案例"
     ],
@@ -4277,11 +3565,7 @@
     "description": "通过常见编译错误案例掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003094",
-      "c-q-002936",
-      "c-q-002322"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "常见编译错误案例"
     ],
@@ -4301,11 +3585,7 @@
     "description": "通过课程设计报告案例掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001056",
-      "c-q-002704",
-      "c-q-002878"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告案例"
     ],
@@ -4325,11 +3605,7 @@
     "description": "通过HelloWorld程序掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002664",
-      "c-q-001481",
-      "c-q-001421"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloWorld程序"
     ],
@@ -4349,11 +3625,7 @@
     "description": "通过温度转换掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003590",
-      "c-q-003283",
-      "c-q-001670"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "温度转换"
     ],
@@ -4373,11 +3645,7 @@
     "description": "通过判断奇偶数掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002528",
-      "c-q-003253",
-      "c-q-002856"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断奇偶数"
     ],
@@ -4397,11 +3665,7 @@
     "description": "通过求最大值最小值掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000484",
-      "c-q-000679",
-      "c-q-001428"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大值最小值"
     ],
@@ -4421,11 +3685,7 @@
     "description": "通过成绩等级判断掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001865",
-      "c-q-002856",
-      "c-q-000998"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -4445,11 +3705,7 @@
     "description": "通过九九乘法表掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000485",
-      "c-q-001153",
-      "c-q-001782"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -4469,11 +3725,7 @@
     "description": "通过求阶乘掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000701",
-      "c-q-002646",
-      "c-q-000042"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求阶乘"
     ],
@@ -4493,11 +3745,7 @@
     "description": "通过判断素数掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002742",
-      "c-q-000572",
-      "c-q-001601"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断素数"
     ],
@@ -4517,11 +3765,7 @@
     "description": "通过求最大公约数掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001115",
-      "c-q-002476",
-      "c-q-000958"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大公约数"
     ],
@@ -4541,11 +3785,7 @@
     "description": "通过斐波那契数列掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001653",
-      "c-q-000417",
-      "c-q-001249"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "斐波那契数列"
     ],
@@ -4565,11 +3805,7 @@
     "description": "通过数组求和掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003191",
-      "c-q-002854",
-      "c-q-000812"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -4589,11 +3825,7 @@
     "description": "通过数组排序掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000212",
-      "c-q-001544",
-      "c-q-000839"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -4613,11 +3845,7 @@
     "description": "通过二分查找掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003510",
-      "c-q-003309",
-      "c-q-000111"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "二分查找"
     ],
@@ -4637,11 +3865,7 @@
     "description": "通过字符串长度统计掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002887",
-      "c-q-002909",
-      "c-q-000397"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串长度统计"
     ],
@@ -4661,11 +3885,7 @@
     "description": "通过字符串复制掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000615",
-      "c-q-003337",
-      "c-q-000427"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串复制"
     ],
@@ -4685,11 +3905,7 @@
     "description": "通过字符串比较掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000235",
-      "c-q-002518",
-      "c-q-001782"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串比较"
     ],
@@ -4709,11 +3925,7 @@
     "description": "通过字符串反转掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003063",
-      "c-q-001839",
-      "c-q-001116"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串反转"
     ],
@@ -4733,11 +3945,7 @@
     "description": "通过函数封装案例掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002458",
-      "c-q-002234",
-      "c-q-002882"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "函数封装案例"
     ],
@@ -4757,11 +3965,7 @@
     "description": "通过递归案例掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001355",
-      "c-q-001585",
-      "c-q-001392"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归案例"
     ],
@@ -4781,11 +3985,7 @@
     "description": "通过指针交换两个数掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000195",
-      "c-q-003053",
-      "c-q-003571"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "指针交换两个数"
     ],
@@ -4805,11 +4005,7 @@
     "description": "通过指针遍历数组掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000309",
-      "c-q-003512",
-      "c-q-000378"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "指针遍历数组"
     ],
@@ -4829,11 +4025,7 @@
     "description": "通过结构体保存学生信息掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000583",
-      "c-q-001084",
-      "c-q-002019"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "结构体保存学生信息"
     ],
@@ -4853,11 +4045,7 @@
     "description": "通过结构体数组排序掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002412",
-      "c-q-000697",
-      "c-q-001081"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "结构体数组排序"
     ],
@@ -4877,11 +4065,7 @@
     "description": "通过文件保存成绩掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003605",
-      "c-q-001215",
-      "c-q-001801"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "文件保存成绩"
     ],
@@ -4901,11 +4085,7 @@
     "description": "通过通讯录系统掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001961",
-      "c-q-002099",
-      "c-q-000843"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "通讯录系统"
     ],
@@ -4925,11 +4105,7 @@
     "description": "通过学生成绩管理系统掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003488",
-      "c-q-000837",
-      "c-q-002747"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生成绩管理系统"
     ],
@@ -4949,11 +4125,7 @@
     "description": "通过简易图书管理系统掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001040",
-      "c-q-002423",
-      "c-q-000516"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "简易图书管理系统"
     ],
@@ -4973,11 +4145,7 @@
     "description": "通过程序调试案例掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003164",
-      "c-q-001141",
-      "c-q-000933"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "程序调试案例"
     ],
@@ -4997,11 +4165,7 @@
     "description": "通过常见编译错误案例掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001840",
-      "c-q-003379",
-      "c-q-002566"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "常见编译错误案例"
     ],
@@ -5021,11 +4185,7 @@
     "description": "通过课程设计报告案例掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000875",
-      "c-q-000193",
-      "c-q-000639"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告案例"
     ],
@@ -5045,11 +4205,7 @@
     "description": "通过HelloWorld程序掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003622",
-      "c-q-003232",
-      "c-q-000377"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloWorld程序"
     ],
@@ -5069,11 +4225,7 @@
     "description": "通过温度转换掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000484",
-      "c-q-000491",
-      "c-q-001521"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "温度转换"
     ],
@@ -5093,11 +4245,7 @@
     "description": "通过判断奇偶数掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001872",
-      "c-q-000934",
-      "c-q-001489"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断奇偶数"
     ],
@@ -5117,11 +4265,7 @@
     "description": "通过求最大值最小值掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003548",
-      "c-q-003182",
-      "c-q-002284"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大值最小值"
     ],
@@ -5141,11 +4285,7 @@
     "description": "通过成绩等级判断掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001190",
-      "c-q-001904",
-      "c-q-000500"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -5165,11 +4305,7 @@
     "description": "通过九九乘法表掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000187",
-      "c-q-003184",
-      "c-q-002517"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -5189,11 +4325,7 @@
     "description": "通过求阶乘掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003163",
-      "c-q-001259",
-      "c-q-001984"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求阶乘"
     ],
@@ -5213,11 +4345,7 @@
     "description": "通过判断素数掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001567",
-      "c-q-002587",
-      "c-q-000790"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断素数"
     ],
@@ -5237,11 +4365,7 @@
     "description": "通过求最大公约数掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001680",
-      "c-q-000817",
-      "c-q-001570"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大公约数"
     ],
@@ -5261,11 +4385,7 @@
     "description": "通过斐波那契数列掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002242",
-      "c-q-002736",
-      "c-q-003063"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "斐波那契数列"
     ],
@@ -5285,11 +4405,7 @@
     "description": "通过数组求和掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000271",
-      "c-q-002605",
-      "c-q-002369"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -5309,11 +4425,7 @@
     "description": "通过数组排序掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001665",
-      "c-q-002982",
-      "c-q-000477"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -5333,11 +4445,7 @@
     "description": "通过二分查找掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002115",
-      "c-q-003210",
-      "c-q-003468"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "二分查找"
     ],
@@ -5357,11 +4465,7 @@
     "description": "通过字符串长度统计掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000984",
-      "c-q-002393",
-      "c-q-001936"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串长度统计"
     ],
@@ -5381,11 +4485,7 @@
     "description": "通过字符串复制掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001767",
-      "c-q-003655",
-      "c-q-003676"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串复制"
     ],
@@ -5405,11 +4505,7 @@
     "description": "通过字符串比较掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003047",
-      "c-q-000609",
-      "c-q-000689"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串比较"
     ],
@@ -5429,11 +4525,7 @@
     "description": "通过字符串反转掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000409",
-      "c-q-002192",
-      "c-q-000929"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串反转"
     ],
@@ -5453,11 +4545,7 @@
     "description": "通过函数封装案例掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002183",
-      "c-q-002380",
-      "c-q-000949"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "函数封装案例"
     ],
@@ -5477,11 +4565,7 @@
     "description": "通过递归案例掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002391",
-      "c-q-002388",
-      "c-q-000117"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归案例"
     ],
@@ -5501,11 +4585,7 @@
     "description": "通过指针交换两个数掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001277",
-      "c-q-000976",
-      "c-q-003055"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "指针交换两个数"
     ],
@@ -5525,11 +4605,7 @@
     "description": "通过指针遍历数组掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002749",
-      "c-q-003002",
-      "c-q-001509"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "指针遍历数组"
     ],
@@ -5549,11 +4625,7 @@
     "description": "通过结构体保存学生信息掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001745",
-      "c-q-002108",
-      "c-q-003638"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "结构体保存学生信息"
     ],
@@ -5573,11 +4645,7 @@
     "description": "通过结构体数组排序掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000088",
-      "c-q-003140",
-      "c-q-002265"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "结构体数组排序"
     ],
@@ -5597,11 +4665,7 @@
     "description": "通过文件保存成绩掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001585",
-      "c-q-002857",
-      "c-q-003130"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "文件保存成绩"
     ],
@@ -5621,11 +4685,7 @@
     "description": "通过通讯录系统掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002991",
-      "c-q-000797",
-      "c-q-000701"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "通讯录系统"
     ],
@@ -5645,11 +4705,7 @@
     "description": "通过学生成绩管理系统掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003108",
-      "c-q-000498",
-      "c-q-003090"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "学生成绩管理系统"
     ],
@@ -5669,11 +4725,7 @@
     "description": "通过简易图书管理系统掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001772",
-      "c-q-002569",
-      "c-q-002250"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "简易图书管理系统"
     ],
@@ -5693,11 +4745,7 @@
     "description": "通过程序调试案例掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001896",
-      "c-q-002934",
-      "c-q-002088"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "程序调试案例"
     ],
@@ -5717,11 +4765,7 @@
     "description": "通过常见编译错误案例掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002720",
-      "c-q-003446",
-      "c-q-003523"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "常见编译错误案例"
     ],
@@ -5741,11 +4785,7 @@
     "description": "通过课程设计报告案例掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001021",
-      "c-q-003121",
-      "c-q-000276"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告案例"
     ],
@@ -5765,11 +4805,7 @@
     "description": "通过HelloWorld程序掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002143",
-      "c-q-000413",
-      "c-q-001158"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HelloWorld程序"
     ],
@@ -5789,11 +4825,7 @@
     "description": "通过温度转换掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002411",
-      "c-q-001771",
-      "c-q-003423"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "温度转换"
     ],
@@ -5813,11 +4845,7 @@
     "description": "通过判断奇偶数掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002617",
-      "c-q-001541",
-      "c-q-002663"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断奇偶数"
     ],
@@ -5837,11 +4865,7 @@
     "description": "通过求最大值最小值掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002293",
-      "c-q-001031",
-      "c-q-002541"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大值最小值"
     ],
@@ -5861,11 +4885,7 @@
     "description": "通过成绩等级判断掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002971",
-      "c-q-003525",
-      "c-q-003334"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成绩等级判断"
     ],
@@ -5885,11 +4905,7 @@
     "description": "通过九九乘法表掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002053",
-      "c-q-002721",
-      "c-q-003261"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "九九乘法表"
     ],
@@ -5909,11 +4925,7 @@
     "description": "通过求阶乘掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002154",
-      "c-q-002368",
-      "c-q-002288"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求阶乘"
     ],
@@ -5933,11 +4945,7 @@
     "description": "通过判断素数掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000086",
-      "c-q-000293",
-      "c-q-002929"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "判断素数"
     ],
@@ -5957,11 +4965,7 @@
     "description": "通过求最大公约数掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002807",
-      "c-q-000571",
-      "c-q-002784"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "求最大公约数"
     ],
@@ -5981,11 +4985,7 @@
     "description": "通过斐波那契数列掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001144",
-      "c-q-000377",
-      "c-q-001343"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "斐波那契数列"
     ],
@@ -6005,11 +5005,7 @@
     "description": "通过数组求和掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003278",
-      "c-q-001475",
-      "c-q-001875"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组求和"
     ],
@@ -6029,11 +5025,7 @@
     "description": "通过数组排序掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001037",
-      "c-q-003647",
-      "c-q-000324"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数组排序"
     ],
@@ -6053,11 +5045,7 @@
     "description": "通过二分查找掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003034",
-      "c-q-002879",
-      "c-q-001740"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "二分查找"
     ],
@@ -6077,11 +5065,7 @@
     "description": "通过字符串长度统计掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000916",
-      "c-q-002948",
-      "c-q-002523"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串长度统计"
     ],
@@ -6101,11 +5085,7 @@
     "description": "通过字符串复制掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002606",
-      "c-q-003491",
-      "c-q-003673"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串复制"
     ],
@@ -6125,11 +5105,7 @@
     "description": "通过字符串比较掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-001417",
-      "c-q-000177",
-      "c-q-002172"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串比较"
     ],
@@ -6149,11 +5125,7 @@
     "description": "通过字符串反转掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-003446",
-      "c-q-003548",
-      "c-q-000441"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "字符串反转"
     ],
@@ -6173,11 +5145,7 @@
     "description": "通过函数封装案例掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-000149",
-      "c-q-000228",
-      "c-q-000944"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "函数封装案例"
     ],
@@ -6197,11 +5165,7 @@
     "description": "通过递归案例掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002592",
-      "c-q-003429",
-      "c-q-001114"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "递归案例"
     ],
@@ -6221,11 +5185,7 @@
     "description": "通过指针交换两个数掌握C语言编程方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "c-q-002720",
-      "c-q-001001",
-      "c-q-001316"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "指针交换两个数"
     ],
