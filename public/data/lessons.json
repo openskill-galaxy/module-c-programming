@@ -3,66 +3,94 @@
     "id": "mod-c-programming-l-1",
     "courseId": "mod-c-programming-c-1",
     "order": 1,
-    "title": "C 语言程序设计 环境依赖搭建与运行机制",
+    "title": "表达式与控制流",
     "slug": "lesson-1-1",
-    "summary": "了解平台运行依赖、环境参数配置以及本地运行引导流程。",
-    "contentMarkdown": "# C 语言程序设计 环境依赖搭建与运行机制\n          \n## 1. 概述与背景\n在进行 `C 语言程序设计` 的开发实践中，`C 语言程序设计 环境依赖搭建与运行机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// C 语言程序设计 生产实践示例\nconsole.log(\"Initializing C 语言程序设计 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括运算符、类型转换、流程控制、switch。",
+    "contentMarkdown": "## 例题1 · 类型转换\n\n判断：表达式 5 / 2 在 C 中的结果是 2，而 5.0 / 2 的结果是 2.5，因为两个整数相除执行整数除法（截断小数部分）。\n\n**参考答案**　正确\n\n正确。两个 int 相除执行整数除法，商向零截断，5 / 2 == 2；只要有一个操作数是浮点类型，另一个会被隐式转换，5.0 / 2 按浮点除法得 2.5。想得到浮点结果可写 (double)a / b。整数除法截断是初学者计算平均值时的高频坑。\n\n## 例题2 · switch\n\n判断：switch 语句中，某个 case 分支若不写 break，程序会继续执行（贯穿）到下一个 case 的语句。\n\n**参考答案**　正确\n\n正确。case 标签只是跳转入口，匹配后从该处顺序执行直到遇到 break 或 switch 结束，这称为 fall-through（贯穿）。它偶尔被有意用于多值合并处理，但更多时候是漏写 break 造成的 bug，现代编译器可用 -Wimplicit-fallthrough 检查。",
+    "knowledgePoints": [
+      "c-kp-0025"
+    ],
+    "estimatedMinutes": 8,
+    "practiceQuestionIds": [
+      "mod-c-programming-q-19",
+      "mod-c-programming-q-20"
+    ]
   },
   {
     "id": "mod-c-programming-l-2",
     "courseId": "mod-c-programming-c-1",
     "order": 2,
-    "title": "C 语言程序设计 配置文件覆盖与属性解析",
+    "title": "函数传参与存储期",
     "slug": "lesson-1-2",
-    "summary": "学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
-    "contentMarkdown": "# C 语言程序设计 配置文件覆盖与属性解析\n          \n## 1. 概述与背景\n在进行 `C 语言程序设计` 的开发实践中，`C 语言程序设计 配置文件覆盖与属性解析` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// C 语言程序设计 生产实践示例\nconsole.log(\"Initializing C 语言程序设计 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括函数、参数传递、static、存储类别。",
+    "contentMarkdown": "## 例题1 · 参数传递\n\nC 函数参数传递采用哪种方式？下面的 swap 为什么不能交换实参？\nvoid swap(int a, int b) { int t = a; a = b; b = t; }\n\n- A. 按引用传递；swap 不生效是编译器优化所致\n- B. 按值传递；形参是实参的副本，修改副本不影响实参，需传指针才能交换\n- C. 按名传递；需要用宏才能交换\n- D. 按值传递；但基本类型例外，swap 实际可以生效\n\n**参考答案**　B\n\nC 只有按值传递：调用时把实参的值拷贝给形参，函数内交换的只是两个副本。要修改调用者的变量必须传地址：void swap(int *a, int *b)，函数内用 *a、*b 操作。C 没有 C++ 那样的引用参数，基本类型也不例外。\n\n## 例题2 · 存储类别\n\n关于 static 关键字修饰函数内局部变量的作用，下列说法正确的是？\n\n- A. 变量存放在静态存储区，只初始化一次，函数多次调用间保持其值\n- B. 变量仍在栈上，只是禁止其他函数访问\n- C. 变量可以被其他源文件通过 extern 直接访问\n- D. 每次调用函数都会重新初始化该变量为 0\n\n**参考答案**　A\n\nstatic 局部变量存储期为整个程序运行期（静态存储区），首次到达声明处初始化一次，之后跨调用保值；作用域仍限于该函数内部。它不在栈上，B 错；作用域不出函数，extern 无法访问，C 错；不会每次重置，D 错（未显式初始化时静态变量默认零初始化，但只发生一次）。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-c-programming-q-3",
+      "mod-c-programming-q-12"
+    ]
   },
   {
     "id": "mod-c-programming-l-3",
     "courseId": "mod-c-programming-c-2",
     "order": 1,
-    "title": "C 语言程序设计 API 接口规范与数据通信",
+    "title": "数组布局与指针运算",
     "slug": "lesson-2-1",
-    "summary": "掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
-    "contentMarkdown": "# C 语言程序设计 API 接口规范与数据通信\n          \n## 1. 概述与背景\n在进行 `C 语言程序设计` 的开发实践中，`C 语言程序设计 API 接口规范与数据通信` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// C 语言程序设计 生产实践示例\nconsole.log(\"Initializing C 语言程序设计 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括数组、指针、内存布局。",
+    "contentMarkdown": "## 例题1 · 指针\n\n在 C 语言中，int a[5]; 定义后，表达式 a 在大多数上下文中会发生什么转换（数组名退化）？\n\n- A. 转换为指向首元素的指针，类型为 int*\n- B. 转换为指向整个数组的指针，类型为 int(*)[5]\n- C. 转换为数组第一个元素的值 a[0]\n- D. 不发生任何转换，a 始终是 5 个 int 的整体\n\n**参考答案**　A\n\n数组名在表达式中通常“退化”为指向首元素的指针（类型 int*）。例外有三个：作 sizeof 的操作数、作取地址 & 的操作数（此时 &a 才是 int(*)[5]）、以及作为字符串字面量初始化数组。这也是 sizeof(a) 为 20（假设 int 为 4 字节）而 sizeof(p) 为指针大小的原因。\n\n## 例题2 · 内存布局\n\nint a[3][4]; 中元素 a[i][j] 的地址等价于下列哪个表达式（按行优先存储）？\n\n- A. &a[0][0] + i + j\n- B. &a[0][0] + i * 4 + j\n- C. &a[0][0] + i * 3 + j\n- D. &a[0][0] + j * 4 + i\n\n**参考答案**　B\n\nC 的二维数组按行优先连续存放，每行 4 个元素，a[i][j] 相对首元素的偏移是 i * 4 + j（指针算术自动乘以 sizeof(int)）。行数 3 不参与偏移计算，列数 4 才是每行跨度，C、D 都是常见混淆。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-c-programming-q-1",
+      "mod-c-programming-q-6"
+    ]
   },
   {
     "id": "mod-c-programming-l-4",
     "courseId": "mod-c-programming-c-2",
     "order": 2,
-    "title": "C 语言程序设计 核心控制器与数据校验机制",
+    "title": "字符串终止符与输入边界",
     "slug": "lesson-2-2",
-    "summary": "掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
-    "contentMarkdown": "# C 语言程序设计 核心控制器与数据校验机制\n          \n## 1. 概述与背景\n在进行 `C 语言程序设计` 的开发实践中，`C 语言程序设计 核心控制器与数据校验机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// C 语言程序设计 生产实践示例\nconsole.log(\"Initializing C 语言程序设计 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括字符串、数组、缓冲区安全。",
+    "contentMarkdown": "## 例题1 · 数组\n\n关于字符串 char s[] = \"hello\"; 下列说法正确的是？\n\n- A. sizeof(s) 等于 5\n- B. sizeof(s) 等于 6，因为末尾自动附加 '\\0' 结束符\n- C. strlen(s) 等于 6\n- D. s 是不可修改的字符串常量\n\n**参考答案**　B\n\n用字符串字面量初始化字符数组时会连同结束符 '\\0' 一起拷贝，数组大小为 6；strlen 只数到 '\\0' 之前，为 5。s 是栈上数组、内容可修改；不可修改的是 char *s = \"hello\"; 这种指向字符串字面量的情况（修改字面量是未定义行为）。\n\n## 例题2 · 缓冲区安全\n\n判断：strcpy(dest, src) 会自动检查 dest 缓冲区的大小，若空间不足会安全截断，不会发生溢出。\n\n**参考答案**　错误\n\n错误。strcpy 只是一路复制直到遇到 src 的 '\\0'，完全不知道 dest 有多大，空间不足就直接越界写，是缓冲区溢出漏洞的经典来源。更安全的替代：strncpy（注意可能不补 '\\0'）、snprintf(dest, size, \"%s\", src)，或 C11 附录 K 的 strcpy_s。",
+    "knowledgePoints": [
+      "c-kp-0072"
+    ],
+    "estimatedMinutes": 10,
+    "practiceQuestionIds": [
+      "mod-c-programming-q-5",
+      "mod-c-programming-q-21"
+    ]
   },
   {
     "id": "mod-c-programming-l-5",
     "courseId": "mod-c-programming-c-3",
     "order": 1,
-    "title": "C 语言程序设计 缓存优化与垃圾回收调优",
+    "title": "动态内存的生命周期",
     "slug": "lesson-3-1",
-    "summary": "定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
-    "contentMarkdown": "# C 语言程序设计 缓存优化与垃圾回收调优\n          \n## 1. 概述与背景\n在进行 `C 语言程序设计` 的开发实践中，`C 语言程序设计 缓存优化与垃圾回收调优` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// C 语言程序设计 生产实践示例\nconsole.log(\"Initializing C 语言程序设计 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括动态内存、悬垂指针、标准库。",
+    "contentMarkdown": "## 例题1 · 悬垂指针\n\nint *p = malloc(10 * sizeof(int)); 使用后应调用 free(p)。若 free 之后又执行 *p = 1，会发生什么？\n\n- A. 总是段错误，程序必定崩溃\n- B. 这是使用已释放内存（use-after-free），属于未定义行为，可能崩溃、可能悄悄破坏数据\n- C. 只要不再次 free 就是安全的\n- D. free 只是标记内存可回收，在下次 malloc 前访问都是合法的\n\n**参考答案**　B\n\nfree 之后指针成为悬垂指针，再解引用是未定义行为：可能立刻崩溃，也可能因该内存块被分配器复用而静默破坏其他数据，是最难排查的内存错误之一。良好习惯是 free(p) 后立即 p = NULL。“下次 malloc 前合法”没有任何标准依据。\n\n## 例题2 · 标准库\n\n关于 malloc 与 calloc 的区别，下列说法正确的是？\n\n- A. malloc 分配并清零内存，calloc 不清零\n- B. calloc 按元素个数与单个元素大小分配并将内存清零，malloc 不初始化内存\n- C. 两者完全等价，只是参数个数不同\n- D. malloc 分配的内存不需要 free，calloc 的需要\n\n**参考答案**　B\n\ncalloc(n, size) 分配 n*size 字节并全部置零（且会检查乘法溢出）；malloc(size) 返回的内存内容未初始化，读取未初始化内存是未定义行为。两者分配的内存都必须用 free 释放。A 恰好说反。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-c-programming-q-4",
+      "mod-c-programming-q-10"
+    ]
   },
   {
     "id": "mod-c-programming-l-6",
     "courseId": "mod-c-programming-c-3",
     "order": 2,
-    "title": "C 语言程序设计 可观测性日志与分布式链路监控",
+    "title": "文件读写与缓冲区",
     "slug": "lesson-3-2",
-    "summary": "配置全局日志收集管道，分析高负载服务下的运行指标波动。",
-    "contentMarkdown": "# C 语言程序设计 可观测性日志与分布式链路监控\n          \n## 1. 概述与背景\n在进行 `C 语言程序设计` 的开发实践中，`C 语言程序设计 可观测性日志与分布式链路监控` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// C 语言程序设计 生产实践示例\nconsole.log(\"Initializing C 语言程序设计 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
+    "summary": "研习主题包括文件操作、标准库、缓冲区安全。",
+    "contentMarkdown": "## 例题1 · 标准库\n\n以文本方式打开文件用于追加写入（文件不存在则创建，写入的数据总是加到末尾），fopen 的 mode 参数应是？\n\n- A. \"r\"\n- B. \"w\"\n- C. \"a\"\n- D. \"w+\"\n\n**参考答案**　C\n\n\"a\"（append）：写入总是定位到文件末尾，文件不存在则创建，已有内容保留。\"r\" 只读且要求文件存在；\"w\" 会把已有文件截断清空；\"w+\" 读写但同样截断原内容。误用 \"w\" 清掉日志文件是常见事故。\n\n## 例题2 · 缓冲区安全\n\n使用 fgets 而非 gets 读取一行输入被认为是安全的做法。关于二者，下列说法正确的有？（多选）\n\n- A. gets 无法限制读入长度，极易造成缓冲区溢出，已从 C11 标准中移除\n- B. fgets 可指定缓冲区大小，最多读入 size-1 个字符并补 '\\0'\n- C. fgets 读到的行中可能包含换行符 '\\n'，常需手动去除\n- D. fgets 在任何情况下都不可能返回 NULL\n\n**参考答案**　A、B、C\n\ngets 因无长度限制成为缓冲区溢出攻击的经典入口，C11 已将其删除（A 对）。fgets(buf, size, fp) 最多写入 size-1 个字符并保证以 '\\0' 结尾（B 对），若缓冲区足够会保留行尾 '\\n'（C 对）。D 错误：读到文件末尾或发生读错误时 fgets 返回 NULL，调用后应当检查。",
     "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "estimatedMinutes": 14,
+    "practiceQuestionIds": [
+      "mod-c-programming-q-8",
+      "mod-c-programming-q-18"
+    ]
   }
 ]

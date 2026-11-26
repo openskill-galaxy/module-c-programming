@@ -2,7 +2,7 @@
   {
     "id": "c-faq-001",
     "question": "C语言和C++有什么区别？",
-    "answer": "C是面向过程C++是面向对象C++兼容C。",
+    "answer": "C 提供过程式编程、指针与结构体。C++ 还提供类、模板、异常与资源管理设施。两门语言各有自己的规则，例如 C 中的某些合法标识符在 C++ 中是关键字，已有 C 程序不能一概按 C++ 编译。",
     "category": "C语言",
     "tags": [
       "C语言"
@@ -342,7 +342,7 @@
   {
     "id": "c-faq-035",
     "question": "main函数有哪几种形式？",
-    "answer": "int main()int main(void)int main(int argcchar*argv[])",
+    "answer": "在宿主环境中，常见的标准入口写法是 int main(void) 和 int main(int argc, char *argv[])。前者不接收命令行参数，后者通过 argc 和 argv 访问参数。",
     "category": "C语言",
     "tags": [
       "C语言"
@@ -537,7 +537,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-055",
@@ -547,7 +548,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-056",
@@ -557,7 +559,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-057",
@@ -567,7 +570,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-058",
@@ -577,7 +581,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-059",
@@ -587,7 +592,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-060",
@@ -597,7 +603,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-061",
@@ -607,7 +614,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-062",
@@ -617,7 +625,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-063",
@@ -627,7 +636,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-064",
@@ -637,7 +647,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-065",
@@ -647,7 +658,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-066",
@@ -657,7 +669,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-067",
@@ -667,7 +680,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-068",
@@ -677,7 +691,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-069",
@@ -687,7 +702,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-070",
@@ -697,7 +713,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-071",
@@ -707,7 +724,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-072",
@@ -717,7 +735,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-073",
@@ -727,7 +746,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-074",
@@ -737,7 +757,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-075",
@@ -747,7 +768,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-076",
@@ -757,7 +779,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-077",
@@ -767,7 +790,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-078",
@@ -777,7 +801,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-079",
@@ -787,7 +812,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-080",
@@ -797,7 +823,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-081",
@@ -807,7 +834,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-082",
@@ -817,7 +845,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-083",
@@ -827,7 +856,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-084",
@@ -837,7 +867,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-085",
@@ -847,7 +878,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-086",
@@ -857,7 +889,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-087",
@@ -867,7 +900,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-088",
@@ -877,7 +911,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-089",
@@ -887,7 +922,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-090",
@@ -897,7 +933,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-091",
@@ -907,7 +944,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-092",
@@ -917,7 +955,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-093",
@@ -927,7 +966,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-094",
@@ -937,7 +977,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-095",
@@ -947,7 +988,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-096",
@@ -957,7 +999,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-097",
@@ -967,7 +1010,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-098",
@@ -977,7 +1021,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-099",
@@ -987,7 +1032,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-100",
@@ -997,7 +1043,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-101",
@@ -1007,7 +1054,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-102",
@@ -1017,7 +1065,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-103",
@@ -1027,7 +1076,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-104",
@@ -1037,7 +1087,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-105",
@@ -1047,7 +1098,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-106",
@@ -1057,7 +1109,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-107",
@@ -1067,7 +1120,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-108",
@@ -1077,7 +1131,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-109",
@@ -1087,7 +1142,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-110",
@@ -1097,7 +1153,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-111",
@@ -1107,7 +1164,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-112",
@@ -1117,7 +1175,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-113",
@@ -1127,7 +1186,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-114",
@@ -1137,7 +1197,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-115",
@@ -1147,7 +1208,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-116",
@@ -1157,7 +1219,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-117",
@@ -1167,7 +1230,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-118",
@@ -1177,7 +1241,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-119",
@@ -1187,7 +1252,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-120",
@@ -1197,7 +1263,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-121",
@@ -1207,7 +1274,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-122",
@@ -1217,7 +1285,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-123",
@@ -1227,7 +1296,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-124",
@@ -1237,7 +1307,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-125",
@@ -1247,7 +1318,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-126",
@@ -1257,7 +1329,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-127",
@@ -1267,7 +1340,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-128",
@@ -1277,7 +1351,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-129",
@@ -1287,7 +1362,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-130",
@@ -1297,7 +1373,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-131",
@@ -1307,7 +1384,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-132",
@@ -1317,7 +1395,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-133",
@@ -1327,7 +1406,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-134",
@@ -1337,7 +1417,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-135",
@@ -1347,7 +1428,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-136",
@@ -1357,7 +1439,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-137",
@@ -1367,7 +1450,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-138",
@@ -1377,7 +1461,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-139",
@@ -1387,7 +1472,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-140",
@@ -1397,7 +1483,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-141",
@@ -1407,7 +1494,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-142",
@@ -1417,7 +1505,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-143",
@@ -1427,7 +1516,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-144",
@@ -1437,7 +1527,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-145",
@@ -1447,7 +1538,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-146",
@@ -1457,7 +1549,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-147",
@@ -1467,7 +1560,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-148",
@@ -1477,7 +1571,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-149",
@@ -1487,7 +1582,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-150",
@@ -1497,7 +1593,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-151",
@@ -1507,7 +1604,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-152",
@@ -1517,7 +1615,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-153",
@@ -1527,7 +1626,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-154",
@@ -1537,7 +1637,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-155",
@@ -1547,7 +1648,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-156",
@@ -1557,7 +1659,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-157",
@@ -1567,7 +1670,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-158",
@@ -1577,7 +1681,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-159",
@@ -1587,7 +1692,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-160",
@@ -1597,7 +1703,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-161",
@@ -1607,7 +1714,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-162",
@@ -1617,7 +1725,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-163",
@@ -1627,7 +1736,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-164",
@@ -1637,7 +1747,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-165",
@@ -1647,7 +1758,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-166",
@@ -1657,7 +1769,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-167",
@@ -1667,7 +1780,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-168",
@@ -1677,7 +1791,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-169",
@@ -1687,7 +1802,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-170",
@@ -1697,7 +1813,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-171",
@@ -1707,7 +1824,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-172",
@@ -1717,7 +1835,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-173",
@@ -1727,7 +1846,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-174",
@@ -1737,7 +1857,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-175",
@@ -1747,7 +1868,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-176",
@@ -1757,7 +1879,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-177",
@@ -1767,7 +1890,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-178",
@@ -1777,7 +1901,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-179",
@@ -1787,7 +1912,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-180",
@@ -1797,7 +1923,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-181",
@@ -1807,7 +1934,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-182",
@@ -1817,7 +1945,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-183",
@@ -1827,7 +1956,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-184",
@@ -1837,7 +1967,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-185",
@@ -1847,7 +1978,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-186",
@@ -1857,7 +1989,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-187",
@@ -1867,7 +2000,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-188",
@@ -1877,7 +2011,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-189",
@@ -1887,7 +2022,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-190",
@@ -1897,7 +2033,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-191",
@@ -1907,7 +2044,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-192",
@@ -1917,7 +2055,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-193",
@@ -1927,7 +2066,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-194",
@@ -1937,7 +2077,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-195",
@@ -1947,7 +2088,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-196",
@@ -1957,7 +2099,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-197",
@@ -1967,7 +2110,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-198",
@@ -1977,7 +2121,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-199",
@@ -1987,7 +2132,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-200",
@@ -1997,7 +2143,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-201",
@@ -2007,7 +2154,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-202",
@@ -2017,7 +2165,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-203",
@@ -2027,7 +2176,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-204",
@@ -2037,7 +2187,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-205",
@@ -2047,7 +2198,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-206",
@@ -2057,7 +2209,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-207",
@@ -2067,7 +2220,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-208",
@@ -2077,7 +2231,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-209",
@@ -2087,7 +2242,8 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-faq-210",
@@ -2097,6 +2253,7 @@
     "tags": [
       "C语言"
     ],
-    "updatedAt": "2026-07-02T00:00:00.000Z"
+    "updatedAt": "2026-07-02T00:00:00.000Z",
+    "editorialStatus": "draft"
   }
 ]

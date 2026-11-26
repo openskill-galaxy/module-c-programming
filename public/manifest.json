@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "C 语言程序设计",
+  "name": "OpenSkill Galaxy — C 语言程序设计",
+  "description": "面向大学C语言课程学习者计算机基础学习者嵌入式入门学生准备计算机考试者提供C语言语法程序结构控制语句数组函数指针结构体文件操作调试常见错误编程题和课程设计训练的静态学习模块。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-c-programming/",
+  "scope": "/module-c-programming/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

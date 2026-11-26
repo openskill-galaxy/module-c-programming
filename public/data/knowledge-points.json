@@ -512,13 +512,17 @@
       "C语言"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-c-programming-q-19"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "类型转换",
     "summary": "隐式和显式类型转换",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-c-programming-q-19"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 类型转换\n\n隐式和显式类型转换",
@@ -648,7 +652,7 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 取模运算符%\n\n求余数",
-    "slug": "取模运算符%"
+    "slug": "取模运算符-mod"
   },
   {
     "id": "c-kp-0032",
@@ -1499,13 +1503,19 @@
       "C语言"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-c-programming-q-5",
+      "mod-c-programming-q-21"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "字符串",
     "summary": "以\\0结尾的字符序列",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-c-programming-q-5",
+      "mod-c-programming-q-21"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串\n\n以\\0结尾的字符序列",
@@ -2360,13 +2370,19 @@
       "C语言"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-c-programming-q-7",
+      "mod-c-programming-q-22"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "结构体",
     "summary": "自定义数据类型struct",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-c-programming-q-7",
+      "mod-c-programming-q-22"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体\n\n自定义数据类型struct",
@@ -3315,7 +3331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点1\n\nC语言知识点：C语法1",
-    "slug": "c语法知识点1"
+    "slug": "c语法知识点1",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0159",
@@ -3336,7 +3353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点2\n\nC语言知识点：数组2",
-    "slug": "数组知识点2"
+    "slug": "数组知识点2",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0160",
@@ -3357,7 +3375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点3\n\nC语言知识点：指针3",
-    "slug": "指针知识点3"
+    "slug": "指针知识点3",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0161",
@@ -3378,7 +3397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点4\n\nC语言知识点：函数4",
-    "slug": "函数知识点4"
+    "slug": "函数知识点4",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0162",
@@ -3399,7 +3419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点5\n\nC语言知识点：结构体5",
-    "slug": "结构体知识点5"
+    "slug": "结构体知识点5",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0163",
@@ -3420,7 +3441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点6\n\nC语言知识点：文件6",
-    "slug": "文件知识点6"
+    "slug": "文件知识点6",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0164",
@@ -3441,7 +3463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点7\n\nC语言知识点：字符串7",
-    "slug": "字符串知识点7"
+    "slug": "字符串知识点7",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0165",
@@ -3462,7 +3485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点8\n\nC语言知识点：调试8",
-    "slug": "调试知识点8"
+    "slug": "调试知识点8",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0166",
@@ -3483,7 +3507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点9\n\nC语言知识点：算法9",
-    "slug": "算法知识点9"
+    "slug": "算法知识点9",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0167",
@@ -3504,7 +3529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点10\n\nC语言知识点：编程题10",
-    "slug": "编程题知识点10"
+    "slug": "编程题知识点10",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0168",
@@ -3525,7 +3551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点11\n\nC语言知识点：项目11",
-    "slug": "项目知识点11"
+    "slug": "项目知识点11",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0169",
@@ -3546,7 +3573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点12\n\nC语言知识点：内存12",
-    "slug": "内存知识点12"
+    "slug": "内存知识点12",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0170",
@@ -3567,7 +3595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点13\n\nC语言知识点：预处理13",
-    "slug": "预处理知识点13"
+    "slug": "预处理知识点13",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0171",
@@ -3588,7 +3617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点14\n\nC语言知识点：链接14",
-    "slug": "链接知识点14"
+    "slug": "链接知识点14",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0172",
@@ -3609,7 +3639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点15\n\nC语言知识点：输入输出15",
-    "slug": "输入输出知识点15"
+    "slug": "输入输出知识点15",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0173",
@@ -3630,7 +3661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点16\n\nC语言知识点：C语法16",
-    "slug": "c语法知识点16"
+    "slug": "c语法知识点16",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0174",
@@ -3651,7 +3683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点17\n\nC语言知识点：数组17",
-    "slug": "数组知识点17"
+    "slug": "数组知识点17",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0175",
@@ -3672,7 +3705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点18\n\nC语言知识点：指针18",
-    "slug": "指针知识点18"
+    "slug": "指针知识点18",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0176",
@@ -3693,7 +3727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点19\n\nC语言知识点：函数19",
-    "slug": "函数知识点19"
+    "slug": "函数知识点19",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0177",
@@ -3714,7 +3749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点20\n\nC语言知识点：结构体20",
-    "slug": "结构体知识点20"
+    "slug": "结构体知识点20",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0178",
@@ -3735,7 +3771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点21\n\nC语言知识点：文件21",
-    "slug": "文件知识点21"
+    "slug": "文件知识点21",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0179",
@@ -3756,7 +3793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点22\n\nC语言知识点：字符串22",
-    "slug": "字符串知识点22"
+    "slug": "字符串知识点22",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0180",
@@ -3777,7 +3815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点23\n\nC语言知识点：调试23",
-    "slug": "调试知识点23"
+    "slug": "调试知识点23",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0181",
@@ -3798,7 +3837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点24\n\nC语言知识点：算法24",
-    "slug": "算法知识点24"
+    "slug": "算法知识点24",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0182",
@@ -3819,7 +3859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点25\n\nC语言知识点：编程题25",
-    "slug": "编程题知识点25"
+    "slug": "编程题知识点25",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0183",
@@ -3840,7 +3881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点26\n\nC语言知识点：项目26",
-    "slug": "项目知识点26"
+    "slug": "项目知识点26",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0184",
@@ -3861,7 +3903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点27\n\nC语言知识点：内存27",
-    "slug": "内存知识点27"
+    "slug": "内存知识点27",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0185",
@@ -3882,7 +3925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点28\n\nC语言知识点：预处理28",
-    "slug": "预处理知识点28"
+    "slug": "预处理知识点28",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0186",
@@ -3903,7 +3947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点29\n\nC语言知识点：链接29",
-    "slug": "链接知识点29"
+    "slug": "链接知识点29",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0187",
@@ -3924,7 +3969,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点30\n\nC语言知识点：输入输出30",
-    "slug": "输入输出知识点30"
+    "slug": "输入输出知识点30",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0188",
@@ -3945,7 +3991,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点31\n\nC语言知识点：C语法31",
-    "slug": "c语法知识点31"
+    "slug": "c语法知识点31",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0189",
@@ -3966,7 +4013,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点32\n\nC语言知识点：数组32",
-    "slug": "数组知识点32"
+    "slug": "数组知识点32",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0190",
@@ -3987,7 +4035,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点33\n\nC语言知识点：指针33",
-    "slug": "指针知识点33"
+    "slug": "指针知识点33",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0191",
@@ -4008,7 +4057,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点34\n\nC语言知识点：函数34",
-    "slug": "函数知识点34"
+    "slug": "函数知识点34",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0192",
@@ -4029,7 +4079,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点35\n\nC语言知识点：结构体35",
-    "slug": "结构体知识点35"
+    "slug": "结构体知识点35",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0193",
@@ -4050,7 +4101,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点36\n\nC语言知识点：文件36",
-    "slug": "文件知识点36"
+    "slug": "文件知识点36",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0194",
@@ -4071,7 +4123,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点37\n\nC语言知识点：字符串37",
-    "slug": "字符串知识点37"
+    "slug": "字符串知识点37",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0195",
@@ -4092,7 +4145,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点38\n\nC语言知识点：调试38",
-    "slug": "调试知识点38"
+    "slug": "调试知识点38",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0196",
@@ -4113,7 +4167,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点39\n\nC语言知识点：算法39",
-    "slug": "算法知识点39"
+    "slug": "算法知识点39",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0197",
@@ -4134,7 +4189,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点40\n\nC语言知识点：编程题40",
-    "slug": "编程题知识点40"
+    "slug": "编程题知识点40",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0198",
@@ -4155,7 +4211,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点41\n\nC语言知识点：项目41",
-    "slug": "项目知识点41"
+    "slug": "项目知识点41",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0199",
@@ -4176,7 +4233,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点42\n\nC语言知识点：内存42",
-    "slug": "内存知识点42"
+    "slug": "内存知识点42",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0200",
@@ -4197,7 +4255,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点43\n\nC语言知识点：预处理43",
-    "slug": "预处理知识点43"
+    "slug": "预处理知识点43",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0201",
@@ -4218,7 +4277,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点44\n\nC语言知识点：链接44",
-    "slug": "链接知识点44"
+    "slug": "链接知识点44",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0202",
@@ -4239,7 +4299,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点45\n\nC语言知识点：输入输出45",
-    "slug": "输入输出知识点45"
+    "slug": "输入输出知识点45",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0203",
@@ -4260,7 +4321,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点46\n\nC语言知识点：C语法46",
-    "slug": "c语法知识点46"
+    "slug": "c语法知识点46",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0204",
@@ -4281,7 +4343,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点47\n\nC语言知识点：数组47",
-    "slug": "数组知识点47"
+    "slug": "数组知识点47",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0205",
@@ -4302,7 +4365,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点48\n\nC语言知识点：指针48",
-    "slug": "指针知识点48"
+    "slug": "指针知识点48",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0206",
@@ -4323,7 +4387,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点49\n\nC语言知识点：函数49",
-    "slug": "函数知识点49"
+    "slug": "函数知识点49",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0207",
@@ -4344,7 +4409,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点50\n\nC语言知识点：结构体50",
-    "slug": "结构体知识点50"
+    "slug": "结构体知识点50",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0208",
@@ -4365,7 +4431,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点51\n\nC语言知识点：文件51",
-    "slug": "文件知识点51"
+    "slug": "文件知识点51",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0209",
@@ -4386,7 +4453,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点52\n\nC语言知识点：字符串52",
-    "slug": "字符串知识点52"
+    "slug": "字符串知识点52",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0210",
@@ -4407,7 +4475,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点53\n\nC语言知识点：调试53",
-    "slug": "调试知识点53"
+    "slug": "调试知识点53",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0211",
@@ -4428,7 +4497,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点54\n\nC语言知识点：算法54",
-    "slug": "算法知识点54"
+    "slug": "算法知识点54",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0212",
@@ -4449,7 +4519,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点55\n\nC语言知识点：编程题55",
-    "slug": "编程题知识点55"
+    "slug": "编程题知识点55",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0213",
@@ -4470,7 +4541,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点56\n\nC语言知识点：项目56",
-    "slug": "项目知识点56"
+    "slug": "项目知识点56",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0214",
@@ -4491,7 +4563,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点57\n\nC语言知识点：内存57",
-    "slug": "内存知识点57"
+    "slug": "内存知识点57",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0215",
@@ -4512,7 +4585,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点58\n\nC语言知识点：预处理58",
-    "slug": "预处理知识点58"
+    "slug": "预处理知识点58",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0216",
@@ -4533,7 +4607,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点59\n\nC语言知识点：链接59",
-    "slug": "链接知识点59"
+    "slug": "链接知识点59",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0217",
@@ -4554,7 +4629,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点60\n\nC语言知识点：输入输出60",
-    "slug": "输入输出知识点60"
+    "slug": "输入输出知识点60",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0218",
@@ -4575,7 +4651,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点61\n\nC语言知识点：C语法61",
-    "slug": "c语法知识点61"
+    "slug": "c语法知识点61",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0219",
@@ -4596,7 +4673,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点62\n\nC语言知识点：数组62",
-    "slug": "数组知识点62"
+    "slug": "数组知识点62",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0220",
@@ -4617,7 +4695,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点63\n\nC语言知识点：指针63",
-    "slug": "指针知识点63"
+    "slug": "指针知识点63",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0221",
@@ -4638,7 +4717,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点64\n\nC语言知识点：函数64",
-    "slug": "函数知识点64"
+    "slug": "函数知识点64",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0222",
@@ -4659,7 +4739,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点65\n\nC语言知识点：结构体65",
-    "slug": "结构体知识点65"
+    "slug": "结构体知识点65",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0223",
@@ -4680,7 +4761,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点66\n\nC语言知识点：文件66",
-    "slug": "文件知识点66"
+    "slug": "文件知识点66",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0224",
@@ -4701,7 +4783,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点67\n\nC语言知识点：字符串67",
-    "slug": "字符串知识点67"
+    "slug": "字符串知识点67",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0225",
@@ -4722,7 +4805,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点68\n\nC语言知识点：调试68",
-    "slug": "调试知识点68"
+    "slug": "调试知识点68",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0226",
@@ -4743,7 +4827,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点69\n\nC语言知识点：算法69",
-    "slug": "算法知识点69"
+    "slug": "算法知识点69",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0227",
@@ -4764,7 +4849,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点70\n\nC语言知识点：编程题70",
-    "slug": "编程题知识点70"
+    "slug": "编程题知识点70",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0228",
@@ -4785,7 +4871,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点71\n\nC语言知识点：项目71",
-    "slug": "项目知识点71"
+    "slug": "项目知识点71",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0229",
@@ -4806,7 +4893,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点72\n\nC语言知识点：内存72",
-    "slug": "内存知识点72"
+    "slug": "内存知识点72",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0230",
@@ -4827,7 +4915,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点73\n\nC语言知识点：预处理73",
-    "slug": "预处理知识点73"
+    "slug": "预处理知识点73",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0231",
@@ -4848,7 +4937,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点74\n\nC语言知识点：链接74",
-    "slug": "链接知识点74"
+    "slug": "链接知识点74",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0232",
@@ -4869,7 +4959,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点75\n\nC语言知识点：输入输出75",
-    "slug": "输入输出知识点75"
+    "slug": "输入输出知识点75",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0233",
@@ -4890,7 +4981,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点76\n\nC语言知识点：C语法76",
-    "slug": "c语法知识点76"
+    "slug": "c语法知识点76",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0234",
@@ -4911,7 +5003,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点77\n\nC语言知识点：数组77",
-    "slug": "数组知识点77"
+    "slug": "数组知识点77",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0235",
@@ -4932,7 +5025,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点78\n\nC语言知识点：指针78",
-    "slug": "指针知识点78"
+    "slug": "指针知识点78",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0236",
@@ -4953,7 +5047,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点79\n\nC语言知识点：函数79",
-    "slug": "函数知识点79"
+    "slug": "函数知识点79",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0237",
@@ -4974,7 +5069,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点80\n\nC语言知识点：结构体80",
-    "slug": "结构体知识点80"
+    "slug": "结构体知识点80",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0238",
@@ -4995,7 +5091,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点81\n\nC语言知识点：文件81",
-    "slug": "文件知识点81"
+    "slug": "文件知识点81",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0239",
@@ -5016,7 +5113,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点82\n\nC语言知识点：字符串82",
-    "slug": "字符串知识点82"
+    "slug": "字符串知识点82",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0240",
@@ -5037,7 +5135,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点83\n\nC语言知识点：调试83",
-    "slug": "调试知识点83"
+    "slug": "调试知识点83",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0241",
@@ -5058,7 +5157,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点84\n\nC语言知识点：算法84",
-    "slug": "算法知识点84"
+    "slug": "算法知识点84",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0242",
@@ -5079,7 +5179,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点85\n\nC语言知识点：编程题85",
-    "slug": "编程题知识点85"
+    "slug": "编程题知识点85",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0243",
@@ -5100,7 +5201,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点86\n\nC语言知识点：项目86",
-    "slug": "项目知识点86"
+    "slug": "项目知识点86",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0244",
@@ -5121,7 +5223,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点87\n\nC语言知识点：内存87",
-    "slug": "内存知识点87"
+    "slug": "内存知识点87",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0245",
@@ -5142,7 +5245,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点88\n\nC语言知识点：预处理88",
-    "slug": "预处理知识点88"
+    "slug": "预处理知识点88",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0246",
@@ -5163,7 +5267,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点89\n\nC语言知识点：链接89",
-    "slug": "链接知识点89"
+    "slug": "链接知识点89",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0247",
@@ -5184,7 +5289,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点90\n\nC语言知识点：输入输出90",
-    "slug": "输入输出知识点90"
+    "slug": "输入输出知识点90",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0248",
@@ -5205,7 +5311,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点91\n\nC语言知识点：C语法91",
-    "slug": "c语法知识点91"
+    "slug": "c语法知识点91",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0249",
@@ -5226,7 +5333,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点92\n\nC语言知识点：数组92",
-    "slug": "数组知识点92"
+    "slug": "数组知识点92",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0250",
@@ -5247,7 +5355,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点93\n\nC语言知识点：指针93",
-    "slug": "指针知识点93"
+    "slug": "指针知识点93",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0251",
@@ -5268,7 +5377,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点94\n\nC语言知识点：函数94",
-    "slug": "函数知识点94"
+    "slug": "函数知识点94",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0252",
@@ -5289,7 +5399,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点95\n\nC语言知识点：结构体95",
-    "slug": "结构体知识点95"
+    "slug": "结构体知识点95",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0253",
@@ -5310,7 +5421,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点96\n\nC语言知识点：文件96",
-    "slug": "文件知识点96"
+    "slug": "文件知识点96",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0254",
@@ -5331,7 +5443,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点97\n\nC语言知识点：字符串97",
-    "slug": "字符串知识点97"
+    "slug": "字符串知识点97",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0255",
@@ -5352,7 +5465,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点98\n\nC语言知识点：调试98",
-    "slug": "调试知识点98"
+    "slug": "调试知识点98",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0256",
@@ -5373,7 +5487,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点99\n\nC语言知识点：算法99",
-    "slug": "算法知识点99"
+    "slug": "算法知识点99",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0257",
@@ -5394,7 +5509,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点100\n\nC语言知识点：编程题100",
-    "slug": "编程题知识点100"
+    "slug": "编程题知识点100",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0258",
@@ -5415,7 +5531,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点101\n\nC语言知识点：项目101",
-    "slug": "项目知识点101"
+    "slug": "项目知识点101",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0259",
@@ -5436,7 +5553,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点102\n\nC语言知识点：内存102",
-    "slug": "内存知识点102"
+    "slug": "内存知识点102",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0260",
@@ -5457,7 +5575,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点103\n\nC语言知识点：预处理103",
-    "slug": "预处理知识点103"
+    "slug": "预处理知识点103",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0261",
@@ -5478,7 +5597,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点104\n\nC语言知识点：链接104",
-    "slug": "链接知识点104"
+    "slug": "链接知识点104",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0262",
@@ -5499,7 +5619,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点105\n\nC语言知识点：输入输出105",
-    "slug": "输入输出知识点105"
+    "slug": "输入输出知识点105",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0263",
@@ -5520,7 +5641,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点106\n\nC语言知识点：C语法106",
-    "slug": "c语法知识点106"
+    "slug": "c语法知识点106",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0264",
@@ -5541,7 +5663,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点107\n\nC语言知识点：数组107",
-    "slug": "数组知识点107"
+    "slug": "数组知识点107",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0265",
@@ -5562,7 +5685,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点108\n\nC语言知识点：指针108",
-    "slug": "指针知识点108"
+    "slug": "指针知识点108",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0266",
@@ -5583,7 +5707,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点109\n\nC语言知识点：函数109",
-    "slug": "函数知识点109"
+    "slug": "函数知识点109",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0267",
@@ -5604,7 +5729,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点110\n\nC语言知识点：结构体110",
-    "slug": "结构体知识点110"
+    "slug": "结构体知识点110",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0268",
@@ -5625,7 +5751,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点111\n\nC语言知识点：文件111",
-    "slug": "文件知识点111"
+    "slug": "文件知识点111",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0269",
@@ -5646,7 +5773,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点112\n\nC语言知识点：字符串112",
-    "slug": "字符串知识点112"
+    "slug": "字符串知识点112",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0270",
@@ -5667,7 +5795,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点113\n\nC语言知识点：调试113",
-    "slug": "调试知识点113"
+    "slug": "调试知识点113",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0271",
@@ -5688,7 +5817,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点114\n\nC语言知识点：算法114",
-    "slug": "算法知识点114"
+    "slug": "算法知识点114",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0272",
@@ -5709,7 +5839,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点115\n\nC语言知识点：编程题115",
-    "slug": "编程题知识点115"
+    "slug": "编程题知识点115",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0273",
@@ -5730,7 +5861,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点116\n\nC语言知识点：项目116",
-    "slug": "项目知识点116"
+    "slug": "项目知识点116",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0274",
@@ -5751,7 +5883,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点117\n\nC语言知识点：内存117",
-    "slug": "内存知识点117"
+    "slug": "内存知识点117",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0275",
@@ -5772,7 +5905,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点118\n\nC语言知识点：预处理118",
-    "slug": "预处理知识点118"
+    "slug": "预处理知识点118",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0276",
@@ -5793,7 +5927,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点119\n\nC语言知识点：链接119",
-    "slug": "链接知识点119"
+    "slug": "链接知识点119",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0277",
@@ -5814,7 +5949,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点120\n\nC语言知识点：输入输出120",
-    "slug": "输入输出知识点120"
+    "slug": "输入输出知识点120",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0278",
@@ -5835,7 +5971,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点121\n\nC语言知识点：C语法121",
-    "slug": "c语法知识点121"
+    "slug": "c语法知识点121",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0279",
@@ -5856,7 +5993,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点122\n\nC语言知识点：数组122",
-    "slug": "数组知识点122"
+    "slug": "数组知识点122",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0280",
@@ -5877,7 +6015,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点123\n\nC语言知识点：指针123",
-    "slug": "指针知识点123"
+    "slug": "指针知识点123",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0281",
@@ -5898,7 +6037,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点124\n\nC语言知识点：函数124",
-    "slug": "函数知识点124"
+    "slug": "函数知识点124",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0282",
@@ -5919,7 +6059,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点125\n\nC语言知识点：结构体125",
-    "slug": "结构体知识点125"
+    "slug": "结构体知识点125",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0283",
@@ -5940,7 +6081,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点126\n\nC语言知识点：文件126",
-    "slug": "文件知识点126"
+    "slug": "文件知识点126",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0284",
@@ -5961,7 +6103,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点127\n\nC语言知识点：字符串127",
-    "slug": "字符串知识点127"
+    "slug": "字符串知识点127",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0285",
@@ -5982,7 +6125,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点128\n\nC语言知识点：调试128",
-    "slug": "调试知识点128"
+    "slug": "调试知识点128",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0286",
@@ -6003,7 +6147,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点129\n\nC语言知识点：算法129",
-    "slug": "算法知识点129"
+    "slug": "算法知识点129",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0287",
@@ -6024,7 +6169,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点130\n\nC语言知识点：编程题130",
-    "slug": "编程题知识点130"
+    "slug": "编程题知识点130",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0288",
@@ -6045,7 +6191,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点131\n\nC语言知识点：项目131",
-    "slug": "项目知识点131"
+    "slug": "项目知识点131",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0289",
@@ -6066,7 +6213,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点132\n\nC语言知识点：内存132",
-    "slug": "内存知识点132"
+    "slug": "内存知识点132",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0290",
@@ -6087,7 +6235,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点133\n\nC语言知识点：预处理133",
-    "slug": "预处理知识点133"
+    "slug": "预处理知识点133",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0291",
@@ -6108,7 +6257,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点134\n\nC语言知识点：链接134",
-    "slug": "链接知识点134"
+    "slug": "链接知识点134",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0292",
@@ -6129,7 +6279,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点135\n\nC语言知识点：输入输出135",
-    "slug": "输入输出知识点135"
+    "slug": "输入输出知识点135",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0293",
@@ -6150,7 +6301,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点136\n\nC语言知识点：C语法136",
-    "slug": "c语法知识点136"
+    "slug": "c语法知识点136",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0294",
@@ -6171,7 +6323,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点137\n\nC语言知识点：数组137",
-    "slug": "数组知识点137"
+    "slug": "数组知识点137",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0295",
@@ -6192,7 +6345,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点138\n\nC语言知识点：指针138",
-    "slug": "指针知识点138"
+    "slug": "指针知识点138",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0296",
@@ -6213,7 +6367,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点139\n\nC语言知识点：函数139",
-    "slug": "函数知识点139"
+    "slug": "函数知识点139",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0297",
@@ -6234,7 +6389,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点140\n\nC语言知识点：结构体140",
-    "slug": "结构体知识点140"
+    "slug": "结构体知识点140",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0298",
@@ -6255,7 +6411,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点141\n\nC语言知识点：文件141",
-    "slug": "文件知识点141"
+    "slug": "文件知识点141",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0299",
@@ -6276,7 +6433,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点142\n\nC语言知识点：字符串142",
-    "slug": "字符串知识点142"
+    "slug": "字符串知识点142",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0300",
@@ -6297,7 +6455,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点143\n\nC语言知识点：调试143",
-    "slug": "调试知识点143"
+    "slug": "调试知识点143",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0301",
@@ -6318,7 +6477,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点144\n\nC语言知识点：算法144",
-    "slug": "算法知识点144"
+    "slug": "算法知识点144",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0302",
@@ -6339,7 +6499,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点145\n\nC语言知识点：编程题145",
-    "slug": "编程题知识点145"
+    "slug": "编程题知识点145",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0303",
@@ -6360,7 +6521,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点146\n\nC语言知识点：项目146",
-    "slug": "项目知识点146"
+    "slug": "项目知识点146",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0304",
@@ -6381,7 +6543,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点147\n\nC语言知识点：内存147",
-    "slug": "内存知识点147"
+    "slug": "内存知识点147",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0305",
@@ -6402,7 +6565,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点148\n\nC语言知识点：预处理148",
-    "slug": "预处理知识点148"
+    "slug": "预处理知识点148",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0306",
@@ -6423,7 +6587,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点149\n\nC语言知识点：链接149",
-    "slug": "链接知识点149"
+    "slug": "链接知识点149",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0307",
@@ -6444,7 +6609,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点150\n\nC语言知识点：输入输出150",
-    "slug": "输入输出知识点150"
+    "slug": "输入输出知识点150",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0308",
@@ -6465,7 +6631,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点151\n\nC语言知识点：C语法151",
-    "slug": "c语法知识点151"
+    "slug": "c语法知识点151",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0309",
@@ -6486,7 +6653,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点152\n\nC语言知识点：数组152",
-    "slug": "数组知识点152"
+    "slug": "数组知识点152",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0310",
@@ -6507,7 +6675,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点153\n\nC语言知识点：指针153",
-    "slug": "指针知识点153"
+    "slug": "指针知识点153",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0311",
@@ -6528,7 +6697,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点154\n\nC语言知识点：函数154",
-    "slug": "函数知识点154"
+    "slug": "函数知识点154",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0312",
@@ -6549,7 +6719,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点155\n\nC语言知识点：结构体155",
-    "slug": "结构体知识点155"
+    "slug": "结构体知识点155",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0313",
@@ -6570,7 +6741,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点156\n\nC语言知识点：文件156",
-    "slug": "文件知识点156"
+    "slug": "文件知识点156",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0314",
@@ -6591,7 +6763,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点157\n\nC语言知识点：字符串157",
-    "slug": "字符串知识点157"
+    "slug": "字符串知识点157",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0315",
@@ -6612,7 +6785,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点158\n\nC语言知识点：调试158",
-    "slug": "调试知识点158"
+    "slug": "调试知识点158",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0316",
@@ -6633,7 +6807,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点159\n\nC语言知识点：算法159",
-    "slug": "算法知识点159"
+    "slug": "算法知识点159",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0317",
@@ -6654,7 +6829,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点160\n\nC语言知识点：编程题160",
-    "slug": "编程题知识点160"
+    "slug": "编程题知识点160",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0318",
@@ -6675,7 +6851,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点161\n\nC语言知识点：项目161",
-    "slug": "项目知识点161"
+    "slug": "项目知识点161",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0319",
@@ -6696,7 +6873,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点162\n\nC语言知识点：内存162",
-    "slug": "内存知识点162"
+    "slug": "内存知识点162",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0320",
@@ -6717,7 +6895,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点163\n\nC语言知识点：预处理163",
-    "slug": "预处理知识点163"
+    "slug": "预处理知识点163",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0321",
@@ -6738,7 +6917,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点164\n\nC语言知识点：链接164",
-    "slug": "链接知识点164"
+    "slug": "链接知识点164",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0322",
@@ -6759,7 +6939,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点165\n\nC语言知识点：输入输出165",
-    "slug": "输入输出知识点165"
+    "slug": "输入输出知识点165",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0323",
@@ -6780,7 +6961,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点166\n\nC语言知识点：C语法166",
-    "slug": "c语法知识点166"
+    "slug": "c语法知识点166",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0324",
@@ -6801,7 +6983,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点167\n\nC语言知识点：数组167",
-    "slug": "数组知识点167"
+    "slug": "数组知识点167",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0325",
@@ -6822,7 +7005,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点168\n\nC语言知识点：指针168",
-    "slug": "指针知识点168"
+    "slug": "指针知识点168",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0326",
@@ -6843,7 +7027,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点169\n\nC语言知识点：函数169",
-    "slug": "函数知识点169"
+    "slug": "函数知识点169",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0327",
@@ -6864,7 +7049,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点170\n\nC语言知识点：结构体170",
-    "slug": "结构体知识点170"
+    "slug": "结构体知识点170",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0328",
@@ -6885,7 +7071,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点171\n\nC语言知识点：文件171",
-    "slug": "文件知识点171"
+    "slug": "文件知识点171",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0329",
@@ -6906,7 +7093,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点172\n\nC语言知识点：字符串172",
-    "slug": "字符串知识点172"
+    "slug": "字符串知识点172",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0330",
@@ -6927,7 +7115,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点173\n\nC语言知识点：调试173",
-    "slug": "调试知识点173"
+    "slug": "调试知识点173",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0331",
@@ -6948,7 +7137,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点174\n\nC语言知识点：算法174",
-    "slug": "算法知识点174"
+    "slug": "算法知识点174",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0332",
@@ -6969,7 +7159,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点175\n\nC语言知识点：编程题175",
-    "slug": "编程题知识点175"
+    "slug": "编程题知识点175",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0333",
@@ -6990,7 +7181,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点176\n\nC语言知识点：项目176",
-    "slug": "项目知识点176"
+    "slug": "项目知识点176",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0334",
@@ -7011,7 +7203,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点177\n\nC语言知识点：内存177",
-    "slug": "内存知识点177"
+    "slug": "内存知识点177",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0335",
@@ -7032,7 +7225,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点178\n\nC语言知识点：预处理178",
-    "slug": "预处理知识点178"
+    "slug": "预处理知识点178",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0336",
@@ -7053,7 +7247,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点179\n\nC语言知识点：链接179",
-    "slug": "链接知识点179"
+    "slug": "链接知识点179",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0337",
@@ -7074,7 +7269,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点180\n\nC语言知识点：输入输出180",
-    "slug": "输入输出知识点180"
+    "slug": "输入输出知识点180",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0338",
@@ -7095,7 +7291,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点181\n\nC语言知识点：C语法181",
-    "slug": "c语法知识点181"
+    "slug": "c语法知识点181",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0339",
@@ -7116,7 +7313,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点182\n\nC语言知识点：数组182",
-    "slug": "数组知识点182"
+    "slug": "数组知识点182",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0340",
@@ -7137,7 +7335,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点183\n\nC语言知识点：指针183",
-    "slug": "指针知识点183"
+    "slug": "指针知识点183",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0341",
@@ -7158,7 +7357,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点184\n\nC语言知识点：函数184",
-    "slug": "函数知识点184"
+    "slug": "函数知识点184",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0342",
@@ -7179,7 +7379,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点185\n\nC语言知识点：结构体185",
-    "slug": "结构体知识点185"
+    "slug": "结构体知识点185",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0343",
@@ -7200,7 +7401,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点186\n\nC语言知识点：文件186",
-    "slug": "文件知识点186"
+    "slug": "文件知识点186",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0344",
@@ -7221,7 +7423,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点187\n\nC语言知识点：字符串187",
-    "slug": "字符串知识点187"
+    "slug": "字符串知识点187",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0345",
@@ -7242,7 +7445,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点188\n\nC语言知识点：调试188",
-    "slug": "调试知识点188"
+    "slug": "调试知识点188",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0346",
@@ -7263,7 +7467,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点189\n\nC语言知识点：算法189",
-    "slug": "算法知识点189"
+    "slug": "算法知识点189",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0347",
@@ -7284,7 +7489,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点190\n\nC语言知识点：编程题190",
-    "slug": "编程题知识点190"
+    "slug": "编程题知识点190",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0348",
@@ -7305,7 +7511,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点191\n\nC语言知识点：项目191",
-    "slug": "项目知识点191"
+    "slug": "项目知识点191",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0349",
@@ -7326,7 +7533,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点192\n\nC语言知识点：内存192",
-    "slug": "内存知识点192"
+    "slug": "内存知识点192",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0350",
@@ -7347,7 +7555,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点193\n\nC语言知识点：预处理193",
-    "slug": "预处理知识点193"
+    "slug": "预处理知识点193",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0351",
@@ -7368,7 +7577,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点194\n\nC语言知识点：链接194",
-    "slug": "链接知识点194"
+    "slug": "链接知识点194",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0352",
@@ -7389,7 +7599,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点195\n\nC语言知识点：输入输出195",
-    "slug": "输入输出知识点195"
+    "slug": "输入输出知识点195",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0353",
@@ -7410,7 +7621,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点196\n\nC语言知识点：C语法196",
-    "slug": "c语法知识点196"
+    "slug": "c语法知识点196",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0354",
@@ -7431,7 +7643,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点197\n\nC语言知识点：数组197",
-    "slug": "数组知识点197"
+    "slug": "数组知识点197",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0355",
@@ -7452,7 +7665,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点198\n\nC语言知识点：指针198",
-    "slug": "指针知识点198"
+    "slug": "指针知识点198",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0356",
@@ -7473,7 +7687,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点199\n\nC语言知识点：函数199",
-    "slug": "函数知识点199"
+    "slug": "函数知识点199",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0357",
@@ -7494,7 +7709,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点200\n\nC语言知识点：结构体200",
-    "slug": "结构体知识点200"
+    "slug": "结构体知识点200",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0358",
@@ -7515,7 +7731,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点201\n\nC语言知识点：文件201",
-    "slug": "文件知识点201"
+    "slug": "文件知识点201",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0359",
@@ -7536,7 +7753,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点202\n\nC语言知识点：字符串202",
-    "slug": "字符串知识点202"
+    "slug": "字符串知识点202",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0360",
@@ -7557,7 +7775,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点203\n\nC语言知识点：调试203",
-    "slug": "调试知识点203"
+    "slug": "调试知识点203",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0361",
@@ -7578,7 +7797,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点204\n\nC语言知识点：算法204",
-    "slug": "算法知识点204"
+    "slug": "算法知识点204",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0362",
@@ -7599,7 +7819,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点205\n\nC语言知识点：编程题205",
-    "slug": "编程题知识点205"
+    "slug": "编程题知识点205",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0363",
@@ -7620,7 +7841,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点206\n\nC语言知识点：项目206",
-    "slug": "项目知识点206"
+    "slug": "项目知识点206",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0364",
@@ -7641,7 +7863,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点207\n\nC语言知识点：内存207",
-    "slug": "内存知识点207"
+    "slug": "内存知识点207",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0365",
@@ -7662,7 +7885,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点208\n\nC语言知识点：预处理208",
-    "slug": "预处理知识点208"
+    "slug": "预处理知识点208",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0366",
@@ -7683,7 +7907,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点209\n\nC语言知识点：链接209",
-    "slug": "链接知识点209"
+    "slug": "链接知识点209",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0367",
@@ -7704,7 +7929,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点210\n\nC语言知识点：输入输出210",
-    "slug": "输入输出知识点210"
+    "slug": "输入输出知识点210",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0368",
@@ -7725,7 +7951,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点211\n\nC语言知识点：C语法211",
-    "slug": "c语法知识点211"
+    "slug": "c语法知识点211",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0369",
@@ -7746,7 +7973,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点212\n\nC语言知识点：数组212",
-    "slug": "数组知识点212"
+    "slug": "数组知识点212",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0370",
@@ -7767,7 +7995,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点213\n\nC语言知识点：指针213",
-    "slug": "指针知识点213"
+    "slug": "指针知识点213",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0371",
@@ -7788,7 +8017,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点214\n\nC语言知识点：函数214",
-    "slug": "函数知识点214"
+    "slug": "函数知识点214",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0372",
@@ -7809,7 +8039,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点215\n\nC语言知识点：结构体215",
-    "slug": "结构体知识点215"
+    "slug": "结构体知识点215",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0373",
@@ -7830,7 +8061,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点216\n\nC语言知识点：文件216",
-    "slug": "文件知识点216"
+    "slug": "文件知识点216",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0374",
@@ -7851,7 +8083,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点217\n\nC语言知识点：字符串217",
-    "slug": "字符串知识点217"
+    "slug": "字符串知识点217",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0375",
@@ -7872,7 +8105,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点218\n\nC语言知识点：调试218",
-    "slug": "调试知识点218"
+    "slug": "调试知识点218",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0376",
@@ -7893,7 +8127,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点219\n\nC语言知识点：算法219",
-    "slug": "算法知识点219"
+    "slug": "算法知识点219",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0377",
@@ -7914,7 +8149,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点220\n\nC语言知识点：编程题220",
-    "slug": "编程题知识点220"
+    "slug": "编程题知识点220",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0378",
@@ -7935,7 +8171,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点221\n\nC语言知识点：项目221",
-    "slug": "项目知识点221"
+    "slug": "项目知识点221",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0379",
@@ -7956,7 +8193,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点222\n\nC语言知识点：内存222",
-    "slug": "内存知识点222"
+    "slug": "内存知识点222",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0380",
@@ -7977,7 +8215,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点223\n\nC语言知识点：预处理223",
-    "slug": "预处理知识点223"
+    "slug": "预处理知识点223",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0381",
@@ -7998,7 +8237,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点224\n\nC语言知识点：链接224",
-    "slug": "链接知识点224"
+    "slug": "链接知识点224",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0382",
@@ -8019,7 +8259,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点225\n\nC语言知识点：输入输出225",
-    "slug": "输入输出知识点225"
+    "slug": "输入输出知识点225",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0383",
@@ -8040,7 +8281,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点226\n\nC语言知识点：C语法226",
-    "slug": "c语法知识点226"
+    "slug": "c语法知识点226",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0384",
@@ -8061,7 +8303,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点227\n\nC语言知识点：数组227",
-    "slug": "数组知识点227"
+    "slug": "数组知识点227",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0385",
@@ -8082,7 +8325,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点228\n\nC语言知识点：指针228",
-    "slug": "指针知识点228"
+    "slug": "指针知识点228",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0386",
@@ -8103,7 +8347,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点229\n\nC语言知识点：函数229",
-    "slug": "函数知识点229"
+    "slug": "函数知识点229",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0387",
@@ -8124,7 +8369,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点230\n\nC语言知识点：结构体230",
-    "slug": "结构体知识点230"
+    "slug": "结构体知识点230",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0388",
@@ -8145,7 +8391,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点231\n\nC语言知识点：文件231",
-    "slug": "文件知识点231"
+    "slug": "文件知识点231",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0389",
@@ -8166,7 +8413,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点232\n\nC语言知识点：字符串232",
-    "slug": "字符串知识点232"
+    "slug": "字符串知识点232",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0390",
@@ -8187,7 +8435,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点233\n\nC语言知识点：调试233",
-    "slug": "调试知识点233"
+    "slug": "调试知识点233",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0391",
@@ -8208,7 +8457,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点234\n\nC语言知识点：算法234",
-    "slug": "算法知识点234"
+    "slug": "算法知识点234",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0392",
@@ -8229,7 +8479,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点235\n\nC语言知识点：编程题235",
-    "slug": "编程题知识点235"
+    "slug": "编程题知识点235",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0393",
@@ -8250,7 +8501,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点236\n\nC语言知识点：项目236",
-    "slug": "项目知识点236"
+    "slug": "项目知识点236",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0394",
@@ -8271,7 +8523,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点237\n\nC语言知识点：内存237",
-    "slug": "内存知识点237"
+    "slug": "内存知识点237",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0395",
@@ -8292,7 +8545,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点238\n\nC语言知识点：预处理238",
-    "slug": "预处理知识点238"
+    "slug": "预处理知识点238",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0396",
@@ -8313,7 +8567,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点239\n\nC语言知识点：链接239",
-    "slug": "链接知识点239"
+    "slug": "链接知识点239",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0397",
@@ -8334,7 +8589,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点240\n\nC语言知识点：输入输出240",
-    "slug": "输入输出知识点240"
+    "slug": "输入输出知识点240",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0398",
@@ -8355,7 +8611,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点241\n\nC语言知识点：C语法241",
-    "slug": "c语法知识点241"
+    "slug": "c语法知识点241",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0399",
@@ -8376,7 +8633,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点242\n\nC语言知识点：数组242",
-    "slug": "数组知识点242"
+    "slug": "数组知识点242",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0400",
@@ -8397,7 +8655,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点243\n\nC语言知识点：指针243",
-    "slug": "指针知识点243"
+    "slug": "指针知识点243",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0401",
@@ -8418,7 +8677,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点244\n\nC语言知识点：函数244",
-    "slug": "函数知识点244"
+    "slug": "函数知识点244",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0402",
@@ -8439,7 +8699,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点245\n\nC语言知识点：结构体245",
-    "slug": "结构体知识点245"
+    "slug": "结构体知识点245",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0403",
@@ -8460,7 +8721,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点246\n\nC语言知识点：文件246",
-    "slug": "文件知识点246"
+    "slug": "文件知识点246",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0404",
@@ -8481,7 +8743,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点247\n\nC语言知识点：字符串247",
-    "slug": "字符串知识点247"
+    "slug": "字符串知识点247",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0405",
@@ -8502,7 +8765,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点248\n\nC语言知识点：调试248",
-    "slug": "调试知识点248"
+    "slug": "调试知识点248",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0406",
@@ -8523,7 +8787,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点249\n\nC语言知识点：算法249",
-    "slug": "算法知识点249"
+    "slug": "算法知识点249",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0407",
@@ -8544,7 +8809,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点250\n\nC语言知识点：编程题250",
-    "slug": "编程题知识点250"
+    "slug": "编程题知识点250",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0408",
@@ -8565,7 +8831,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点251\n\nC语言知识点：项目251",
-    "slug": "项目知识点251"
+    "slug": "项目知识点251",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0409",
@@ -8586,7 +8853,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点252\n\nC语言知识点：内存252",
-    "slug": "内存知识点252"
+    "slug": "内存知识点252",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0410",
@@ -8607,7 +8875,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点253\n\nC语言知识点：预处理253",
-    "slug": "预处理知识点253"
+    "slug": "预处理知识点253",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0411",
@@ -8628,7 +8897,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点254\n\nC语言知识点：链接254",
-    "slug": "链接知识点254"
+    "slug": "链接知识点254",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0412",
@@ -8649,7 +8919,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点255\n\nC语言知识点：输入输出255",
-    "slug": "输入输出知识点255"
+    "slug": "输入输出知识点255",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0413",
@@ -8670,7 +8941,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点256\n\nC语言知识点：C语法256",
-    "slug": "c语法知识点256"
+    "slug": "c语法知识点256",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0414",
@@ -8691,7 +8963,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点257\n\nC语言知识点：数组257",
-    "slug": "数组知识点257"
+    "slug": "数组知识点257",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0415",
@@ -8712,7 +8985,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点258\n\nC语言知识点：指针258",
-    "slug": "指针知识点258"
+    "slug": "指针知识点258",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0416",
@@ -8733,7 +9007,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点259\n\nC语言知识点：函数259",
-    "slug": "函数知识点259"
+    "slug": "函数知识点259",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0417",
@@ -8754,7 +9029,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点260\n\nC语言知识点：结构体260",
-    "slug": "结构体知识点260"
+    "slug": "结构体知识点260",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0418",
@@ -8775,7 +9051,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点261\n\nC语言知识点：文件261",
-    "slug": "文件知识点261"
+    "slug": "文件知识点261",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0419",
@@ -8796,7 +9073,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点262\n\nC语言知识点：字符串262",
-    "slug": "字符串知识点262"
+    "slug": "字符串知识点262",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0420",
@@ -8817,7 +9095,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点263\n\nC语言知识点：调试263",
-    "slug": "调试知识点263"
+    "slug": "调试知识点263",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0421",
@@ -8838,7 +9117,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点264\n\nC语言知识点：算法264",
-    "slug": "算法知识点264"
+    "slug": "算法知识点264",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0422",
@@ -8859,7 +9139,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点265\n\nC语言知识点：编程题265",
-    "slug": "编程题知识点265"
+    "slug": "编程题知识点265",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0423",
@@ -8880,7 +9161,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点266\n\nC语言知识点：项目266",
-    "slug": "项目知识点266"
+    "slug": "项目知识点266",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0424",
@@ -8901,7 +9183,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点267\n\nC语言知识点：内存267",
-    "slug": "内存知识点267"
+    "slug": "内存知识点267",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0425",
@@ -8922,7 +9205,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点268\n\nC语言知识点：预处理268",
-    "slug": "预处理知识点268"
+    "slug": "预处理知识点268",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0426",
@@ -8943,7 +9227,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点269\n\nC语言知识点：链接269",
-    "slug": "链接知识点269"
+    "slug": "链接知识点269",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0427",
@@ -8964,7 +9249,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点270\n\nC语言知识点：输入输出270",
-    "slug": "输入输出知识点270"
+    "slug": "输入输出知识点270",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0428",
@@ -8985,7 +9271,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点271\n\nC语言知识点：C语法271",
-    "slug": "c语法知识点271"
+    "slug": "c语法知识点271",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0429",
@@ -9006,7 +9293,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点272\n\nC语言知识点：数组272",
-    "slug": "数组知识点272"
+    "slug": "数组知识点272",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0430",
@@ -9027,7 +9315,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点273\n\nC语言知识点：指针273",
-    "slug": "指针知识点273"
+    "slug": "指针知识点273",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0431",
@@ -9048,7 +9337,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点274\n\nC语言知识点：函数274",
-    "slug": "函数知识点274"
+    "slug": "函数知识点274",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0432",
@@ -9069,7 +9359,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点275\n\nC语言知识点：结构体275",
-    "slug": "结构体知识点275"
+    "slug": "结构体知识点275",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0433",
@@ -9090,7 +9381,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点276\n\nC语言知识点：文件276",
-    "slug": "文件知识点276"
+    "slug": "文件知识点276",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0434",
@@ -9111,7 +9403,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点277\n\nC语言知识点：字符串277",
-    "slug": "字符串知识点277"
+    "slug": "字符串知识点277",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0435",
@@ -9132,7 +9425,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点278\n\nC语言知识点：调试278",
-    "slug": "调试知识点278"
+    "slug": "调试知识点278",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0436",
@@ -9153,7 +9447,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点279\n\nC语言知识点：算法279",
-    "slug": "算法知识点279"
+    "slug": "算法知识点279",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0437",
@@ -9174,7 +9469,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点280\n\nC语言知识点：编程题280",
-    "slug": "编程题知识点280"
+    "slug": "编程题知识点280",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0438",
@@ -9195,7 +9491,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点281\n\nC语言知识点：项目281",
-    "slug": "项目知识点281"
+    "slug": "项目知识点281",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0439",
@@ -9216,7 +9513,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点282\n\nC语言知识点：内存282",
-    "slug": "内存知识点282"
+    "slug": "内存知识点282",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0440",
@@ -9237,7 +9535,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点283\n\nC语言知识点：预处理283",
-    "slug": "预处理知识点283"
+    "slug": "预处理知识点283",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0441",
@@ -9258,7 +9557,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点284\n\nC语言知识点：链接284",
-    "slug": "链接知识点284"
+    "slug": "链接知识点284",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0442",
@@ -9279,7 +9579,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点285\n\nC语言知识点：输入输出285",
-    "slug": "输入输出知识点285"
+    "slug": "输入输出知识点285",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0443",
@@ -9300,7 +9601,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点286\n\nC语言知识点：C语法286",
-    "slug": "c语法知识点286"
+    "slug": "c语法知识点286",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0444",
@@ -9321,7 +9623,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点287\n\nC语言知识点：数组287",
-    "slug": "数组知识点287"
+    "slug": "数组知识点287",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0445",
@@ -9342,7 +9645,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点288\n\nC语言知识点：指针288",
-    "slug": "指针知识点288"
+    "slug": "指针知识点288",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0446",
@@ -9363,7 +9667,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点289\n\nC语言知识点：函数289",
-    "slug": "函数知识点289"
+    "slug": "函数知识点289",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0447",
@@ -9384,7 +9689,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点290\n\nC语言知识点：结构体290",
-    "slug": "结构体知识点290"
+    "slug": "结构体知识点290",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0448",
@@ -9405,7 +9711,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点291\n\nC语言知识点：文件291",
-    "slug": "文件知识点291"
+    "slug": "文件知识点291",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0449",
@@ -9426,7 +9733,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点292\n\nC语言知识点：字符串292",
-    "slug": "字符串知识点292"
+    "slug": "字符串知识点292",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0450",
@@ -9447,7 +9755,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点293\n\nC语言知识点：调试293",
-    "slug": "调试知识点293"
+    "slug": "调试知识点293",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0451",
@@ -9468,7 +9777,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点294\n\nC语言知识点：算法294",
-    "slug": "算法知识点294"
+    "slug": "算法知识点294",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0452",
@@ -9489,7 +9799,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点295\n\nC语言知识点：编程题295",
-    "slug": "编程题知识点295"
+    "slug": "编程题知识点295",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0453",
@@ -9510,7 +9821,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点296\n\nC语言知识点：项目296",
-    "slug": "项目知识点296"
+    "slug": "项目知识点296",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0454",
@@ -9531,7 +9843,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点297\n\nC语言知识点：内存297",
-    "slug": "内存知识点297"
+    "slug": "内存知识点297",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0455",
@@ -9552,7 +9865,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点298\n\nC语言知识点：预处理298",
-    "slug": "预处理知识点298"
+    "slug": "预处理知识点298",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0456",
@@ -9573,7 +9887,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点299\n\nC语言知识点：链接299",
-    "slug": "链接知识点299"
+    "slug": "链接知识点299",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0457",
@@ -9594,7 +9909,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点300\n\nC语言知识点：输入输出300",
-    "slug": "输入输出知识点300"
+    "slug": "输入输出知识点300",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0458",
@@ -9615,7 +9931,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点301\n\nC语言知识点：C语法301",
-    "slug": "c语法知识点301"
+    "slug": "c语法知识点301",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0459",
@@ -9636,7 +9953,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点302\n\nC语言知识点：数组302",
-    "slug": "数组知识点302"
+    "slug": "数组知识点302",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0460",
@@ -9657,7 +9975,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点303\n\nC语言知识点：指针303",
-    "slug": "指针知识点303"
+    "slug": "指针知识点303",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0461",
@@ -9678,7 +9997,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点304\n\nC语言知识点：函数304",
-    "slug": "函数知识点304"
+    "slug": "函数知识点304",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0462",
@@ -9699,7 +10019,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点305\n\nC语言知识点：结构体305",
-    "slug": "结构体知识点305"
+    "slug": "结构体知识点305",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0463",
@@ -9720,7 +10041,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点306\n\nC语言知识点：文件306",
-    "slug": "文件知识点306"
+    "slug": "文件知识点306",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0464",
@@ -9741,7 +10063,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点307\n\nC语言知识点：字符串307",
-    "slug": "字符串知识点307"
+    "slug": "字符串知识点307",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0465",
@@ -9762,7 +10085,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点308\n\nC语言知识点：调试308",
-    "slug": "调试知识点308"
+    "slug": "调试知识点308",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0466",
@@ -9783,7 +10107,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点309\n\nC语言知识点：算法309",
-    "slug": "算法知识点309"
+    "slug": "算法知识点309",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0467",
@@ -9804,7 +10129,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点310\n\nC语言知识点：编程题310",
-    "slug": "编程题知识点310"
+    "slug": "编程题知识点310",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0468",
@@ -9825,7 +10151,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点311\n\nC语言知识点：项目311",
-    "slug": "项目知识点311"
+    "slug": "项目知识点311",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0469",
@@ -9846,7 +10173,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点312\n\nC语言知识点：内存312",
-    "slug": "内存知识点312"
+    "slug": "内存知识点312",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0470",
@@ -9867,7 +10195,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点313\n\nC语言知识点：预处理313",
-    "slug": "预处理知识点313"
+    "slug": "预处理知识点313",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0471",
@@ -9888,7 +10217,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点314\n\nC语言知识点：链接314",
-    "slug": "链接知识点314"
+    "slug": "链接知识点314",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0472",
@@ -9909,7 +10239,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点315\n\nC语言知识点：输入输出315",
-    "slug": "输入输出知识点315"
+    "slug": "输入输出知识点315",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0473",
@@ -9930,7 +10261,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点316\n\nC语言知识点：C语法316",
-    "slug": "c语法知识点316"
+    "slug": "c语法知识点316",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0474",
@@ -9951,7 +10283,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点317\n\nC语言知识点：数组317",
-    "slug": "数组知识点317"
+    "slug": "数组知识点317",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0475",
@@ -9972,7 +10305,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点318\n\nC语言知识点：指针318",
-    "slug": "指针知识点318"
+    "slug": "指针知识点318",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0476",
@@ -9993,7 +10327,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点319\n\nC语言知识点：函数319",
-    "slug": "函数知识点319"
+    "slug": "函数知识点319",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0477",
@@ -10014,7 +10349,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点320\n\nC语言知识点：结构体320",
-    "slug": "结构体知识点320"
+    "slug": "结构体知识点320",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0478",
@@ -10035,7 +10371,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点321\n\nC语言知识点：文件321",
-    "slug": "文件知识点321"
+    "slug": "文件知识点321",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0479",
@@ -10056,7 +10393,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点322\n\nC语言知识点：字符串322",
-    "slug": "字符串知识点322"
+    "slug": "字符串知识点322",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0480",
@@ -10077,7 +10415,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点323\n\nC语言知识点：调试323",
-    "slug": "调试知识点323"
+    "slug": "调试知识点323",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0481",
@@ -10098,7 +10437,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点324\n\nC语言知识点：算法324",
-    "slug": "算法知识点324"
+    "slug": "算法知识点324",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0482",
@@ -10119,7 +10459,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点325\n\nC语言知识点：编程题325",
-    "slug": "编程题知识点325"
+    "slug": "编程题知识点325",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0483",
@@ -10140,7 +10481,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点326\n\nC语言知识点：项目326",
-    "slug": "项目知识点326"
+    "slug": "项目知识点326",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0484",
@@ -10161,7 +10503,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点327\n\nC语言知识点：内存327",
-    "slug": "内存知识点327"
+    "slug": "内存知识点327",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0485",
@@ -10182,7 +10525,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点328\n\nC语言知识点：预处理328",
-    "slug": "预处理知识点328"
+    "slug": "预处理知识点328",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0486",
@@ -10203,7 +10547,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点329\n\nC语言知识点：链接329",
-    "slug": "链接知识点329"
+    "slug": "链接知识点329",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0487",
@@ -10224,7 +10569,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点330\n\nC语言知识点：输入输出330",
-    "slug": "输入输出知识点330"
+    "slug": "输入输出知识点330",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0488",
@@ -10245,7 +10591,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点331\n\nC语言知识点：C语法331",
-    "slug": "c语法知识点331"
+    "slug": "c语法知识点331",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0489",
@@ -10266,7 +10613,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点332\n\nC语言知识点：数组332",
-    "slug": "数组知识点332"
+    "slug": "数组知识点332",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0490",
@@ -10287,7 +10635,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点333\n\nC语言知识点：指针333",
-    "slug": "指针知识点333"
+    "slug": "指针知识点333",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0491",
@@ -10308,7 +10657,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点334\n\nC语言知识点：函数334",
-    "slug": "函数知识点334"
+    "slug": "函数知识点334",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0492",
@@ -10329,7 +10679,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点335\n\nC语言知识点：结构体335",
-    "slug": "结构体知识点335"
+    "slug": "结构体知识点335",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0493",
@@ -10350,7 +10701,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点336\n\nC语言知识点：文件336",
-    "slug": "文件知识点336"
+    "slug": "文件知识点336",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0494",
@@ -10371,7 +10723,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点337\n\nC语言知识点：字符串337",
-    "slug": "字符串知识点337"
+    "slug": "字符串知识点337",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0495",
@@ -10392,7 +10745,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点338\n\nC语言知识点：调试338",
-    "slug": "调试知识点338"
+    "slug": "调试知识点338",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0496",
@@ -10413,7 +10767,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点339\n\nC语言知识点：算法339",
-    "slug": "算法知识点339"
+    "slug": "算法知识点339",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0497",
@@ -10434,7 +10789,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点340\n\nC语言知识点：编程题340",
-    "slug": "编程题知识点340"
+    "slug": "编程题知识点340",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0498",
@@ -10455,7 +10811,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点341\n\nC语言知识点：项目341",
-    "slug": "项目知识点341"
+    "slug": "项目知识点341",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0499",
@@ -10476,7 +10833,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点342\n\nC语言知识点：内存342",
-    "slug": "内存知识点342"
+    "slug": "内存知识点342",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0500",
@@ -10497,7 +10855,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点343\n\nC语言知识点：预处理343",
-    "slug": "预处理知识点343"
+    "slug": "预处理知识点343",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0501",
@@ -10518,7 +10877,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点344\n\nC语言知识点：链接344",
-    "slug": "链接知识点344"
+    "slug": "链接知识点344",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0502",
@@ -10539,7 +10899,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点345\n\nC语言知识点：输入输出345",
-    "slug": "输入输出知识点345"
+    "slug": "输入输出知识点345",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0503",
@@ -10560,7 +10921,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点346\n\nC语言知识点：C语法346",
-    "slug": "c语法知识点346"
+    "slug": "c语法知识点346",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0504",
@@ -10581,7 +10943,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点347\n\nC语言知识点：数组347",
-    "slug": "数组知识点347"
+    "slug": "数组知识点347",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0505",
@@ -10602,7 +10965,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点348\n\nC语言知识点：指针348",
-    "slug": "指针知识点348"
+    "slug": "指针知识点348",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0506",
@@ -10623,7 +10987,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点349\n\nC语言知识点：函数349",
-    "slug": "函数知识点349"
+    "slug": "函数知识点349",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0507",
@@ -10644,7 +11009,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点350\n\nC语言知识点：结构体350",
-    "slug": "结构体知识点350"
+    "slug": "结构体知识点350",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0508",
@@ -10665,7 +11031,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点351\n\nC语言知识点：文件351",
-    "slug": "文件知识点351"
+    "slug": "文件知识点351",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0509",
@@ -10686,7 +11053,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点352\n\nC语言知识点：字符串352",
-    "slug": "字符串知识点352"
+    "slug": "字符串知识点352",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0510",
@@ -10707,7 +11075,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点353\n\nC语言知识点：调试353",
-    "slug": "调试知识点353"
+    "slug": "调试知识点353",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0511",
@@ -10728,7 +11097,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点354\n\nC语言知识点：算法354",
-    "slug": "算法知识点354"
+    "slug": "算法知识点354",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0512",
@@ -10749,7 +11119,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点355\n\nC语言知识点：编程题355",
-    "slug": "编程题知识点355"
+    "slug": "编程题知识点355",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0513",
@@ -10770,7 +11141,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点356\n\nC语言知识点：项目356",
-    "slug": "项目知识点356"
+    "slug": "项目知识点356",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0514",
@@ -10791,7 +11163,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点357\n\nC语言知识点：内存357",
-    "slug": "内存知识点357"
+    "slug": "内存知识点357",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0515",
@@ -10812,7 +11185,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点358\n\nC语言知识点：预处理358",
-    "slug": "预处理知识点358"
+    "slug": "预处理知识点358",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0516",
@@ -10833,7 +11207,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点359\n\nC语言知识点：链接359",
-    "slug": "链接知识点359"
+    "slug": "链接知识点359",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0517",
@@ -10854,7 +11229,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点360\n\nC语言知识点：输入输出360",
-    "slug": "输入输出知识点360"
+    "slug": "输入输出知识点360",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0518",
@@ -10875,7 +11251,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点361\n\nC语言知识点：C语法361",
-    "slug": "c语法知识点361"
+    "slug": "c语法知识点361",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0519",
@@ -10896,7 +11273,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点362\n\nC语言知识点：数组362",
-    "slug": "数组知识点362"
+    "slug": "数组知识点362",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0520",
@@ -10917,7 +11295,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点363\n\nC语言知识点：指针363",
-    "slug": "指针知识点363"
+    "slug": "指针知识点363",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0521",
@@ -10938,7 +11317,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点364\n\nC语言知识点：函数364",
-    "slug": "函数知识点364"
+    "slug": "函数知识点364",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0522",
@@ -10959,7 +11339,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点365\n\nC语言知识点：结构体365",
-    "slug": "结构体知识点365"
+    "slug": "结构体知识点365",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0523",
@@ -10980,7 +11361,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点366\n\nC语言知识点：文件366",
-    "slug": "文件知识点366"
+    "slug": "文件知识点366",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0524",
@@ -11001,7 +11383,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点367\n\nC语言知识点：字符串367",
-    "slug": "字符串知识点367"
+    "slug": "字符串知识点367",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0525",
@@ -11022,7 +11405,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点368\n\nC语言知识点：调试368",
-    "slug": "调试知识点368"
+    "slug": "调试知识点368",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0526",
@@ -11043,7 +11427,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点369\n\nC语言知识点：算法369",
-    "slug": "算法知识点369"
+    "slug": "算法知识点369",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0527",
@@ -11064,7 +11449,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点370\n\nC语言知识点：编程题370",
-    "slug": "编程题知识点370"
+    "slug": "编程题知识点370",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0528",
@@ -11085,7 +11471,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点371\n\nC语言知识点：项目371",
-    "slug": "项目知识点371"
+    "slug": "项目知识点371",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0529",
@@ -11106,7 +11493,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点372\n\nC语言知识点：内存372",
-    "slug": "内存知识点372"
+    "slug": "内存知识点372",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0530",
@@ -11127,7 +11515,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点373\n\nC语言知识点：预处理373",
-    "slug": "预处理知识点373"
+    "slug": "预处理知识点373",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0531",
@@ -11148,7 +11537,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点374\n\nC语言知识点：链接374",
-    "slug": "链接知识点374"
+    "slug": "链接知识点374",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0532",
@@ -11169,7 +11559,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点375\n\nC语言知识点：输入输出375",
-    "slug": "输入输出知识点375"
+    "slug": "输入输出知识点375",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0533",
@@ -11190,7 +11581,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点376\n\nC语言知识点：C语法376",
-    "slug": "c语法知识点376"
+    "slug": "c语法知识点376",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0534",
@@ -11211,7 +11603,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点377\n\nC语言知识点：数组377",
-    "slug": "数组知识点377"
+    "slug": "数组知识点377",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0535",
@@ -11232,7 +11625,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点378\n\nC语言知识点：指针378",
-    "slug": "指针知识点378"
+    "slug": "指针知识点378",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0536",
@@ -11253,7 +11647,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点379\n\nC语言知识点：函数379",
-    "slug": "函数知识点379"
+    "slug": "函数知识点379",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0537",
@@ -11274,7 +11669,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点380\n\nC语言知识点：结构体380",
-    "slug": "结构体知识点380"
+    "slug": "结构体知识点380",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0538",
@@ -11295,7 +11691,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点381\n\nC语言知识点：文件381",
-    "slug": "文件知识点381"
+    "slug": "文件知识点381",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0539",
@@ -11316,7 +11713,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点382\n\nC语言知识点：字符串382",
-    "slug": "字符串知识点382"
+    "slug": "字符串知识点382",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0540",
@@ -11337,7 +11735,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点383\n\nC语言知识点：调试383",
-    "slug": "调试知识点383"
+    "slug": "调试知识点383",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0541",
@@ -11358,7 +11757,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点384\n\nC语言知识点：算法384",
-    "slug": "算法知识点384"
+    "slug": "算法知识点384",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0542",
@@ -11379,7 +11779,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点385\n\nC语言知识点：编程题385",
-    "slug": "编程题知识点385"
+    "slug": "编程题知识点385",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0543",
@@ -11400,7 +11801,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点386\n\nC语言知识点：项目386",
-    "slug": "项目知识点386"
+    "slug": "项目知识点386",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0544",
@@ -11421,7 +11823,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点387\n\nC语言知识点：内存387",
-    "slug": "内存知识点387"
+    "slug": "内存知识点387",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0545",
@@ -11442,7 +11845,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点388\n\nC语言知识点：预处理388",
-    "slug": "预处理知识点388"
+    "slug": "预处理知识点388",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0546",
@@ -11463,7 +11867,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点389\n\nC语言知识点：链接389",
-    "slug": "链接知识点389"
+    "slug": "链接知识点389",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0547",
@@ -11484,7 +11889,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点390\n\nC语言知识点：输入输出390",
-    "slug": "输入输出知识点390"
+    "slug": "输入输出知识点390",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0548",
@@ -11505,7 +11911,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点391\n\nC语言知识点：C语法391",
-    "slug": "c语法知识点391"
+    "slug": "c语法知识点391",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0549",
@@ -11526,7 +11933,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点392\n\nC语言知识点：数组392",
-    "slug": "数组知识点392"
+    "slug": "数组知识点392",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0550",
@@ -11547,7 +11955,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点393\n\nC语言知识点：指针393",
-    "slug": "指针知识点393"
+    "slug": "指针知识点393",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0551",
@@ -11568,7 +11977,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点394\n\nC语言知识点：函数394",
-    "slug": "函数知识点394"
+    "slug": "函数知识点394",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0552",
@@ -11589,7 +11999,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点395\n\nC语言知识点：结构体395",
-    "slug": "结构体知识点395"
+    "slug": "结构体知识点395",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0553",
@@ -11610,7 +12021,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点396\n\nC语言知识点：文件396",
-    "slug": "文件知识点396"
+    "slug": "文件知识点396",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0554",
@@ -11631,7 +12043,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点397\n\nC语言知识点：字符串397",
-    "slug": "字符串知识点397"
+    "slug": "字符串知识点397",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0555",
@@ -11652,7 +12065,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点398\n\nC语言知识点：调试398",
-    "slug": "调试知识点398"
+    "slug": "调试知识点398",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0556",
@@ -11673,7 +12087,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点399\n\nC语言知识点：算法399",
-    "slug": "算法知识点399"
+    "slug": "算法知识点399",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0557",
@@ -11694,7 +12109,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点400\n\nC语言知识点：编程题400",
-    "slug": "编程题知识点400"
+    "slug": "编程题知识点400",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0558",
@@ -11715,7 +12131,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点401\n\nC语言知识点：项目401",
-    "slug": "项目知识点401"
+    "slug": "项目知识点401",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0559",
@@ -11736,7 +12153,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点402\n\nC语言知识点：内存402",
-    "slug": "内存知识点402"
+    "slug": "内存知识点402",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0560",
@@ -11757,7 +12175,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点403\n\nC语言知识点：预处理403",
-    "slug": "预处理知识点403"
+    "slug": "预处理知识点403",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0561",
@@ -11778,7 +12197,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点404\n\nC语言知识点：链接404",
-    "slug": "链接知识点404"
+    "slug": "链接知识点404",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0562",
@@ -11799,7 +12219,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点405\n\nC语言知识点：输入输出405",
-    "slug": "输入输出知识点405"
+    "slug": "输入输出知识点405",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0563",
@@ -11820,7 +12241,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点406\n\nC语言知识点：C语法406",
-    "slug": "c语法知识点406"
+    "slug": "c语法知识点406",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0564",
@@ -11841,7 +12263,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点407\n\nC语言知识点：数组407",
-    "slug": "数组知识点407"
+    "slug": "数组知识点407",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0565",
@@ -11862,7 +12285,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点408\n\nC语言知识点：指针408",
-    "slug": "指针知识点408"
+    "slug": "指针知识点408",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0566",
@@ -11883,7 +12307,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点409\n\nC语言知识点：函数409",
-    "slug": "函数知识点409"
+    "slug": "函数知识点409",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0567",
@@ -11904,7 +12329,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点410\n\nC语言知识点：结构体410",
-    "slug": "结构体知识点410"
+    "slug": "结构体知识点410",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0568",
@@ -11925,7 +12351,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点411\n\nC语言知识点：文件411",
-    "slug": "文件知识点411"
+    "slug": "文件知识点411",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0569",
@@ -11946,7 +12373,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点412\n\nC语言知识点：字符串412",
-    "slug": "字符串知识点412"
+    "slug": "字符串知识点412",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0570",
@@ -11967,7 +12395,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点413\n\nC语言知识点：调试413",
-    "slug": "调试知识点413"
+    "slug": "调试知识点413",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0571",
@@ -11988,7 +12417,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点414\n\nC语言知识点：算法414",
-    "slug": "算法知识点414"
+    "slug": "算法知识点414",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0572",
@@ -12009,7 +12439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点415\n\nC语言知识点：编程题415",
-    "slug": "编程题知识点415"
+    "slug": "编程题知识点415",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0573",
@@ -12030,7 +12461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点416\n\nC语言知识点：项目416",
-    "slug": "项目知识点416"
+    "slug": "项目知识点416",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0574",
@@ -12051,7 +12483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点417\n\nC语言知识点：内存417",
-    "slug": "内存知识点417"
+    "slug": "内存知识点417",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0575",
@@ -12072,7 +12505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点418\n\nC语言知识点：预处理418",
-    "slug": "预处理知识点418"
+    "slug": "预处理知识点418",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0576",
@@ -12093,7 +12527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点419\n\nC语言知识点：链接419",
-    "slug": "链接知识点419"
+    "slug": "链接知识点419",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0577",
@@ -12114,7 +12549,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点420\n\nC语言知识点：输入输出420",
-    "slug": "输入输出知识点420"
+    "slug": "输入输出知识点420",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0578",
@@ -12135,7 +12571,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点421\n\nC语言知识点：C语法421",
-    "slug": "c语法知识点421"
+    "slug": "c语法知识点421",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0579",
@@ -12156,7 +12593,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点422\n\nC语言知识点：数组422",
-    "slug": "数组知识点422"
+    "slug": "数组知识点422",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0580",
@@ -12177,7 +12615,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点423\n\nC语言知识点：指针423",
-    "slug": "指针知识点423"
+    "slug": "指针知识点423",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0581",
@@ -12198,7 +12637,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点424\n\nC语言知识点：函数424",
-    "slug": "函数知识点424"
+    "slug": "函数知识点424",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0582",
@@ -12219,7 +12659,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点425\n\nC语言知识点：结构体425",
-    "slug": "结构体知识点425"
+    "slug": "结构体知识点425",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0583",
@@ -12240,7 +12681,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点426\n\nC语言知识点：文件426",
-    "slug": "文件知识点426"
+    "slug": "文件知识点426",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0584",
@@ -12261,7 +12703,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点427\n\nC语言知识点：字符串427",
-    "slug": "字符串知识点427"
+    "slug": "字符串知识点427",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0585",
@@ -12282,7 +12725,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点428\n\nC语言知识点：调试428",
-    "slug": "调试知识点428"
+    "slug": "调试知识点428",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0586",
@@ -12303,7 +12747,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点429\n\nC语言知识点：算法429",
-    "slug": "算法知识点429"
+    "slug": "算法知识点429",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0587",
@@ -12324,7 +12769,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点430\n\nC语言知识点：编程题430",
-    "slug": "编程题知识点430"
+    "slug": "编程题知识点430",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0588",
@@ -12345,7 +12791,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点431\n\nC语言知识点：项目431",
-    "slug": "项目知识点431"
+    "slug": "项目知识点431",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0589",
@@ -12366,7 +12813,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点432\n\nC语言知识点：内存432",
-    "slug": "内存知识点432"
+    "slug": "内存知识点432",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0590",
@@ -12387,7 +12835,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点433\n\nC语言知识点：预处理433",
-    "slug": "预处理知识点433"
+    "slug": "预处理知识点433",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0591",
@@ -12408,7 +12857,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点434\n\nC语言知识点：链接434",
-    "slug": "链接知识点434"
+    "slug": "链接知识点434",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0592",
@@ -12429,7 +12879,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点435\n\nC语言知识点：输入输出435",
-    "slug": "输入输出知识点435"
+    "slug": "输入输出知识点435",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0593",
@@ -12450,7 +12901,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点436\n\nC语言知识点：C语法436",
-    "slug": "c语法知识点436"
+    "slug": "c语法知识点436",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0594",
@@ -12471,7 +12923,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点437\n\nC语言知识点：数组437",
-    "slug": "数组知识点437"
+    "slug": "数组知识点437",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0595",
@@ -12492,7 +12945,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点438\n\nC语言知识点：指针438",
-    "slug": "指针知识点438"
+    "slug": "指针知识点438",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0596",
@@ -12513,7 +12967,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点439\n\nC语言知识点：函数439",
-    "slug": "函数知识点439"
+    "slug": "函数知识点439",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0597",
@@ -12534,7 +12989,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点440\n\nC语言知识点：结构体440",
-    "slug": "结构体知识点440"
+    "slug": "结构体知识点440",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0598",
@@ -12555,7 +13011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点441\n\nC语言知识点：文件441",
-    "slug": "文件知识点441"
+    "slug": "文件知识点441",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0599",
@@ -12576,7 +13033,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点442\n\nC语言知识点：字符串442",
-    "slug": "字符串知识点442"
+    "slug": "字符串知识点442",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0600",
@@ -12597,7 +13055,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点443\n\nC语言知识点：调试443",
-    "slug": "调试知识点443"
+    "slug": "调试知识点443",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0601",
@@ -12618,7 +13077,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点444\n\nC语言知识点：算法444",
-    "slug": "算法知识点444"
+    "slug": "算法知识点444",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0602",
@@ -12639,7 +13099,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点445\n\nC语言知识点：编程题445",
-    "slug": "编程题知识点445"
+    "slug": "编程题知识点445",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0603",
@@ -12660,7 +13121,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点446\n\nC语言知识点：项目446",
-    "slug": "项目知识点446"
+    "slug": "项目知识点446",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0604",
@@ -12681,7 +13143,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点447\n\nC语言知识点：内存447",
-    "slug": "内存知识点447"
+    "slug": "内存知识点447",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0605",
@@ -12702,7 +13165,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点448\n\nC语言知识点：预处理448",
-    "slug": "预处理知识点448"
+    "slug": "预处理知识点448",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0606",
@@ -12723,7 +13187,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点449\n\nC语言知识点：链接449",
-    "slug": "链接知识点449"
+    "slug": "链接知识点449",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0607",
@@ -12744,7 +13209,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点450\n\nC语言知识点：输入输出450",
-    "slug": "输入输出知识点450"
+    "slug": "输入输出知识点450",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0608",
@@ -12765,7 +13231,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点451\n\nC语言知识点：C语法451",
-    "slug": "c语法知识点451"
+    "slug": "c语法知识点451",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0609",
@@ -12786,7 +13253,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点452\n\nC语言知识点：数组452",
-    "slug": "数组知识点452"
+    "slug": "数组知识点452",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0610",
@@ -12807,7 +13275,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点453\n\nC语言知识点：指针453",
-    "slug": "指针知识点453"
+    "slug": "指针知识点453",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0611",
@@ -12828,7 +13297,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点454\n\nC语言知识点：函数454",
-    "slug": "函数知识点454"
+    "slug": "函数知识点454",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0612",
@@ -12849,7 +13319,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点455\n\nC语言知识点：结构体455",
-    "slug": "结构体知识点455"
+    "slug": "结构体知识点455",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0613",
@@ -12870,7 +13341,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点456\n\nC语言知识点：文件456",
-    "slug": "文件知识点456"
+    "slug": "文件知识点456",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0614",
@@ -12891,7 +13363,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点457\n\nC语言知识点：字符串457",
-    "slug": "字符串知识点457"
+    "slug": "字符串知识点457",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0615",
@@ -12912,7 +13385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点458\n\nC语言知识点：调试458",
-    "slug": "调试知识点458"
+    "slug": "调试知识点458",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0616",
@@ -12933,7 +13407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点459\n\nC语言知识点：算法459",
-    "slug": "算法知识点459"
+    "slug": "算法知识点459",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0617",
@@ -12954,7 +13429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点460\n\nC语言知识点：编程题460",
-    "slug": "编程题知识点460"
+    "slug": "编程题知识点460",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0618",
@@ -12975,7 +13451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点461\n\nC语言知识点：项目461",
-    "slug": "项目知识点461"
+    "slug": "项目知识点461",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0619",
@@ -12996,7 +13473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点462\n\nC语言知识点：内存462",
-    "slug": "内存知识点462"
+    "slug": "内存知识点462",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0620",
@@ -13017,7 +13495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点463\n\nC语言知识点：预处理463",
-    "slug": "预处理知识点463"
+    "slug": "预处理知识点463",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0621",
@@ -13038,7 +13517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点464\n\nC语言知识点：链接464",
-    "slug": "链接知识点464"
+    "slug": "链接知识点464",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0622",
@@ -13059,7 +13539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点465\n\nC语言知识点：输入输出465",
-    "slug": "输入输出知识点465"
+    "slug": "输入输出知识点465",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0623",
@@ -13080,7 +13561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点466\n\nC语言知识点：C语法466",
-    "slug": "c语法知识点466"
+    "slug": "c语法知识点466",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0624",
@@ -13101,7 +13583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点467\n\nC语言知识点：数组467",
-    "slug": "数组知识点467"
+    "slug": "数组知识点467",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0625",
@@ -13122,7 +13605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点468\n\nC语言知识点：指针468",
-    "slug": "指针知识点468"
+    "slug": "指针知识点468",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0626",
@@ -13143,7 +13627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点469\n\nC语言知识点：函数469",
-    "slug": "函数知识点469"
+    "slug": "函数知识点469",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0627",
@@ -13164,7 +13649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点470\n\nC语言知识点：结构体470",
-    "slug": "结构体知识点470"
+    "slug": "结构体知识点470",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0628",
@@ -13185,7 +13671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点471\n\nC语言知识点：文件471",
-    "slug": "文件知识点471"
+    "slug": "文件知识点471",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0629",
@@ -13206,7 +13693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点472\n\nC语言知识点：字符串472",
-    "slug": "字符串知识点472"
+    "slug": "字符串知识点472",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0630",
@@ -13227,7 +13715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点473\n\nC语言知识点：调试473",
-    "slug": "调试知识点473"
+    "slug": "调试知识点473",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0631",
@@ -13248,7 +13737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点474\n\nC语言知识点：算法474",
-    "slug": "算法知识点474"
+    "slug": "算法知识点474",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0632",
@@ -13269,7 +13759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点475\n\nC语言知识点：编程题475",
-    "slug": "编程题知识点475"
+    "slug": "编程题知识点475",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0633",
@@ -13290,7 +13781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点476\n\nC语言知识点：项目476",
-    "slug": "项目知识点476"
+    "slug": "项目知识点476",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0634",
@@ -13311,7 +13803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点477\n\nC语言知识点：内存477",
-    "slug": "内存知识点477"
+    "slug": "内存知识点477",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0635",
@@ -13332,7 +13825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点478\n\nC语言知识点：预处理478",
-    "slug": "预处理知识点478"
+    "slug": "预处理知识点478",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0636",
@@ -13353,7 +13847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点479\n\nC语言知识点：链接479",
-    "slug": "链接知识点479"
+    "slug": "链接知识点479",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0637",
@@ -13374,7 +13869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点480\n\nC语言知识点：输入输出480",
-    "slug": "输入输出知识点480"
+    "slug": "输入输出知识点480",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0638",
@@ -13395,7 +13891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点481\n\nC语言知识点：C语法481",
-    "slug": "c语法知识点481"
+    "slug": "c语法知识点481",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0639",
@@ -13416,7 +13913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点482\n\nC语言知识点：数组482",
-    "slug": "数组知识点482"
+    "slug": "数组知识点482",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0640",
@@ -13437,7 +13935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点483\n\nC语言知识点：指针483",
-    "slug": "指针知识点483"
+    "slug": "指针知识点483",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0641",
@@ -13458,7 +13957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点484\n\nC语言知识点：函数484",
-    "slug": "函数知识点484"
+    "slug": "函数知识点484",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0642",
@@ -13479,7 +13979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点485\n\nC语言知识点：结构体485",
-    "slug": "结构体知识点485"
+    "slug": "结构体知识点485",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0643",
@@ -13500,7 +14001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点486\n\nC语言知识点：文件486",
-    "slug": "文件知识点486"
+    "slug": "文件知识点486",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0644",
@@ -13521,7 +14023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点487\n\nC语言知识点：字符串487",
-    "slug": "字符串知识点487"
+    "slug": "字符串知识点487",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0645",
@@ -13542,7 +14045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点488\n\nC语言知识点：调试488",
-    "slug": "调试知识点488"
+    "slug": "调试知识点488",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0646",
@@ -13563,7 +14067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点489\n\nC语言知识点：算法489",
-    "slug": "算法知识点489"
+    "slug": "算法知识点489",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0647",
@@ -13584,7 +14089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点490\n\nC语言知识点：编程题490",
-    "slug": "编程题知识点490"
+    "slug": "编程题知识点490",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0648",
@@ -13605,7 +14111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点491\n\nC语言知识点：项目491",
-    "slug": "项目知识点491"
+    "slug": "项目知识点491",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0649",
@@ -13626,7 +14133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点492\n\nC语言知识点：内存492",
-    "slug": "内存知识点492"
+    "slug": "内存知识点492",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0650",
@@ -13647,7 +14155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点493\n\nC语言知识点：预处理493",
-    "slug": "预处理知识点493"
+    "slug": "预处理知识点493",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0651",
@@ -13668,7 +14177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点494\n\nC语言知识点：链接494",
-    "slug": "链接知识点494"
+    "slug": "链接知识点494",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0652",
@@ -13689,7 +14199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点495\n\nC语言知识点：输入输出495",
-    "slug": "输入输出知识点495"
+    "slug": "输入输出知识点495",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0653",
@@ -13710,7 +14221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点496\n\nC语言知识点：C语法496",
-    "slug": "c语法知识点496"
+    "slug": "c语法知识点496",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0654",
@@ -13731,7 +14243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点497\n\nC语言知识点：数组497",
-    "slug": "数组知识点497"
+    "slug": "数组知识点497",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0655",
@@ -13752,7 +14265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点498\n\nC语言知识点：指针498",
-    "slug": "指针知识点498"
+    "slug": "指针知识点498",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0656",
@@ -13773,7 +14287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点499\n\nC语言知识点：函数499",
-    "slug": "函数知识点499"
+    "slug": "函数知识点499",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0657",
@@ -13794,7 +14309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点500\n\nC语言知识点：结构体500",
-    "slug": "结构体知识点500"
+    "slug": "结构体知识点500",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0658",
@@ -13815,7 +14331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点501\n\nC语言知识点：文件501",
-    "slug": "文件知识点501"
+    "slug": "文件知识点501",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0659",
@@ -13836,7 +14353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点502\n\nC语言知识点：字符串502",
-    "slug": "字符串知识点502"
+    "slug": "字符串知识点502",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0660",
@@ -13857,7 +14375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点503\n\nC语言知识点：调试503",
-    "slug": "调试知识点503"
+    "slug": "调试知识点503",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0661",
@@ -13878,7 +14397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点504\n\nC语言知识点：算法504",
-    "slug": "算法知识点504"
+    "slug": "算法知识点504",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0662",
@@ -13899,7 +14419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点505\n\nC语言知识点：编程题505",
-    "slug": "编程题知识点505"
+    "slug": "编程题知识点505",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0663",
@@ -13920,7 +14441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点506\n\nC语言知识点：项目506",
-    "slug": "项目知识点506"
+    "slug": "项目知识点506",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0664",
@@ -13941,7 +14463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点507\n\nC语言知识点：内存507",
-    "slug": "内存知识点507"
+    "slug": "内存知识点507",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0665",
@@ -13962,7 +14485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点508\n\nC语言知识点：预处理508",
-    "slug": "预处理知识点508"
+    "slug": "预处理知识点508",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0666",
@@ -13983,7 +14507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点509\n\nC语言知识点：链接509",
-    "slug": "链接知识点509"
+    "slug": "链接知识点509",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0667",
@@ -14004,7 +14529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点510\n\nC语言知识点：输入输出510",
-    "slug": "输入输出知识点510"
+    "slug": "输入输出知识点510",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0668",
@@ -14025,7 +14551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点511\n\nC语言知识点：C语法511",
-    "slug": "c语法知识点511"
+    "slug": "c语法知识点511",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0669",
@@ -14046,7 +14573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点512\n\nC语言知识点：数组512",
-    "slug": "数组知识点512"
+    "slug": "数组知识点512",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0670",
@@ -14067,7 +14595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点513\n\nC语言知识点：指针513",
-    "slug": "指针知识点513"
+    "slug": "指针知识点513",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0671",
@@ -14088,7 +14617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点514\n\nC语言知识点：函数514",
-    "slug": "函数知识点514"
+    "slug": "函数知识点514",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0672",
@@ -14109,7 +14639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点515\n\nC语言知识点：结构体515",
-    "slug": "结构体知识点515"
+    "slug": "结构体知识点515",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0673",
@@ -14130,7 +14661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点516\n\nC语言知识点：文件516",
-    "slug": "文件知识点516"
+    "slug": "文件知识点516",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0674",
@@ -14151,7 +14683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点517\n\nC语言知识点：字符串517",
-    "slug": "字符串知识点517"
+    "slug": "字符串知识点517",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0675",
@@ -14172,7 +14705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点518\n\nC语言知识点：调试518",
-    "slug": "调试知识点518"
+    "slug": "调试知识点518",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0676",
@@ -14193,7 +14727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点519\n\nC语言知识点：算法519",
-    "slug": "算法知识点519"
+    "slug": "算法知识点519",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0677",
@@ -14214,7 +14749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点520\n\nC语言知识点：编程题520",
-    "slug": "编程题知识点520"
+    "slug": "编程题知识点520",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0678",
@@ -14235,7 +14771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点521\n\nC语言知识点：项目521",
-    "slug": "项目知识点521"
+    "slug": "项目知识点521",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0679",
@@ -14256,7 +14793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点522\n\nC语言知识点：内存522",
-    "slug": "内存知识点522"
+    "slug": "内存知识点522",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0680",
@@ -14277,7 +14815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点523\n\nC语言知识点：预处理523",
-    "slug": "预处理知识点523"
+    "slug": "预处理知识点523",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0681",
@@ -14298,7 +14837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点524\n\nC语言知识点：链接524",
-    "slug": "链接知识点524"
+    "slug": "链接知识点524",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0682",
@@ -14319,7 +14859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点525\n\nC语言知识点：输入输出525",
-    "slug": "输入输出知识点525"
+    "slug": "输入输出知识点525",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0683",
@@ -14340,7 +14881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点526\n\nC语言知识点：C语法526",
-    "slug": "c语法知识点526"
+    "slug": "c语法知识点526",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0684",
@@ -14361,7 +14903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点527\n\nC语言知识点：数组527",
-    "slug": "数组知识点527"
+    "slug": "数组知识点527",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0685",
@@ -14382,7 +14925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点528\n\nC语言知识点：指针528",
-    "slug": "指针知识点528"
+    "slug": "指针知识点528",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0686",
@@ -14403,7 +14947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点529\n\nC语言知识点：函数529",
-    "slug": "函数知识点529"
+    "slug": "函数知识点529",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0687",
@@ -14424,7 +14969,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点530\n\nC语言知识点：结构体530",
-    "slug": "结构体知识点530"
+    "slug": "结构体知识点530",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0688",
@@ -14445,7 +14991,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点531\n\nC语言知识点：文件531",
-    "slug": "文件知识点531"
+    "slug": "文件知识点531",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0689",
@@ -14466,7 +15013,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点532\n\nC语言知识点：字符串532",
-    "slug": "字符串知识点532"
+    "slug": "字符串知识点532",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0690",
@@ -14487,7 +15035,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点533\n\nC语言知识点：调试533",
-    "slug": "调试知识点533"
+    "slug": "调试知识点533",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0691",
@@ -14508,7 +15057,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点534\n\nC语言知识点：算法534",
-    "slug": "算法知识点534"
+    "slug": "算法知识点534",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0692",
@@ -14529,7 +15079,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点535\n\nC语言知识点：编程题535",
-    "slug": "编程题知识点535"
+    "slug": "编程题知识点535",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0693",
@@ -14550,7 +15101,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点536\n\nC语言知识点：项目536",
-    "slug": "项目知识点536"
+    "slug": "项目知识点536",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0694",
@@ -14571,7 +15123,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点537\n\nC语言知识点：内存537",
-    "slug": "内存知识点537"
+    "slug": "内存知识点537",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0695",
@@ -14592,7 +15145,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点538\n\nC语言知识点：预处理538",
-    "slug": "预处理知识点538"
+    "slug": "预处理知识点538",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0696",
@@ -14613,7 +15167,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点539\n\nC语言知识点：链接539",
-    "slug": "链接知识点539"
+    "slug": "链接知识点539",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0697",
@@ -14634,7 +15189,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点540\n\nC语言知识点：输入输出540",
-    "slug": "输入输出知识点540"
+    "slug": "输入输出知识点540",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0698",
@@ -14655,7 +15211,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点541\n\nC语言知识点：C语法541",
-    "slug": "c语法知识点541"
+    "slug": "c语法知识点541",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0699",
@@ -14676,7 +15233,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点542\n\nC语言知识点：数组542",
-    "slug": "数组知识点542"
+    "slug": "数组知识点542",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0700",
@@ -14697,7 +15255,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点543\n\nC语言知识点：指针543",
-    "slug": "指针知识点543"
+    "slug": "指针知识点543",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0701",
@@ -14718,7 +15277,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点544\n\nC语言知识点：函数544",
-    "slug": "函数知识点544"
+    "slug": "函数知识点544",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0702",
@@ -14739,7 +15299,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点545\n\nC语言知识点：结构体545",
-    "slug": "结构体知识点545"
+    "slug": "结构体知识点545",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0703",
@@ -14760,7 +15321,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点546\n\nC语言知识点：文件546",
-    "slug": "文件知识点546"
+    "slug": "文件知识点546",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0704",
@@ -14781,7 +15343,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点547\n\nC语言知识点：字符串547",
-    "slug": "字符串知识点547"
+    "slug": "字符串知识点547",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0705",
@@ -14802,7 +15365,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点548\n\nC语言知识点：调试548",
-    "slug": "调试知识点548"
+    "slug": "调试知识点548",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0706",
@@ -14823,7 +15387,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点549\n\nC语言知识点：算法549",
-    "slug": "算法知识点549"
+    "slug": "算法知识点549",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0707",
@@ -14844,7 +15409,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点550\n\nC语言知识点：编程题550",
-    "slug": "编程题知识点550"
+    "slug": "编程题知识点550",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0708",
@@ -14865,7 +15431,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点551\n\nC语言知识点：项目551",
-    "slug": "项目知识点551"
+    "slug": "项目知识点551",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0709",
@@ -14886,7 +15453,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点552\n\nC语言知识点：内存552",
-    "slug": "内存知识点552"
+    "slug": "内存知识点552",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0710",
@@ -14907,7 +15475,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点553\n\nC语言知识点：预处理553",
-    "slug": "预处理知识点553"
+    "slug": "预处理知识点553",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0711",
@@ -14928,7 +15497,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点554\n\nC语言知识点：链接554",
-    "slug": "链接知识点554"
+    "slug": "链接知识点554",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0712",
@@ -14949,7 +15519,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点555\n\nC语言知识点：输入输出555",
-    "slug": "输入输出知识点555"
+    "slug": "输入输出知识点555",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0713",
@@ -14970,7 +15541,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点556\n\nC语言知识点：C语法556",
-    "slug": "c语法知识点556"
+    "slug": "c语法知识点556",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0714",
@@ -14991,7 +15563,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点557\n\nC语言知识点：数组557",
-    "slug": "数组知识点557"
+    "slug": "数组知识点557",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0715",
@@ -15012,7 +15585,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点558\n\nC语言知识点：指针558",
-    "slug": "指针知识点558"
+    "slug": "指针知识点558",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0716",
@@ -15033,7 +15607,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点559\n\nC语言知识点：函数559",
-    "slug": "函数知识点559"
+    "slug": "函数知识点559",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0717",
@@ -15054,7 +15629,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点560\n\nC语言知识点：结构体560",
-    "slug": "结构体知识点560"
+    "slug": "结构体知识点560",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0718",
@@ -15075,7 +15651,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点561\n\nC语言知识点：文件561",
-    "slug": "文件知识点561"
+    "slug": "文件知识点561",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0719",
@@ -15096,7 +15673,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点562\n\nC语言知识点：字符串562",
-    "slug": "字符串知识点562"
+    "slug": "字符串知识点562",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0720",
@@ -15117,7 +15695,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点563\n\nC语言知识点：调试563",
-    "slug": "调试知识点563"
+    "slug": "调试知识点563",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0721",
@@ -15138,7 +15717,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点564\n\nC语言知识点：算法564",
-    "slug": "算法知识点564"
+    "slug": "算法知识点564",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0722",
@@ -15159,7 +15739,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点565\n\nC语言知识点：编程题565",
-    "slug": "编程题知识点565"
+    "slug": "编程题知识点565",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0723",
@@ -15180,7 +15761,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点566\n\nC语言知识点：项目566",
-    "slug": "项目知识点566"
+    "slug": "项目知识点566",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0724",
@@ -15201,7 +15783,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点567\n\nC语言知识点：内存567",
-    "slug": "内存知识点567"
+    "slug": "内存知识点567",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0725",
@@ -15222,7 +15805,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点568\n\nC语言知识点：预处理568",
-    "slug": "预处理知识点568"
+    "slug": "预处理知识点568",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0726",
@@ -15243,7 +15827,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点569\n\nC语言知识点：链接569",
-    "slug": "链接知识点569"
+    "slug": "链接知识点569",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0727",
@@ -15264,7 +15849,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点570\n\nC语言知识点：输入输出570",
-    "slug": "输入输出知识点570"
+    "slug": "输入输出知识点570",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0728",
@@ -15285,7 +15871,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点571\n\nC语言知识点：C语法571",
-    "slug": "c语法知识点571"
+    "slug": "c语法知识点571",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0729",
@@ -15306,7 +15893,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点572\n\nC语言知识点：数组572",
-    "slug": "数组知识点572"
+    "slug": "数组知识点572",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0730",
@@ -15327,7 +15915,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点573\n\nC语言知识点：指针573",
-    "slug": "指针知识点573"
+    "slug": "指针知识点573",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0731",
@@ -15348,7 +15937,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点574\n\nC语言知识点：函数574",
-    "slug": "函数知识点574"
+    "slug": "函数知识点574",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0732",
@@ -15369,7 +15959,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点575\n\nC语言知识点：结构体575",
-    "slug": "结构体知识点575"
+    "slug": "结构体知识点575",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0733",
@@ -15390,7 +15981,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点576\n\nC语言知识点：文件576",
-    "slug": "文件知识点576"
+    "slug": "文件知识点576",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0734",
@@ -15411,7 +16003,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点577\n\nC语言知识点：字符串577",
-    "slug": "字符串知识点577"
+    "slug": "字符串知识点577",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0735",
@@ -15432,7 +16025,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点578\n\nC语言知识点：调试578",
-    "slug": "调试知识点578"
+    "slug": "调试知识点578",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0736",
@@ -15453,7 +16047,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点579\n\nC语言知识点：算法579",
-    "slug": "算法知识点579"
+    "slug": "算法知识点579",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0737",
@@ -15474,7 +16069,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点580\n\nC语言知识点：编程题580",
-    "slug": "编程题知识点580"
+    "slug": "编程题知识点580",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0738",
@@ -15495,7 +16091,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点581\n\nC语言知识点：项目581",
-    "slug": "项目知识点581"
+    "slug": "项目知识点581",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0739",
@@ -15516,7 +16113,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点582\n\nC语言知识点：内存582",
-    "slug": "内存知识点582"
+    "slug": "内存知识点582",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0740",
@@ -15537,7 +16135,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点583\n\nC语言知识点：预处理583",
-    "slug": "预处理知识点583"
+    "slug": "预处理知识点583",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0741",
@@ -15558,7 +16157,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点584\n\nC语言知识点：链接584",
-    "slug": "链接知识点584"
+    "slug": "链接知识点584",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0742",
@@ -15579,7 +16179,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点585\n\nC语言知识点：输入输出585",
-    "slug": "输入输出知识点585"
+    "slug": "输入输出知识点585",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0743",
@@ -15600,7 +16201,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# C语法知识点586\n\nC语言知识点：C语法586",
-    "slug": "c语法知识点586"
+    "slug": "c语法知识点586",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0744",
@@ -15621,7 +16223,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数组知识点587\n\nC语言知识点：数组587",
-    "slug": "数组知识点587"
+    "slug": "数组知识点587",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0745",
@@ -15642,7 +16245,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 指针知识点588\n\nC语言知识点：指针588",
-    "slug": "指针知识点588"
+    "slug": "指针知识点588",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0746",
@@ -15663,7 +16267,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 函数知识点589\n\nC语言知识点：函数589",
-    "slug": "函数知识点589"
+    "slug": "函数知识点589",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0747",
@@ -15684,7 +16289,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 结构体知识点590\n\nC语言知识点：结构体590",
-    "slug": "结构体知识点590"
+    "slug": "结构体知识点590",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0748",
@@ -15705,7 +16311,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件知识点591\n\nC语言知识点：文件591",
-    "slug": "文件知识点591"
+    "slug": "文件知识点591",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0749",
@@ -15726,7 +16333,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符串知识点592\n\nC语言知识点：字符串592",
-    "slug": "字符串知识点592"
+    "slug": "字符串知识点592",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0750",
@@ -15747,7 +16355,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 调试知识点593\n\nC语言知识点：调试593",
-    "slug": "调试知识点593"
+    "slug": "调试知识点593",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0751",
@@ -15768,7 +16377,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 算法知识点594\n\nC语言知识点：算法594",
-    "slug": "算法知识点594"
+    "slug": "算法知识点594",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0752",
@@ -15789,7 +16399,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编程题知识点595\n\nC语言知识点：编程题595",
-    "slug": "编程题知识点595"
+    "slug": "编程题知识点595",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0753",
@@ -15810,7 +16421,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目知识点596\n\nC语言知识点：项目596",
-    "slug": "项目知识点596"
+    "slug": "项目知识点596",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0754",
@@ -15831,7 +16443,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 内存知识点597\n\nC语言知识点：内存597",
-    "slug": "内存知识点597"
+    "slug": "内存知识点597",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0755",
@@ -15852,7 +16465,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 预处理知识点598\n\nC语言知识点：预处理598",
-    "slug": "预处理知识点598"
+    "slug": "预处理知识点598",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0756",
@@ -15873,7 +16487,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 链接知识点599\n\nC语言知识点：链接599",
-    "slug": "链接知识点599"
+    "slug": "链接知识点599",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0757",
@@ -15894,7 +16509,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 输入输出知识点600\n\nC语言知识点：输入输出600",
-    "slug": "输入输出知识点600"
+    "slug": "输入输出知识点600",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0758",
@@ -15915,7 +16531,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 宏函数与内联函数的区别\n\nC语言概念：宏函数与内联函数的区别",
-    "slug": "宏函数与内联函数的区别"
+    "slug": "宏函数与内联函数的区别",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0759",
@@ -15936,7 +16553,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 条件编译的用途\n\nC语言概念：条件编译的用途",
-    "slug": "条件编译的用途"
+    "slug": "条件编译的用途",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0760",
@@ -15957,7 +16575,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# #pragma once\n\nC语言概念：#pragma once",
-    "slug": "#pragma-once"
+    "slug": "pragma-once",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0761",
@@ -15978,7 +16597,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 可变参数函数\n\nC语言概念：可变参数函数",
-    "slug": "可变参数函数"
+    "slug": "可变参数函数",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0762",
@@ -15999,7 +16619,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 断言assert\n\nC语言概念：断言assert",
-    "slug": "断言assert"
+    "slug": "断言assert",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0763",
@@ -16020,7 +16641,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 错误处理perrorstrerror\n\nC语言概念：错误处理perrorstrerror",
-    "slug": "错误处理perrorstrerror"
+    "slug": "错误处理perrorstrerror",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0764",
@@ -16041,7 +16663,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# errno全局变量\n\nC语言概念：errno全局变量",
-    "slug": "errno全局变量"
+    "slug": "errno全局变量",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0765",
@@ -16062,7 +16685,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 信号处理signal\n\nC语言概念：信号处理signal",
-    "slug": "信号处理signal"
+    "slug": "信号处理signal",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0766",
@@ -16083,7 +16707,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 跳转setjmp与longjmp\n\nC语言概念：跳转setjmp与longjmp",
-    "slug": "跳转setjmp与longjmp"
+    "slug": "跳转setjmp与longjmp",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0767",
@@ -16104,7 +16729,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# locale本地化\n\nC语言概念：locale本地化",
-    "slug": "locale本地化"
+    "slug": "locale本地化",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0768",
@@ -16125,7 +16751,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 时间函数time\n\nC语言概念：时间函数time",
-    "slug": "时间函数time"
+    "slug": "时间函数time",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0769",
@@ -16146,7 +16773,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 随机数rand\n\nC语言概念：随机数rand",
-    "slug": "随机数rand"
+    "slug": "随机数rand",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0770",
@@ -16167,7 +16795,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 数学函数math\n\nC语言概念：数学函数math",
-    "slug": "数学函数math"
+    "slug": "数学函数math",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0771",
@@ -16188,7 +16817,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 字符分类ctype\n\nC语言概念：字符分类ctype",
-    "slug": "字符分类ctype"
+    "slug": "字符分类ctype",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0772",
@@ -16209,7 +16839,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 国际化支持\n\nC语言概念：国际化支持",
-    "slug": "国际化支持"
+    "slug": "国际化支持",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0773",
@@ -16230,7 +16861,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 命令行参数getopt\n\nC语言概念：命令行参数getopt",
-    "slug": "命令行参数getopt"
+    "slug": "命令行参数getopt",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0774",
@@ -16251,7 +16883,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 环境变量getenv\n\nC语言概念：环境变量getenv",
-    "slug": "环境变量getenv"
+    "slug": "环境变量getenv",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0775",
@@ -16272,7 +16905,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 系统调用\n\nC语言概念：系统调用",
-    "slug": "系统调用"
+    "slug": "系统调用",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0776",
@@ -16293,7 +16927,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件描述符\n\nC语言概念：文件描述符",
-    "slug": "文件描述符"
+    "slug": "文件描述符",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0777",
@@ -16314,7 +16949,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 标准流stdinstdoutstderr\n\nC语言概念：标准流stdinstdoutstderr",
-    "slug": "标准流stdinstdoutstderr"
+    "slug": "标准流stdinstdoutstderr",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0778",
@@ -16335,7 +16971,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 重定向与管道\n\nC语言概念：重定向与管道",
-    "slug": "重定向与管道"
+    "slug": "重定向与管道",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0779",
@@ -16356,7 +16993,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程创建fork\n\nC语言概念：进程创建fork",
-    "slug": "进程创建fork"
+    "slug": "进程创建fork",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0780",
@@ -16377,7 +17015,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程等待wait\n\nC语言概念：进程等待wait",
-    "slug": "进程等待wait"
+    "slug": "进程等待wait",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0781",
@@ -16398,7 +17037,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 进程通信pipe\n\nC语言概念：进程通信pipe",
-    "slug": "进程通信pipe"
+    "slug": "进程通信pipe",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0782",
@@ -16419,7 +17059,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 文件锁flock\n\nC语言概念：文件锁flock",
-    "slug": "文件锁flock"
+    "slug": "文件锁flock",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0783",
@@ -16440,7 +17081,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 线程创建pthread_create\n\nC语言概念：线程创建pthread_create",
-    "slug": "线程创建pthread_create"
+    "slug": "线程创建pthread_create",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0784",
@@ -16461,7 +17103,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 互斥锁pthread_mutex\n\nC语言概念：互斥锁pthread_mutex",
-    "slug": "互斥锁pthread_mutex"
+    "slug": "互斥锁pthread_mutex",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0785",
@@ -16482,7 +17125,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 条件变量pthread_cond\n\nC语言概念：条件变量pthread_cond",
-    "slug": "条件变量pthread_cond"
+    "slug": "条件变量pthread_cond",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0786",
@@ -16503,7 +17147,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 原子操作\n\nC语言概念：原子操作",
-    "slug": "原子操作"
+    "slug": "原子操作",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0787",
@@ -16524,7 +17169,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# volatile与多线程\n\nC语言概念：volatile与多线程",
-    "slug": "volatile与多线程"
+    "slug": "volatile与多线程",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0788",
@@ -16545,7 +17191,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 对齐alignas\n\nC语言概念：对齐alignas",
-    "slug": "对齐alignas"
+    "slug": "对齐alignas",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0789",
@@ -16566,7 +17213,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 泛型选择_Generic\n\nC语言概念：泛型选择_Generic",
-    "slug": "泛型选择_generic"
+    "slug": "泛型选择_generic",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0790",
@@ -16587,7 +17235,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 静态断言_Static_assert\n\nC语言概念：静态断言_Static_assert",
-    "slug": "静态断言_static_assert"
+    "slug": "静态断言_static_assert",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0791",
@@ -16608,7 +17257,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 无符号整数溢出\n\nC语言概念：无符号整数溢出",
-    "slug": "无符号整数溢出"
+    "slug": "无符号整数溢出",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0792",
@@ -16629,7 +17279,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 补码表示\n\nC语言概念：补码表示",
-    "slug": "补码表示"
+    "slug": "补码表示",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0793",
@@ -16650,7 +17301,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 浮点数IEEE754\n\nC语言概念：浮点数IEEE754",
-    "slug": "浮点数ieee754"
+    "slug": "浮点数ieee754",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0794",
@@ -16671,7 +17323,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# NaN与Infinity\n\nC语言概念：NaN与Infinity",
-    "slug": "nan与infinity"
+    "slug": "nan与infinity",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0795",
@@ -16692,7 +17345,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 编译优化-O2-O3\n\nC语言概念：编译优化-O2-O3",
-    "slug": "编译优化-o2-o3"
+    "slug": "编译优化-o2-o3",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0796",
@@ -16713,7 +17367,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# inline建议\n\nC语言概念：inline建议",
-    "slug": "inline建议"
+    "slug": "inline建议",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0797",
@@ -16734,7 +17389,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 寄存器优化\n\nC语言概念：寄存器优化",
-    "slug": "寄存器优化"
+    "slug": "寄存器优化",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0798",
@@ -16755,7 +17411,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 尾调用优化\n\nC语言概念：尾调用优化",
-    "slug": "尾调用优化"
+    "slug": "尾调用优化",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0799",
@@ -16776,7 +17433,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 循环展开\n\nC语言概念：循环展开",
-    "slug": "循环展开"
+    "slug": "循环展开",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0800",
@@ -16797,7 +17455,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 向量化\n\nC语言概念：向量化",
-    "slug": "向量化"
+    "slug": "向量化",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0801",
@@ -16818,7 +17477,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 缓存友好\n\nC语言概念：缓存友好",
-    "slug": "缓存友好"
+    "slug": "缓存友好",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0802",
@@ -16839,7 +17499,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 分支预测\n\nC语言概念：分支预测",
-    "slug": "分支预测"
+    "slug": "分支预测",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0803",
@@ -16860,7 +17521,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 流水线\n\nC语言概念：流水线",
-    "slug": "流水线"
+    "slug": "流水线",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0804",
@@ -16881,7 +17543,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 并行计算入门\n\nC语言概念：并行计算入门",
-    "slug": "并行计算入门"
+    "slug": "并行计算入门",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0805",
@@ -16902,7 +17565,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# OpenMP基础\n\nC语言概念：OpenMP基础",
-    "slug": "openmp基础"
+    "slug": "openmp基础",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0806",
@@ -16923,7 +17587,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SIMD指令\n\nC语言概念：SIMD指令",
-    "slug": "simd指令"
+    "slug": "simd指令",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0807",
@@ -16944,7 +17609,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# GPU编程入门\n\nC语言概念：GPU编程入门",
-    "slug": "gpu编程入门"
+    "slug": "gpu编程入门",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-kp-0808",
@@ -16965,6 +17631,7 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CUDA基础\n\nC语言概念：CUDA基础",
-    "slug": "cuda基础"
+    "slug": "cuda基础",
+    "editorialStatus": "draft"
   }
 ]

@@ -816,7 +816,8 @@
     "description": "C语言标签：字符数组",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "字符数组"
+    "slug": "字符数组-c-tag-091",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-092",
@@ -1194,7 +1195,8 @@
     "description": "C语言标签：struct",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "struct"
+    "slug": "struct-c-tag-133",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-134",
@@ -1266,7 +1268,8 @@
     "description": "C语言标签：union",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "union"
+    "slug": "union-c-tag-141",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-142",
@@ -1284,7 +1287,8 @@
     "description": "C语言标签：enum",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "enum"
+    "slug": "enum-c-tag-143",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-144",
@@ -1293,7 +1297,8 @@
     "description": "C语言标签：typedef",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "typedef"
+    "slug": "typedef-c-tag-144",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-145",
@@ -1581,7 +1586,8 @@
     "description": "C语言标签：#define",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "#define"
+    "slug": "#define-c-tag-176",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-177",
@@ -1662,7 +1668,8 @@
     "description": "C语言标签：预处理",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "预处理"
+    "slug": "预处理-c-tag-185",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-186",
@@ -1977,7 +1984,8 @@
     "description": "C语言标签：冒泡排序",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "冒泡排序"
+    "slug": "冒泡排序-c-tag-220",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-221",
@@ -1986,7 +1994,8 @@
     "description": "C语言标签：选择排序",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "选择排序"
+    "slug": "选择排序-c-tag-221",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-222",
@@ -2040,7 +2049,8 @@
     "description": "C语言标签：数组",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "数组"
+    "slug": "数组-c-tag-227",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-228",
@@ -2049,7 +2059,8 @@
     "description": "C语言标签：链表",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "链表"
+    "slug": "链表-c-tag-228",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-229",
@@ -2058,7 +2069,8 @@
     "description": "C语言标签：栈",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "栈"
+    "slug": "栈-c-tag-229",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-230",
@@ -2130,7 +2142,8 @@
     "description": "C语言标签：堆",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "堆"
+    "slug": "堆-c-tag-237",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-238",
@@ -2877,7 +2890,8 @@
     "description": "C语言标签：assert",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "assert"
+    "slug": "assert-c-tag-320",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-321",
@@ -2922,7 +2936,8 @@
     "description": "C语言标签：setjmp",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "setjmp"
+    "slug": "setjmp-c-tag-325",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-326",
@@ -3300,7 +3315,8 @@
     "description": "C语言标签：C",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "c"
+    "slug": "c-c-tag-367",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-368",
@@ -3453,7 +3469,8 @@
     "description": "C语言标签：#pragma",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "#pragma"
+    "slug": "#pragma-c-tag-384",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-385",
@@ -3489,7 +3506,8 @@
     "description": "C语言标签：头文件",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "头文件"
+    "slug": "头文件-c-tag-388",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-389",
@@ -3876,7 +3894,8 @@
     "description": "C语言标签：测试",
     "count": 0,
     "createdAt": "2026-07-02T00:00:00.000Z",
-    "slug": "测试"
+    "slug": "测试-c-tag-431",
+    "editorialStatus": "draft"
   },
   {
     "id": "c-tag-432",

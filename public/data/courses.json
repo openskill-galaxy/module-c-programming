@@ -1,71 +1,65 @@
 [
   {
     "id": "mod-c-programming-c-1",
-    "title": "C 语言程序设计 架构原理与初始化",
+    "title": "表达式与控制流 / 函数传参与存储期",
     "slug": "course-1",
-    "summary": "深度探索 C 语言程序设计 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "例题研习覆盖运算符、类型转换、流程控制、switch、函数、参数传递、static、存储类别。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 50,
+    "estimatedHours": 0.3,
     "lessons": [
       "mod-c-programming-l-1",
       "mod-c-programming-l-2"
     ],
     "tags": [
-      "C语言",
-      "程序设计",
-      "数组",
+      "运算符",
+      "类型转换",
+      "流程控制",
+      "switch",
       "函数",
-      "指针",
-      "结构体",
-      "文件操作",
-      "编程题"
+      "参数传递",
+      "static",
+      "存储类别"
     ]
   },
   {
     "id": "mod-c-programming-c-2",
-    "title": "C 语言程序设计 核心机制与开发实战",
+    "title": "数组布局与指针运算 / 字符串终止符与输入边界",
     "slug": "course-2",
-    "summary": "掌握 C 语言程序设计 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "例题研习覆盖数组、指针、内存布局、字符串、缓冲区安全。",
     "order": 2,
     "difficulty": "easy",
-    "estimatedHours": 50,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-c-programming-l-3",
       "mod-c-programming-l-4"
     ],
     "tags": [
-      "C语言",
-      "程序设计",
       "数组",
-      "函数",
       "指针",
-      "结构体",
-      "文件操作",
-      "编程题"
+      "内存布局",
+      "字符串",
+      "缓冲区安全"
     ]
   },
   {
     "id": "mod-c-programming-c-3",
-    "title": "C 语言程序设计 高级优化与生产部署",
+    "title": "动态内存的生命周期 / 文件读写与缓冲区",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "例题研习覆盖动态内存、悬垂指针、标准库、文件操作、缓冲区安全。",
     "order": 3,
     "difficulty": "easy",
-    "estimatedHours": 50,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-c-programming-l-5",
       "mod-c-programming-l-6"
     ],
     "tags": [
-      "C语言",
-      "程序设计",
-      "数组",
-      "函数",
-      "指针",
-      "结构体",
+      "动态内存",
+      "悬垂指针",
+      "标准库",
       "文件操作",
-      "编程题"
+      "缓冲区安全"
     ]
   }
 ]

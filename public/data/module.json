@@ -29,13 +29,13 @@
   "stats": {
     "courses": 3,
     "lessons": 6,
-    "knowledgePoints": 808,
+    "knowledgePoints": 157,
     "questions": 24,
-    "cases": 260,
+    "cases": 1,
     "exams": 3,
     "routes": 2,
-    "glossary": 360,
-    "faqs": 210,
-    "tags": 448
+    "glossary": 74,
+    "faqs": 53,
+    "tags": 429
   }
 }
